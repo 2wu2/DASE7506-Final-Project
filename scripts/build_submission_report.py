@@ -7,7 +7,7 @@ import re
 styles=getSampleStyleSheet();styles['BodyText'].fontSize=10;styles['BodyText'].leading=14
 story=[]
 def p(t):
- for word in ['obtain','versus','yields','uses','has','rate','batch','rank','from','and','of','Across','under','contains','with','than','is','the','gives','gains','finds','limit','cases','attempts','correct']:
+ for word in ['obtain','versus','yields','uses','has','rate','batch','rank','from','and','of','Across','under','contains','with','than','is','the','gives','gains','finds','limit','cases','attempts','correct','achieves','same','produces','proposals','passes','turns','for','to','Its','including','retaining','BY','TO','approximately','points','interval','stratified','complete','pair','has','is','with','over','than','base','scores']:
   t=re.sub(r'\b'+word+r'(?=[0-9])',word+' ',t)
  story.append(Paragraph(t,styles['BodyText']));story.append(Spacer(1,8))
 def h(t):story.append(Paragraph(t,styles['Heading2']))
