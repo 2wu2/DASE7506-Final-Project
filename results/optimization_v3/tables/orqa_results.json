@@ -1,0 +1,242 @@
+[
+  {
+    "run": "orqa_validation_base",
+    "split": "validation",
+    "model": "base",
+    "n": 45,
+    "correct": 26,
+    "accuracy": 0.5777777777777777,
+    "parse_valid": 45,
+    "output_tokens": 140,
+    "generation_seconds": 2.627319410792552,
+    "by_type": {
+      "Q1": {
+        "n": 4,
+        "correct": 3
+      },
+      "Q10": {
+        "n": 4,
+        "correct": 1
+      },
+      "Q11": {
+        "n": 4,
+        "correct": 0
+      },
+      "Q2": {
+        "n": 4,
+        "correct": 3
+      },
+      "Q3": {
+        "n": 5,
+        "correct": 5
+      },
+      "Q4": {
+        "n": 4,
+        "correct": 3
+      },
+      "Q5": {
+        "n": 4,
+        "correct": 2
+      },
+      "Q6": {
+        "n": 4,
+        "correct": 1
+      },
+      "Q7": {
+        "n": 4,
+        "correct": 4
+      },
+      "Q8": {
+        "n": 4,
+        "correct": 2
+      },
+      "Q9": {
+        "n": 4,
+        "correct": 2
+      }
+    },
+    "contexts": 45,
+    "context_macro_accuracy": 0.5777777777777777,
+    "macro_f1": 0.5565390749601276
+  },
+  {
+    "run": "orqa_validation_round3",
+    "split": "validation",
+    "model": "round3",
+    "n": 45,
+    "correct": 25,
+    "accuracy": 0.5555555555555556,
+    "parse_valid": 45,
+    "output_tokens": 135,
+    "generation_seconds": 2.4772896039066836,
+    "by_type": {
+      "Q1": {
+        "n": 4,
+        "correct": 3
+      },
+      "Q10": {
+        "n": 4,
+        "correct": 1
+      },
+      "Q11": {
+        "n": 4,
+        "correct": 0
+      },
+      "Q2": {
+        "n": 4,
+        "correct": 3
+      },
+      "Q3": {
+        "n": 5,
+        "correct": 5
+      },
+      "Q4": {
+        "n": 4,
+        "correct": 3
+      },
+      "Q5": {
+        "n": 4,
+        "correct": 2
+      },
+      "Q6": {
+        "n": 4,
+        "correct": 1
+      },
+      "Q7": {
+        "n": 4,
+        "correct": 3
+      },
+      "Q8": {
+        "n": 4,
+        "correct": 2
+      },
+      "Q9": {
+        "n": 4,
+        "correct": 2
+      }
+    },
+    "contexts": 45,
+    "context_macro_accuracy": 0.5555555555555556,
+    "macro_f1": 0.5396906809753018
+  },
+  {
+    "run": "orqa_test_base",
+    "split": "test",
+    "model": "base",
+    "n": 1468,
+    "correct": 847,
+    "accuracy": 0.5769754768392371,
+    "parse_valid": 1445,
+    "output_tokens": 4460,
+    "generation_seconds": 72.22973464149982,
+    "by_type": {
+      "Q1": {
+        "n": 107,
+        "correct": 93
+      },
+      "Q10": {
+        "n": 126,
+        "correct": 56
+      },
+      "Q11": {
+        "n": 133,
+        "correct": 43
+      },
+      "Q2": {
+        "n": 132,
+        "correct": 91
+      },
+      "Q3": {
+        "n": 135,
+        "correct": 103
+      },
+      "Q4": {
+        "n": 138,
+        "correct": 105
+      },
+      "Q5": {
+        "n": 164,
+        "correct": 115
+      },
+      "Q6": {
+        "n": 157,
+        "correct": 92
+      },
+      "Q7": {
+        "n": 35,
+        "correct": 21
+      },
+      "Q8": {
+        "n": 163,
+        "correct": 73
+      },
+      "Q9": {
+        "n": 178,
+        "correct": 55
+      }
+    },
+    "contexts": 142,
+    "context_macro_accuracy": 0.574846202310991,
+    "macro_f1": 0.5792811855022975
+  },
+  {
+    "run": "orqa_test_round3",
+    "split": "test",
+    "model": "round3",
+    "n": 1468,
+    "correct": 845,
+    "accuracy": 0.5756130790190735,
+    "parse_valid": 1446,
+    "output_tokens": 4398,
+    "generation_seconds": 78.4525931266835,
+    "by_type": {
+      "Q1": {
+        "n": 107,
+        "correct": 93
+      },
+      "Q10": {
+        "n": 126,
+        "correct": 57
+      },
+      "Q11": {
+        "n": 133,
+        "correct": 43
+      },
+      "Q2": {
+        "n": 132,
+        "correct": 91
+      },
+      "Q3": {
+        "n": 135,
+        "correct": 102
+      },
+      "Q4": {
+        "n": 138,
+        "correct": 104
+      },
+      "Q5": {
+        "n": 164,
+        "correct": 114
+      },
+      "Q6": {
+        "n": 157,
+        "correct": 91
+      },
+      "Q7": {
+        "n": 35,
+        "correct": 21
+      },
+      "Q8": {
+        "n": 163,
+        "correct": 74
+      },
+      "Q9": {
+        "n": 178,
+        "correct": 55
+      }
+    },
+    "contexts": 142,
+    "context_macro_accuracy": 0.5726048013019843,
+    "macro_f1": 0.5774130191359232
+  }
+]

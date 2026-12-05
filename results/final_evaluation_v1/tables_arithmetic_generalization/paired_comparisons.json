@@ -1,0 +1,22 @@
+[
+  {
+    "baseline": "results\\final_evaluation_v1\\arithmetic_generalization_base",
+    "run": "results\\final_evaluation_v1\\arithmetic_generalization_round3",
+    "stage": "first_score",
+    "mean_paired_accuracy_difference": 0.041666666666666664,
+    "ci95": [
+      -0.008333333333333333,
+      0.09166666666666666
+    ]
+  },
+  {
+    "baseline": "results\\final_evaluation_v1\\arithmetic_generalization_base",
+    "run": "results\\final_evaluation_v1\\arithmetic_generalization_round3",
+    "stage": "final_score",
+    "mean_paired_accuracy_difference": 0.041666666666666664,
+    "ci95": [
+      -0.008333333333333333,
+      0.09166666666666666
+    ]
+  }
+]

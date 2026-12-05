@@ -1,0 +1,47 @@
+{
+  "round2_gold_sft_seed7506": {
+    "sha256": "919ff368f6c1bbfb2b18430a98eb621712123095e32a5eb99acfb7b3c5705baa",
+    "statistics": {
+      "lora_A": {
+        "tensors": 56,
+        "l2_norm": 12.230224100088726,
+        "nonzero_entries": 1605632
+      },
+      "lora_B": {
+        "tensors": 56,
+        "l2_norm": 0.30453060248208175,
+        "nonzero_entries": 917504
+      }
+    }
+  },
+  "round2_unfiltered_synthetic_seed7506": {
+    "sha256": "3cba5600b455f1ca2189328696b4e38ed61dece5fdeea6c60cc8ac3a32de1322",
+    "statistics": {
+      "lora_A": {
+        "tensors": 56,
+        "l2_norm": 12.228997492012692,
+        "nonzero_entries": 1605632
+      },
+      "lora_B": {
+        "tensors": 56,
+        "l2_norm": 0.2969208167509474,
+        "nonzero_entries": 917504
+      }
+    }
+  },
+  "round2_verified_synthetic_seed7506": {
+    "sha256": "5cc33fd981fe73e9de6dcdc638788d271ef420bb1796d634e2a116eb2ed03a52",
+    "statistics": {
+      "lora_A": {
+        "tensors": 56,
+        "l2_norm": 12.229243999065561,
+        "nonzero_entries": 1605632
+      },
+      "lora_B": {
+        "tensors": 56,
+        "l2_norm": 0.303745070644535,
+        "nonzero_entries": 917504
+      }
+    }
+  }
+}

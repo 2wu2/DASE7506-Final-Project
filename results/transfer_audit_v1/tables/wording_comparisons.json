@@ -1,0 +1,70 @@
+[
+  {
+    "model": "base",
+    "n_instances": 120,
+    "n_pairs": 60,
+    "improved": 23,
+    "regressed": 18,
+    "accuracy_difference": 0.041666666666666664,
+    "stratified_pair_cluster_ci95": [
+      -0.025,
+      0.10833333333333334
+    ],
+    "both_wordings_correct": 78,
+    "patch_consistent_across_wordings": 78,
+    "same_wrong_patch_across_wordings": 0,
+    "all_four_per_family_correct": 29,
+    "families": 60
+  },
+  {
+    "model": "round3",
+    "n_instances": 120,
+    "n_pairs": 60,
+    "improved": 13,
+    "regressed": 23,
+    "accuracy_difference": -0.08333333333333333,
+    "stratified_pair_cluster_ci95": [
+      -0.15,
+      -0.016666666666666666
+    ],
+    "both_wordings_correct": 82,
+    "patch_consistent_across_wordings": 82,
+    "same_wrong_patch_across_wordings": 0,
+    "all_four_per_family_correct": 24,
+    "families": 60
+  },
+  {
+    "model": "ordinary",
+    "n_instances": 120,
+    "n_pairs": 60,
+    "improved": 10,
+    "regressed": 14,
+    "accuracy_difference": -0.03333333333333333,
+    "stratified_pair_cluster_ci95": [
+      -0.09166666666666666,
+      0.025
+    ],
+    "both_wordings_correct": 96,
+    "patch_consistent_across_wordings": 96,
+    "same_wrong_patch_across_wordings": 0,
+    "all_four_per_family_correct": 38,
+    "families": 60
+  },
+  {
+    "model": "paired",
+    "n_instances": 120,
+    "n_pairs": 60,
+    "improved": 10,
+    "regressed": 12,
+    "accuracy_difference": -0.016666666666666666,
+    "stratified_pair_cluster_ci95": [
+      -0.075,
+      0.03333333333333333
+    ],
+    "both_wordings_correct": 98,
+    "patch_consistent_across_wordings": 98,
+    "same_wrong_patch_across_wordings": 0,
+    "all_four_per_family_correct": 40,
+    "families": 60
+  }
+]

@@ -1,0 +1,100 @@
+{
+  "first": {
+    "n": 120,
+    "update_accuracy": 0.675,
+    "format_valid_rate": 0.8916666666666667,
+    "status_accuracy": 0.8916666666666667,
+    "reference_plan_feasible_rate": 0.75,
+    "plan_metric_n": 100,
+    "conditional_mean_relative_cost_gap": 0.0012445657718286435,
+    "cost_gap_n": 75,
+    "by_kind": {
+      "ambiguous": {
+        "n": 10,
+        "accuracy": 1.0
+      },
+      "capacity": {
+        "n": 60,
+        "accuracy": 0.55
+      },
+      "combined": {
+        "n": 20,
+        "accuracy": 0.65
+      },
+      "delay": {
+        "n": 20,
+        "accuracy": 0.75
+      },
+      "irrelevant": {
+        "n": 10,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "final": {
+    "n": 120,
+    "update_accuracy": 0.7,
+    "format_valid_rate": 0.9833333333333333,
+    "status_accuracy": 0.9833333333333333,
+    "reference_plan_feasible_rate": 0.84,
+    "plan_metric_n": 100,
+    "conditional_mean_relative_cost_gap": 0.0029948136060562558,
+    "cost_gap_n": 84,
+    "by_kind": {
+      "ambiguous": {
+        "n": 10,
+        "accuracy": 1.0
+      },
+      "capacity": {
+        "n": 60,
+        "accuracy": 0.5833333333333334
+      },
+      "combined": {
+        "n": 20,
+        "accuracy": 0.7
+      },
+      "delay": {
+        "n": 20,
+        "accuracy": 0.75
+      },
+      "irrelevant": {
+        "n": 10,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "llm_calls": 133,
+  "repairs": 13,
+  "output_tokens": 10248,
+  "input_tokens": 71778,
+  "generation_seconds": 67.1260834003333,
+  "max_token_outputs": 0,
+  "improved_by_repair": 3,
+  "damaged_by_repair": 0,
+  "by_stratum": {
+    "combined": {
+      "n": 20,
+      "correct": 14
+    },
+    "delay": {
+      "n": 20,
+      "correct": 15
+    },
+    "reduce": {
+      "n": 20,
+      "correct": 15
+    },
+    "retain": {
+      "n": 20,
+      "correct": 18
+    },
+    "status": {
+      "n": 20,
+      "correct": 20
+    },
+    "varying": {
+      "n": 20,
+      "correct": 2
+    }
+  }
+}

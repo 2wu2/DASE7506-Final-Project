@@ -1,0 +1,15 @@
+{
+  "state": "completed",
+  "completed_stages": [
+    "original_test_base",
+    "original_test_round3",
+    "original_test_report",
+    "arithmetic_generalization_base",
+    "arithmetic_generalization_round3",
+    "arithmetic_generalization_report"
+  ],
+  "total_stages": 6,
+  "stage": "arithmetic_generalization_report",
+  "log": "results\\final_evaluation_v1\\arithmetic_generalization_report.log",
+  "updated_utc": "2026-12-04T07:44:29.061897+00:00"
+}

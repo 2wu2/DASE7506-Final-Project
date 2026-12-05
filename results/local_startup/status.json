@@ -1,0 +1,81 @@
+{
+  "stage": "completed_startup_experiment",
+  "pid": 48516,
+  "steps": [
+    {
+      "name": "pilot",
+      "command": [
+        "C:\\Users\\25807\\Documents\\Codex\\2026-11-02\\new-chat\\work\\llm_experiment\\.venv\\Scripts\\python.exe",
+        "-m",
+        "experiment.run",
+        "--data",
+        "data/pilot.jsonl",
+        "--output",
+        "results/qwen7b_pilot",
+        "--repairs",
+        "1",
+        "--resume"
+      ],
+      "exit_code": 0,
+      "seconds": 113.95542750018649,
+      "log": "results\\local_startup\\pilot.log"
+    },
+    {
+      "name": "development_challenge",
+      "command": [
+        "C:\\Users\\25807\\Documents\\Codex\\2026-11-02\\new-chat\\work\\llm_experiment\\.venv\\Scripts\\python.exe",
+        "-m",
+        "experiment.run",
+        "--data",
+        "data/development_challenge.jsonl",
+        "--output",
+        "results/qwen7b_challenge",
+        "--repairs",
+        "1",
+        "--resume"
+      ],
+      "exit_code": 0,
+      "seconds": 123.37172379996628,
+      "log": "results\\local_startup\\development_challenge.log"
+    },
+    {
+      "name": "training_smoke",
+      "command": [
+        "C:\\Users\\25807\\Documents\\Codex\\2026-11-02\\new-chat\\work\\llm_experiment\\.venv\\Scripts\\python.exe",
+        "-m",
+        "experiment.train",
+        "--data",
+        "data/train.jsonl",
+        "--output",
+        "checkpoints/smoke7b",
+        "--limit",
+        "24",
+        "--max-steps",
+        "2"
+      ],
+      "exit_code": 0,
+      "seconds": 53.18215719982982,
+      "log": "results\\local_startup\\training_smoke.log"
+    },
+    {
+      "name": "pilot_tables",
+      "command": [
+        "C:\\Users\\25807\\Documents\\Codex\\2026-11-02\\new-chat\\work\\llm_experiment\\.venv\\Scripts\\python.exe",
+        "-m",
+        "experiment.report",
+        "--runs",
+        "results/rule_pilot",
+        "results/qwen7b_pilot",
+        "--output",
+        "results/pilot_tables"
+      ],
+      "exit_code": 0,
+      "seconds": 0.6871078000403941,
+      "log": "results\\local_startup\\pilot_tables.log"
+    }
+  ],
+  "started_utc": "2026-12-03T18:39:48.866251+00:00",
+  "purpose": "startup_pilot_and_training_compatibility_not_final_results",
+  "updated_utc": "2026-12-03T19:02:40.193258+00:00",
+  "downloaded_bytes": 15231299616
+}

@@ -1,0 +1,21 @@
+{
+  "seed": 75062026,
+  "n": {
+    "dev": 24,
+    "test": 120
+  },
+  "sha256": {
+    "dev": "9844d9a7a185997d9424771e073212d27ed6cc5cd937717c489a7557ef0c1f99",
+    "test": "7c858a53f7bd404bfd1becdf9a4bff6780ac43d7fb18b2cd0009e8bc0a9f672d"
+  },
+  "strata": [
+    "retain",
+    "reduce",
+    "varying",
+    "delay",
+    "combined",
+    "status"
+  ],
+  "purpose": "new synthetic reasoning evaluation after historical error analysis; no training",
+  "not_blind_to_task_design": true
+}

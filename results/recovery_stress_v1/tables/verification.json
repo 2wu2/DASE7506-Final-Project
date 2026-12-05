@@ -1,0 +1,8 @@
+{
+  "verified": true,
+  "raw_attempts_rescored": 606,
+  "decision_plans_replayed": 576,
+  "independent_reference_model_checked": true,
+  "new_llm_calls": 0,
+  "source_and_data_hashes_verified": true
+}

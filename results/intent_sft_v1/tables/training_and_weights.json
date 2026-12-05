@@ -1,0 +1,32 @@
+[
+  {
+    "arm": "ordinary",
+    "n": 600,
+    "optimizer_steps": 75,
+    "total_tokens": 351039,
+    "train_runtime_seconds": 121.5387,
+    "train_loss": 0.014365887156066796,
+    "peak_gpu_memory_bytes": 11138699776,
+    "weights": {
+      "sha256": "1c72a27a5bc3efd5500bce36d133fde18019f9ebc2c30de5bbc02b9c8d462475",
+      "finite_tensors": 112,
+      "nonzero_lora_B_tensors": 56,
+      "lora_B_joint_norm": 0.8886269666645
+    }
+  },
+  {
+    "arm": "paired",
+    "n": 600,
+    "optimizer_steps": 75,
+    "total_tokens": 350968,
+    "train_runtime_seconds": 121.7241,
+    "train_loss": 0.01557864653567473,
+    "peak_gpu_memory_bytes": 11120725504,
+    "weights": {
+      "sha256": "68d0b2cddbd09411051483228b1f28d26338e0c5d82c326419faf1877337c2e9",
+      "finite_tensors": 112,
+      "nonzero_lora_B_tensors": 56,
+      "lora_B_joint_norm": 0.8979142111242028
+    }
+  }
+]

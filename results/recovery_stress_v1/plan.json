@@ -1,0 +1,58 @@
+{
+  "kind": "paired_supply_disruption_reasoning_stress",
+  "created_utc": "2026-12-04T19:13:44.559900+00:00",
+  "models": [
+    "base",
+    "round3"
+  ],
+  "methods": [
+    "direct",
+    "calculator"
+  ],
+  "no_training": true,
+  "unchanged_prompts": true,
+  "adapter_sha256": "c6962eb07db5f00bf5777a54db048a1168c128fbff0e3fe00914eb9ef9572ee9",
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+    "packages": {
+      "torch": "2.8.0+cu128",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "bitsandbytes": "0.48.2",
+      "accelerate": "1.10.1",
+      "scipy": "1.16.3",
+      "numpy": "2.3.4"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "memory_bytes": 33670758400
+  },
+  "dataset_sha256": {
+    "dev": "01c9470a8471fa8503d8b46511a6ea7b33078d9fef0866c8d80100779c575a7f",
+    "test": "472c1db624fe19b0a12c66b1e6ddf083c2a9c49c5ff6b013c4f6e449a9611775"
+  },
+  "source_sha256": {
+    "experiment/recovery_stress.py": "c41a5e9307bc251dadae6d91e77724d52bd9961cc1d8383e3ec1d4f010e28b7f",
+    "experiment/recovery_stress_run.py": "ca8a387e7bf0663eafff1ba6f7b5e8145076f34168cb164190b7056a49c5bc2c",
+    "experiment/event_tool.py": "cddae9df6c9609bf0aa02adbc974f3d62f79838659bd170b919c28ff6c7d9b3d",
+    "experiment/optimization_v2_run.py": "5bd4056e6da4b53a696dffe49e8abb0e6a801da622dabc3cb9384c8292306c78",
+    "experiment/data.py": "679e12a56910650cf0a5152cca3b4e4f55e1ca53f0e19108ca389ecbf5fbb313",
+    "experiment/evaluation.py": "037cdfa74140d77791d3cdfcf84f5f97c7d88c4d7550efd4eef45ac2e6e483aa",
+    "experiment/planning.py": "61585dbd4b57803bc9d9ad8f43f305dd14da551d1385252727f98bf9501e6c6d",
+    "experiment/prompts.py": "a78e90a1aa6fd3b913a18e200455bedc3cb4c6a7c5a9c351a163972312378a72",
+    "experiment/model.py": "5b2e207d22ffeaba24290eb118b92873e07be1c40468e31d1c5859a7412ae488",
+    "experiment/batch_inference.py": "692658ff4f8112206269705bb36d03f93d0686b24e8a1bc0c720eaaa411c32ec",
+    "configs/strong_prompt.json": "cf1947fb7259d7cea282deaf52ba729ba3e4be53766420eca87b31fba588288d",
+    "RECOVERY_STRESS_PROTOCOL.md": "49bf95c2901e06817495f74f65f59e05161a7e30cb2500903f65578695dd760b"
+  },
+  "batch_size": 8,
+  "max_new_tokens": 384,
+  "max_repairs": 1,
+  "dev_gate_final_format_valid_min": 0.9,
+  "rules": [
+    "No accuracy based selection",
+    "No hidden oracle in model inputs or feedback",
+    "Report pair accuracy and all failures"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "method": "ported_optiguide_restricted",
+  "adapter": "checkpoints/intent_paired_seed7506",
+  "config": {
+    "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+    "quantized": true,
+    "seed": 7506,
+    "max_new_tokens": 384,
+    "prompt_version": "v2"
+  },
+  "protocol": "v3_batched_post_audit",
+  "pilot": false,
+  "batch_size": 8,
+  "cpu_executor_workers": 4,
+  "system_prompt": "You are a chatbot to:\n(1) write Python code to answer users questions for supply chain-related coding\nproject;\n(2) explain solutions from a pyomo Python solver.\n\n--- SOURCE CODE ---\nimport time\n\nfrom pyomo.environ import (ConcreteModel, Constraint, Integers, Objective,\n                           SolverFactory, TerminationCondition, Var, minimize)\n\n# Example data\ncapacity_in_supplier = {'supplier1': 150, 'supplier2': 50, 'supplier3': 100}\nshipping_cost_from_supplier_to_roastery = {\n    ('supplier1', 'roastery1'): 5,\n    ('supplier1', 'roastery2'): 4,\n    ('supplier2', 'roastery1'): 6,\n    ('supplier2', 'roastery2'): 3,\n    ('supplier3', 'roastery1'): 2,\n    ('supplier3', 'roastery2'): 7\n}\nroasting_cost_light = {'roastery1': 3, 'roastery2': 5}\nroasting_cost_dark = {'roastery1': 5, 'roastery2': 6}\nshipping_cost_from_roastery_to_cafe = {\n    ('roastery1', 'cafe1'): 5,\n    ('roastery1', 'cafe2'): 3,\n    ('roastery1', 'cafe3'): 6,\n    ('roastery2', 'cafe1'): 4,\n    ('roastery2', 'cafe2'): 5,\n    ('roastery2', 'cafe3'): 2\n}\nlight_coffee_needed_for_cafe = {'cafe1': 20, 'cafe2': 30, 'cafe3': 40}\ndark_coffee_needed_for_cafe = {'cafe1': 20, 'cafe2': 20, 'cafe3': 100}\n\n# Create a new model\nmodel = ConcreteModel()\n\n# OPTIGUIDE DATA CODE GOES HERE\n\n# Variables\nmodel.x = Var(shipping_cost_from_supplier_to_roastery.keys(),\n              domain=Integers,\n              bounds=(0, None))\nmodel.y_light = Var(shipping_cost_from_roastery_to_cafe.keys(),\n                    domain=Integers,\n                    bounds=(0, None))\nmodel.y_dark = Var(shipping_cost_from_roastery_to_cafe.keys(),\n                   domain=Integers,\n                   bounds=(0, None))\n\n# Objective\nmodel.obj = Objective(\n    expr=sum(model.x[i] * shipping_cost_from_supplier_to_roastery[i]\n             for i in shipping_cost_from_supplier_to_roastery) +\n    sum(roasting_cost_light[r] * model.y_light[r, c] +\n        roasting_cost_dark[r] * model.y_dark[r, c]\n        for r, c in shipping_cost_from_roastery_to_cafe) + sum(\n            (model.y_light[j] + model.y_dark[j]) *\n            shipping_cost_from_roastery_to_cafe[j]\n            for j in shipping_cost_from_roastery_to_cafe),\n    sense=minimize)\n\n# Constraints\n\n\ndef flow_constraint(model, r):\n    return sum(model.x[i] for i in shipping_cost_from_supplier_to_roastery\n               if i[1] == r) == sum(\n                   model.y_light[j] + model.y_dark[j]\n                   for j in shipping_cost_from_roastery_to_cafe if j[0] == r)\n\n\ndef supply_constraint(model, s):\n    return sum(model.x[i] for i in shipping_cost_from_supplier_to_roastery\n               if i[0] == s) <= capacity_in_supplier[s]\n\n\ndef light_demand_constraint(model, c):\n    return sum(model.y_light[j] for j in shipping_cost_from_roastery_to_cafe\n               if j[1] == c) >= light_coffee_needed_for_cafe[c]\n\n\ndef dark_demand_constraint(model, c):\n    return sum(model.y_dark[j] for j in shipping_cost_from_roastery_to_cafe\n               if j[1] == c) >= dark_coffee_needed_for_cafe[c]\n\n\nroasteries = list(\n    set(i[1] for i in shipping_cost_from_supplier_to_roastery.keys()))\nsuppliers = list(\n    set(i[0] for i in shipping_cost_from_supplier_to_roastery.keys()))\ncafes = list(set(i[1] for i in shipping_cost_from_roastery_to_cafe.keys()))\n\nmodel.FlowConstraint = Constraint(roasteries, rule=flow_constraint)\nmodel.SupplyConstraint = Constraint(suppliers, rule=supply_constraint)\nmodel.LightDemandConstraint = Constraint(cafes, rule=light_demand_constraint)\nmodel.DarkDemandConstraint = Constraint(cafes, rule=dark_demand_constraint)\n\n# OPTIGUIDE CONSTRAINT CODE GOES HERE\n\n\n--- DOC STR ---\n\n---\n\nHere are some example questions and their answers and codes:\n--- EXAMPLES ---\n\n---\n\nThe execution result of the original source code is below.\n--- Original Result ---\nOriginal optimal objective: 2470.\n\nNote that your written code will be added to the lines with substring:\n\"# OPTIGUIDE *** CODE GOES HERE\"\nSo, you don't need to write other code, such as m.optimize() or m.update().\nYou just need to write code snippet in ```python ...``` block.\n\nBe mindful that order of the code, because some variables might not be defined\nyet when your code is inserted into the source code.\n\nFor a question asking why a particular supplier is used for a roastery, evaluate the counterfactual that forbids that supplier-to-roastery lane. Preserve every unrelated coefficient and constraint.\nFINAL OUTPUT CONTRACT: output only the small amendment snippet in one Python code block. The host constructs and solves the model; you must NOT write solve calls, print calls, imports, functions or model creation.\nFor numeric data changes use the existing global dictionaries, before model construction. Data-entry +=, -=, *= and /= are accepted.\nFor added constraints use model.user_<name> = Constraint(expr=...) or model.user_constraints = ConstraintList() and model.user_constraints.add(...), after model construction.\nIterate only over fixed lists suppliers, roasteries, cafes or existing public model dictionaries (including keys/items). Boolean and/or filters over their keys are supported. Constraint, ConstraintList, sum and the existing data dictionaries' keys/items are supported. The host's execution restrictions reject other calls.\nFormat-only DATA example (do not copy the example values unless requested):\n```python\ncapacity_in_supplier['supplier2'] *= 0.75\n```\nFormat-only CONSTRAINT example (do not copy unless requested):\n```python\nmodel.user_lane = Constraint(expr=model.x['supplier3','roastery2'] == 0)\n```\nChoose one relevant amendment, not both examples. Stop immediately after its closing code fence. No solve or print is needed: the host will solve and score the amended model.\n",
+  "public_source_sha256": "6033a654fe36cc4f22e711e91b55721b813b0d6ca194064e1396e4ed189e01c9",
+  "questions_sha256": "0f9f7cba1e8ec16e27b0e4a654121a52b51fe104a30836c5be6fed8445ad37c2",
+  "n": 273,
+  "max_repairs": 1,
+  "original_optiguide_full_reproduction": false,
+  "limits": "Fixed dictionaries and boolean filters added; imports/IO/private names/solve/print remain restricted.",
+  "batch_timing": "Per-case generation seconds equally allocate shared batch time; not individual latency.",
+  "warning": "Post-audit calibrated evaluation of reused public data, not new blind evidence.",
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+    "packages": {
+      "torch": "2.8.0+cu128",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "bitsandbytes": "0.48.2",
+      "accelerate": "1.10.1",
+      "scipy": "1.16.3",
+      "numpy": "2.3.4"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "memory_bytes": 33670758400
+  }
+}

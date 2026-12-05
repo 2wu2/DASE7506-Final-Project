@@ -1,0 +1,28 @@
+{
+  "seed": 75062040,
+  "n": {
+    "ordinary": 600,
+    "paired": 600,
+    "dev": 60,
+    "test": 120
+  },
+  "sha256": {
+    "ordinary": "f3fd41e6598685c9c2d8ee5cd75c48886028ee7b6769b53ac80e96499984585b",
+    "paired": "31bf4dba0a1e52adf3db32c3fc9b98297ac0ecc248c01aa7e8f12299131035ad",
+    "dev": "402ab509326981d387bf266d57afecb132545c98e67f17f921819fdda27b164f",
+    "test": "53da44c7ec8285af7dcea4cfd48023ff30dab339838fe0f12171588e718444ea"
+  },
+  "strata": [
+    "percentage",
+    "revision",
+    "withdrawal",
+    "appointment",
+    "combined",
+    "clarification"
+  ],
+  "train_arms": "same n and semantic strata; ordinary contexts independent, paired context shared across variants",
+  "not_contrastive_loss": true,
+  "test_and_dev_have_new_wording": true,
+  "historical_errors_informed_design": true,
+  "no_public_evaluation_data_in_training": true
+}

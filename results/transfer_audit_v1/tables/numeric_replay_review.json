@@ -1,0 +1,114 @@
+{
+  "strict_record_sha256": "e9dce7a95da3baac5ec730a6e99708be81a50bc89676a6c20141883c2ac4a4cd",
+  "fingerprint": "3c32e22e6619d71ba80c811b0b8c3394355addc37a5d85845663600693455d2b",
+  "reviewed_numeric_variations": [
+    {
+      "run": "coffee_ported_optiguide_restricted_ordinary",
+      "id": "optiguide:coffee:0143",
+      "attempt": 0,
+      "fresh": {
+        "status": "optimal",
+        "objective": 2510.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration"
+      },
+      "cached_execution": {
+        "status": "optimal",
+        "objective": 2570.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration",
+        "executor_seconds": 0.9181951370555907
+      },
+      "answer_match_same": true,
+      "executable_same": true
+    },
+    {
+      "run": "coffee_ported_optiguide_restricted_ordinary",
+      "id": "optiguide:coffee:0251",
+      "attempt": 0,
+      "fresh": {
+        "status": "optimal",
+        "objective": 2940.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration"
+      },
+      "cached_execution": {
+        "status": "optimal",
+        "objective": 2850.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration",
+        "executor_seconds": 1.0394064750289544
+      },
+      "answer_match_same": true,
+      "executable_same": true
+    },
+    {
+      "run": "coffee_ported_optiguide_restricted_paired",
+      "id": "optiguide:coffee:0115",
+      "attempt": 0,
+      "fresh": {
+        "status": "optimal",
+        "objective": 3020.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration"
+      },
+      "cached_execution": {
+        "status": "optimal",
+        "objective": 2470.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration",
+        "executor_seconds": 1.2680605329805985
+      },
+      "answer_match_same": true,
+      "executable_same": true
+    },
+    {
+      "run": "coffee_ported_optiguide_restricted_paired",
+      "id": "optiguide:coffee:0249",
+      "attempt": 0,
+      "fresh": {
+        "status": "optimal",
+        "objective": 2760.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration"
+      },
+      "cached_execution": {
+        "status": "optimal",
+        "objective": 2950.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration",
+        "executor_seconds": 0.9592060960130766
+      },
+      "answer_match_same": true,
+      "executable_same": true
+    }
+  ],
+  "blocking_mismatches": [],
+  "answer_and_execution_agree_for_all": true,
+  "hash_seed_audit": "hash_seed_audit.json",
+  "explanation": "Host entity lists originate from sets; invalid generated loops overwrite the same Pyomo component, so the last surviving constraint can depend on hash order."
+}

@@ -1,0 +1,12 @@
+{
+  "kind": "descriptive_historical_error_analysis",
+  "fresh_llm_calls": 0,
+  "labels": "multilabel observed output differences, not inferred internal causes",
+  "source_run": "external_coffee_v3_cloud and final_evaluation_v1",
+  "new_data_exact_overlap_check": {
+    "new_cases": 144,
+    "prior_unique_inputs": 1314,
+    "exact_input_overlaps": 0
+  },
+  "cpu_tests_passed": 60
+}

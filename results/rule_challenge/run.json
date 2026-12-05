@@ -1,0 +1,6 @@
+{
+  "model_id": "deterministic_regex_not_llm",
+  "revision": "47c49a536d7a13fafccbad56132faa023376e21fa2aaa5905a7e7ee82de75bdd",
+  "data_sha256": "984ed8bf610cfdd7a656f4a6fe59894028c53d323d7d6f5e3da392f6bd72d658",
+  "framework": "rule_baseline"
+}

@@ -1,0 +1,12 @@
+model,dataset,n,first_accuracy,final_accuracy
+base,hard_development60,60,0.75,0.75
+base,easy_development60,60,1.0,1.0
+base,challenge_development24,24,0.8333333333333334,0.9166666666666666
+round1_easy600,hard_development60,60,0.6666666666666666,0.6666666666666666
+round1_easy600,easy_development60,60,1.0,1.0
+round1_easy600,challenge_development24,24,0.8333333333333334,0.8333333333333334
+round2_gold60,hard_development60,60,0.75,0.75
+round2_gold60,challenge_development24,24,0.8333333333333334,0.9166666666666666
+round3_hard_replay360,hard_development60,60,0.8833333333333333,0.8833333333333333
+round3_hard_replay360,easy_development60,60,1.0,1.0
+round3_hard_replay360,challenge_development24,24,0.9166666666666666,0.9166666666666666

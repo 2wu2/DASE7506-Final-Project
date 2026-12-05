@@ -1,0 +1,59 @@
+{
+  "kind": "post_audit_v3_batched_exploratory_fresh_interaction",
+  "batch_size": 8,
+  "cpu_executor_workers": 4,
+  "batch_benchmark_sha256": "5748aab21faa2d889085bd255f0c202defac05970cc219c0695e5ea33cf9b71b",
+  "adapter_sha256": "c6962eb07db5f00bf5777a54db048a1168c128fbff0e3fe00914eb9ef9572ee9",
+  "weights_frozen": true,
+  "pilot_n": 14,
+  "pilot_sha256": "4be1caee51111406877e5ac24346de9a464e176cd242554ff08369f24ddeafec",
+  "pilot_gate": {
+    "first_executable_min": 0.8,
+    "final_executable_min": 0.9,
+    "applies_to": "every model/interface pilot, no accuracy-based selection"
+  },
+  "full_evaluation": "all 273 official coffee questions per run; four fixed runs",
+  "methods": [
+    "structured",
+    "ported_optiguide_restricted"
+  ],
+  "models": [
+    "base",
+    "round3"
+  ],
+  "changes": [
+    "v2 lossless normalization",
+    "bare single-operation JSON / amendment-only Python contract",
+    "same mathematical source with both insertion markers, no host solve/print footer",
+    "bounded dictionary iteration and boolean filters"
+  ],
+  "inference": {
+    "greedy": true,
+    "seed": 7506,
+    "writer_new_tokens": 384,
+    "guard_new_tokens": 16,
+    "max_repairs": 1
+  },
+  "baseline": "Official OptiGuide prompt-based restricted port, not native full implementation.",
+  "rules": [
+    "No training or model changes.",
+    "Stop if any pilot fails gate.",
+    "Do not change this recipe based on full benchmark outcomes.",
+    "Do not describe reused public questions as new blind evaluation.",
+    "Keep all failures and report execution coverage."
+  ],
+  "versions": {
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.1",
+    "peft": "0.17.1",
+    "pyomo": "6.9.5",
+    "highspy": "1.12.0"
+  },
+  "source_sha256": {
+    "experiment/coffee_run_v3.py": "71d476b13fa822d41db6fe845d3bf94a8a7915995f9991381fdce123a9213211",
+    "experiment/coffee_interface_v3.py": "36b13d0198e733d3a41a886721e573e130f2acbe3a539513e57ffd2d45a83a18",
+    "experiment/coffee_report_v3.py": "9ca0e2a7ce1211e7895e5302f9d1c0f025b4e24082b39b0b2042626d8101949c",
+    "experiment/coffee_protocol_v3.py": "57dad26c3f8f2124bd61baa714580185ddfc5b42737b6fc960c9166f8bd545c2",
+    "experiment/batch_inference.py": "692658ff4f8112206269705bb36d03f93d0686b24e8a1bc0c720eaaa411c32ec"
+  }
+}

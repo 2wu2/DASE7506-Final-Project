@@ -1,0 +1,1134 @@
+{
+  "kind": "posthoc_fixed_output_order_sensitivity",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "unique_normalized_snippets": 227,
+  "executor_sha256": {
+    "experiment/coffee_run_v3.py": "71d476b13fa822d41db6fe845d3bf94a8a7915995f9991381fdce123a9213211",
+    "experiment/coffee_protocol_v3.py": "57dad26c3f8f2124bd61baa714580185ddfc5b42737b6fc960c9166f8bd545c2",
+    "experiment/coffee_interface_v3.py": "36b13d0198e733d3a41a886721e573e130f2acbe3a539513e57ffd2d45a83a18",
+    "experiment/coffee_interface_v2.py": "6202e4abd01c91efe604a51a91c9b74c2080f1cb9fe7a6e6f3d487403389ff6e",
+    "experiment/coffee_interface.py": "06a00762c92cfdc12dbf0f13d8cd0efcdc83f97a5d04179237c2fae8dcc50f56",
+    "experiment/coffee_run.py": "b1706bf4dd10bc33b7e963b7f29aa89d4eda043d71a3fc85b6dfbb3d77fb465c",
+    "experiment/coffee_run_v2.py": "006cfc906ec4f7df94b7f4d4e4b8eec7270574ca6e405ec473874afbb226610d",
+    "experiment/coffee_reference.py": "0db928ff6b0ac541f7cb17e180284bc72fac2ee8859a6d7a73d102433a632d24"
+  },
+  "source_model_sha256": "507e899464305223b7c9a46d9628900e3318f72b1119023b00de6cd94bf644cd",
+  "summary": [
+    {
+      "model": "base",
+      "archived_final_correct": 168,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fixed_output_final_correct_by_seed": [
+        168,
+        168,
+        168,
+        168,
+        168,
+        168,
+        168,
+        168
+      ],
+      "fixed_output_executable_by_seed": [
+        240,
+        240,
+        240,
+        240,
+        240,
+        240,
+        240,
+        240
+      ],
+      "observed_accuracy_count_range": [
+        168,
+        168
+      ]
+    },
+    {
+      "model": "round3",
+      "archived_final_correct": 173,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fixed_output_final_correct_by_seed": [
+        173,
+        173,
+        173,
+        173,
+        173,
+        173,
+        173,
+        173
+      ],
+      "fixed_output_executable_by_seed": [
+        235,
+        235,
+        235,
+        235,
+        235,
+        235,
+        235,
+        235
+      ],
+      "observed_accuracy_count_range": [
+        173,
+        173
+      ]
+    },
+    {
+      "model": "ordinary",
+      "archived_final_correct": 167,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fixed_output_final_correct_by_seed": [
+        167,
+        167,
+        167,
+        167,
+        167,
+        167,
+        167,
+        167
+      ],
+      "fixed_output_executable_by_seed": [
+        237,
+        237,
+        237,
+        237,
+        237,
+        237,
+        237,
+        237
+      ],
+      "observed_accuracy_count_range": [
+        167,
+        167
+      ]
+    },
+    {
+      "model": "paired",
+      "archived_final_correct": 162,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fixed_output_final_correct_by_seed": [
+        162,
+        162,
+        162,
+        162,
+        162,
+        162,
+        162,
+        162
+      ],
+      "fixed_output_executable_by_seed": [
+        234,
+        234,
+        234,
+        234,
+        234,
+        234,
+        234,
+        234
+      ],
+      "observed_accuracy_count_range": [
+        162,
+        162
+      ]
+    }
+  ],
+  "variable_executions": [
+    {
+      "model": "base",
+      "id": "optiguide:coffee:0115",
+      "attempt": 0,
+      "is_final": true,
+      "archived_execution": {
+        "status": "optimal",
+        "objective": 3020.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration",
+        "executor_seconds": 1.6724257209571078
+      },
+      "by_seed": [
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 3020.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2470.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2470.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 3020.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 3020.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2470.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 3020.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2470.0
+        }
+      ],
+      "answer_match_by_seed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "model": "base",
+      "id": "optiguide:coffee:0138",
+      "attempt": 0,
+      "is_final": true,
+      "archived_execution": {
+        "status": "optimal",
+        "objective": 2820.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration",
+        "executor_seconds": 1.2718414620030671
+      },
+      "by_seed": [
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2820.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2820.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2470.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2470.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2470.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2470.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2820.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2820.0
+        }
+      ],
+      "answer_match_by_seed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "model": "base",
+      "id": "optiguide:coffee:0143",
+      "attempt": 0,
+      "is_final": true,
+      "archived_execution": {
+        "status": "optimal",
+        "objective": 2510.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration",
+        "executor_seconds": 0.8014624859206378
+      },
+      "by_seed": [
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2510.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2510.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2510.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        }
+      ],
+      "answer_match_by_seed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "model": "base",
+      "id": "optiguide:coffee:0249",
+      "attempt": 0,
+      "is_final": true,
+      "archived_execution": {
+        "status": "optimal",
+        "objective": 2570.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration",
+        "executor_seconds": 1.2412792729446664
+      },
+      "by_seed": [
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2810.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2810.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2810.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        }
+      ],
+      "answer_match_by_seed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "model": "base",
+      "id": "optiguide:coffee:0251",
+      "attempt": 0,
+      "is_final": true,
+      "archived_execution": {
+        "status": "optimal",
+        "objective": 2940.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration",
+        "executor_seconds": 1.2337929550558329
+      },
+      "by_seed": [
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2940.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2850.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2850.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2850.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2940.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2940.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2850.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2850.0
+        }
+      ],
+      "answer_match_by_seed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "model": "round3",
+      "id": "optiguide:coffee:0143",
+      "attempt": 0,
+      "is_final": true,
+      "archived_execution": {
+        "status": "optimal",
+        "objective": 2510.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration",
+        "executor_seconds": 0.7583249810850248
+      },
+      "by_seed": [
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2510.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2510.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2510.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        }
+      ],
+      "answer_match_by_seed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "model": "round3",
+      "id": "optiguide:coffee:0249",
+      "attempt": 0,
+      "is_final": true,
+      "archived_execution": {
+        "status": "optimal",
+        "objective": 2950.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration",
+        "executor_seconds": 1.031075295060873
+      },
+      "by_seed": [
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2950.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2950.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2760.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2760.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2470.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2470.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2950.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2950.0
+        }
+      ],
+      "answer_match_by_seed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "model": "round3",
+      "id": "optiguide:coffee:0251",
+      "attempt": 0,
+      "is_final": true,
+      "archived_execution": {
+        "status": "optimal",
+        "objective": 2850.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration",
+        "executor_seconds": 1.0151202250272036
+      },
+      "by_seed": [
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2940.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2850.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2850.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2850.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2940.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2940.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2850.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2850.0
+        }
+      ],
+      "answer_match_by_seed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "model": "ordinary",
+      "id": "optiguide:coffee:0143",
+      "attempt": 0,
+      "is_final": true,
+      "archived_execution": {
+        "status": "optimal",
+        "objective": 2570.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration",
+        "executor_seconds": 0.9181951370555907
+      },
+      "by_seed": [
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2510.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2510.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2510.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        }
+      ],
+      "answer_match_by_seed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "model": "ordinary",
+      "id": "optiguide:coffee:0249",
+      "attempt": 0,
+      "is_final": true,
+      "archived_execution": {
+        "status": "optimal",
+        "objective": 2810.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration",
+        "executor_seconds": 1.0628522750921547
+      },
+      "by_seed": [
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2810.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2810.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2810.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        }
+      ],
+      "answer_match_by_seed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "model": "ordinary",
+      "id": "optiguide:coffee:0251",
+      "attempt": 0,
+      "is_final": true,
+      "archived_execution": {
+        "status": "optimal",
+        "objective": 2850.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration",
+        "executor_seconds": 1.0394064750289544
+      },
+      "by_seed": [
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2940.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2850.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2850.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2850.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2940.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2940.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2850.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2850.0
+        }
+      ],
+      "answer_match_by_seed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "model": "paired",
+      "id": "optiguide:coffee:0115",
+      "attempt": 0,
+      "is_final": true,
+      "archived_execution": {
+        "status": "optimal",
+        "objective": 2470.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration",
+        "executor_seconds": 1.2680605329805985
+      },
+      "by_seed": [
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 3020.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2470.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2470.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 3020.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 3020.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2470.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 3020.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2470.0
+        }
+      ],
+      "answer_match_by_seed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "model": "paired",
+      "id": "optiguide:coffee:0143",
+      "attempt": 0,
+      "is_final": true,
+      "archived_execution": {
+        "status": "optimal",
+        "objective": 2510.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration",
+        "executor_seconds": 0.8622649939497933
+      },
+      "by_seed": [
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2510.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2510.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2510.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2570.0
+        }
+      ],
+      "answer_match_by_seed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "model": "paired",
+      "id": "optiguide:coffee:0249",
+      "attempt": 0,
+      "is_final": true,
+      "archived_execution": {
+        "status": "optimal",
+        "objective": 2950.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration",
+        "executor_seconds": 0.9592060960130766
+      },
+      "by_seed": [
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2950.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2950.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2760.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2760.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2470.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2470.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2950.0
+        },
+        {
+          "executable": true,
+          "status": "optimal",
+          "objective": 2950.0
+        }
+      ],
+      "answer_match_by_seed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "limitation": "Eight chosen seeds are not exhaustive; fixed archived guard/repair decisions retained, not full interaction regeneration."
+}

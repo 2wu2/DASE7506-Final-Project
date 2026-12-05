@@ -1,0 +1,18 @@
+{
+  "seed": 750612,
+  "n": 360,
+  "hard_n": 240,
+  "easy_replay_n": 120,
+  "kind_counts": {
+    "ambiguous": 78,
+    "capacity": 78,
+    "delay": 78,
+    "irrelevant": 78,
+    "combined": 48
+  },
+  "data_sha256": "260259fd05be94b1e2c89576bd1368fa6747bf61ef3195fb4bae9074ef190690",
+  "source_hard_sha256": "84af110c7f1f55d7d509e1aa0f3716aa768ec9ebe3e11038171d99dcfeb4603c",
+  "source_easy_sha256": "014faf99391f3e9cd2eaf587f62253ef4b7aed3f25f15a19eb31c90c5ee46096",
+  "target_source": "independent synthetic event reference, not model outputs",
+  "final_or_external_test_used": false
+}

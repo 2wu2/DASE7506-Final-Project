@@ -1,0 +1,14 @@
+{
+  "run": "structured_round3",
+  "n": 273,
+  "original_first_answer_accuracy": 0.0,
+  "replayed_first_answer_accuracy": 0.9194139194139194,
+  "original_final_answer_accuracy": 0.47985347985347987,
+  "replayed_saved_final_answer_accuracy": 0.4835164835164835,
+  "earliest_executable_saved_answer_accuracy": 0.9194139194139194,
+  "first_executable_rate": 0.989010989010989,
+  "new_llm_calls": 0,
+  "first_operation_accuracy": 0.8754578754578755,
+  "saved_final_operation_accuracy": 0.43956043956043955,
+  "earliest_executable_saved_operation_accuracy": 0.8754578754578755
+}

@@ -1,0 +1,62 @@
+{
+  "fingerprint": "3c32e22e6619d71ba80c811b0b8c3394355addc37a5d85845663600693455d2b",
+  "unique_outputs": 643,
+  "mismatches": [
+    {
+      "run": "coffee_ported_optiguide_restricted_ordinary",
+      "id": "optiguide:coffee:0143",
+      "attempt": 0,
+      "fresh": {
+        "status": "optimal",
+        "objective": 2510.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration"
+      }
+    },
+    {
+      "run": "coffee_ported_optiguide_restricted_ordinary",
+      "id": "optiguide:coffee:0251",
+      "attempt": 0,
+      "fresh": {
+        "status": "optimal",
+        "objective": 2940.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration"
+      }
+    },
+    {
+      "run": "coffee_ported_optiguide_restricted_paired",
+      "id": "optiguide:coffee:0115",
+      "attempt": 0,
+      "fresh": {
+        "status": "optimal",
+        "objective": 3020.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration"
+      }
+    },
+    {
+      "run": "coffee_ported_optiguide_restricted_paired",
+      "id": "optiguide:coffee:0249",
+      "attempt": 0,
+      "fresh": {
+        "status": "optimal",
+        "objective": 2760.0,
+        "executable": true,
+        "normalizations": [
+          "extracted_single_python_block_from_prose"
+        ],
+        "executor_version": "v3_bounded_dictionary_iteration"
+      }
+    }
+  ]
+}

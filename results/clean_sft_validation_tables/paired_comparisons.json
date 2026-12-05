@@ -1,0 +1,22 @@
+[
+  {
+    "baseline": "results\\base_v2_validation",
+    "run": "results\\clean_sft_v2_validation",
+    "stage": "first_score",
+    "mean_paired_accuracy_difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "baseline": "results\\base_v2_validation",
+    "run": "results\\clean_sft_v2_validation",
+    "stage": "final_score",
+    "mean_paired_accuracy_difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "state": "completed",
+  "phase": "results_saved",
+  "first_generated": 273,
+  "repairs_generated": 32,
+  "expected": 273,
+  "repair_expected": 32,
+  "updated_utc": "2026-12-04T20:37:44.677562+00:00"
+}

@@ -1,0 +1,220 @@
+{
+  "test": [
+    {
+      "run": "test_base_direct",
+      "split": "test",
+      "model": "base",
+      "method": "direct",
+      "n": 120,
+      "first_correct": 48,
+      "final_correct": 48,
+      "pairs_all_correct": 17,
+      "pairs_n": 60,
+      "protected_components_preserved": 115,
+      "reference_plan_feasible": 83,
+      "plan_denominator": 120,
+      "conditional_mean_relative_cost_gap": 0.005611983965244782,
+      "cost_gap_n": 83,
+      "llm_calls": 131,
+      "repairs": 11,
+      "output_tokens": 12470,
+      "generation_seconds": 64.90507978014648,
+      "improved_by_repair": 0,
+      "damaged_by_repair": 0,
+      "by_stratum": {
+        "by_vs_to": {
+          "n": 20,
+          "correct": 4
+        },
+        "combined_scope": {
+          "n": 20,
+          "correct": 2
+        },
+        "delay_replacement": {
+          "n": 20,
+          "correct": 20
+        },
+        "revision": {
+          "n": 20,
+          "correct": 3
+        },
+        "varying_limits": {
+          "n": 20,
+          "correct": 6
+        },
+        "withdrawal": {
+          "n": 20,
+          "correct": 13
+        }
+      }
+    },
+    {
+      "run": "test_base_calculator",
+      "split": "test",
+      "model": "base",
+      "method": "calculator",
+      "n": 120,
+      "first_correct": 112,
+      "final_correct": 112,
+      "pairs_all_correct": 52,
+      "pairs_n": 60,
+      "protected_components_preserved": 120,
+      "reference_plan_feasible": 114,
+      "plan_denominator": 120,
+      "conditional_mean_relative_cost_gap": 0.0,
+      "cost_gap_n": 114,
+      "llm_calls": 120,
+      "repairs": 0,
+      "output_tokens": 8380,
+      "generation_seconds": 40.09797081013676,
+      "improved_by_repair": 0,
+      "damaged_by_repair": 0,
+      "by_stratum": {
+        "by_vs_to": {
+          "n": 20,
+          "correct": 12
+        },
+        "combined_scope": {
+          "n": 20,
+          "correct": 20
+        },
+        "delay_replacement": {
+          "n": 20,
+          "correct": 20
+        },
+        "revision": {
+          "n": 20,
+          "correct": 20
+        },
+        "varying_limits": {
+          "n": 20,
+          "correct": 20
+        },
+        "withdrawal": {
+          "n": 20,
+          "correct": 20
+        }
+      }
+    },
+    {
+      "run": "test_round3_direct",
+      "split": "test",
+      "model": "round3",
+      "method": "direct",
+      "n": 120,
+      "first_correct": 47,
+      "final_correct": 47,
+      "pairs_all_correct": 16,
+      "pairs_n": 60,
+      "protected_components_preserved": 120,
+      "reference_plan_feasible": 90,
+      "plan_denominator": 120,
+      "conditional_mean_relative_cost_gap": 0.008000434652851865,
+      "cost_gap_n": 90,
+      "llm_calls": 120,
+      "repairs": 0,
+      "output_tokens": 5479,
+      "generation_seconds": 33.1764357452048,
+      "improved_by_repair": 0,
+      "damaged_by_repair": 0,
+      "by_stratum": {
+        "by_vs_to": {
+          "n": 20,
+          "correct": 4
+        },
+        "combined_scope": {
+          "n": 20,
+          "correct": 3
+        },
+        "delay_replacement": {
+          "n": 20,
+          "correct": 20
+        },
+        "revision": {
+          "n": 20,
+          "correct": 3
+        },
+        "varying_limits": {
+          "n": 20,
+          "correct": 5
+        },
+        "withdrawal": {
+          "n": 20,
+          "correct": 12
+        }
+      }
+    },
+    {
+      "run": "test_round3_calculator",
+      "split": "test",
+      "model": "round3",
+      "method": "calculator",
+      "n": 120,
+      "first_correct": 101,
+      "final_correct": 115,
+      "pairs_all_correct": 55,
+      "pairs_n": 60,
+      "protected_components_preserved": 120,
+      "reference_plan_feasible": 115,
+      "plan_denominator": 120,
+      "conditional_mean_relative_cost_gap": 0.0,
+      "cost_gap_n": 115,
+      "llm_calls": 134,
+      "repairs": 14,
+      "output_tokens": 5246,
+      "generation_seconds": 32.141481101629324,
+      "improved_by_repair": 14,
+      "damaged_by_repair": 0,
+      "by_stratum": {
+        "by_vs_to": {
+          "n": 20,
+          "correct": 15
+        },
+        "combined_scope": {
+          "n": 20,
+          "correct": 20
+        },
+        "delay_replacement": {
+          "n": 20,
+          "correct": 20
+        },
+        "revision": {
+          "n": 20,
+          "correct": 20
+        },
+        "varying_limits": {
+          "n": 20,
+          "correct": 20
+        },
+        "withdrawal": {
+          "n": 20,
+          "correct": 20
+        }
+      }
+    }
+  ],
+  "comparisons": {
+    "base": {
+      "n_instances": 120,
+      "n_pairs": 60,
+      "improved": 65,
+      "regressed": 1,
+      "accuracy_difference": 0.5333333333333333,
+      "stratified_pair_cluster_ci95": [
+        0.4583333333333333,
+        0.6
+      ]
+    },
+    "round3": {
+      "n_instances": 120,
+      "n_pairs": 60,
+      "improved": 68,
+      "regressed": 0,
+      "accuracy_difference": 0.5666666666666667,
+      "stratified_pair_cluster_ci95": [
+        0.49166666666666664,
+        0.6333333333333333
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "baseline": "results\\final_evaluation_v1\\original_test_base",
+    "run": "results\\final_evaluation_v1\\original_test_round3",
+    "stage": "first_score",
+    "mean_paired_accuracy_difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "baseline": "results\\final_evaluation_v1\\original_test_base",
+    "run": "results\\final_evaluation_v1\\original_test_round3",
+    "stage": "final_score",
+    "mean_paired_accuracy_difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  }
+]

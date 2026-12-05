@@ -1,0 +1,12 @@
+{
+  "verified": true,
+  "wording_attempts_rescored": 1083,
+  "cached_coffee_answers_rescored": 2184,
+  "fresh_coffee_independently_reexecuted": true,
+  "new_llm_calls": 0,
+  "source_data_and_weight_hashes_verified": true,
+  "unique_coffee_outputs": 643,
+  "exact_numeric_replay": false,
+  "numeric_variations_reviewed": 4,
+  "hash_seed_final_scores_stable_for_tested_seeds": true
+}

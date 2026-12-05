@@ -1,0 +1,13 @@
+{
+  "state": "stopped_protocol_gate",
+  "completed": [
+    "event_dev_base_direct",
+    "event_dev_base_calculator",
+    "event_test_base_direct",
+    "event_test_base_calculator",
+    "orqa_validation_base"
+  ],
+  "total_stages": 12,
+  "stage": "orqa_gate_base",
+  "updated_utc": "2026-12-04T18:44:38.329584+00:00"
+}

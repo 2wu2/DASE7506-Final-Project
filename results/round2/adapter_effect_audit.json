@@ -1,0 +1,38 @@
+{
+  "unfiltered_synthetic": {
+    "adapter": "checkpoints/round2_unfiltered_synthetic_seed7506",
+    "active_adapters": [
+      "default"
+    ],
+    "logits_exactly_equal": false,
+    "max_abs_logit_difference": 0.5,
+    "mean_abs_logit_difference": 0.05066409334540367,
+    "same_next_token_argmax": true,
+    "probe_case": "train-hard-0000-capacity-0",
+    "note": "Influence diagnostic, not performance evaluation."
+  },
+  "verified_synthetic": {
+    "adapter": "checkpoints/round2_verified_synthetic_seed7506",
+    "active_adapters": [
+      "default"
+    ],
+    "logits_exactly_equal": false,
+    "max_abs_logit_difference": 0.375,
+    "mean_abs_logit_difference": 0.04359723627567291,
+    "same_next_token_argmax": true,
+    "probe_case": "train-hard-0000-capacity-0",
+    "note": "Influence diagnostic, not performance evaluation."
+  },
+  "gold_sft": {
+    "adapter": "checkpoints/round2_gold_sft_seed7506",
+    "active_adapters": [
+      "default"
+    ],
+    "logits_exactly_equal": false,
+    "max_abs_logit_difference": 0.375,
+    "mean_abs_logit_difference": 0.04163192957639694,
+    "same_next_token_argmax": true,
+    "probe_case": "train-hard-0000-capacity-0",
+    "note": "Influence diagnostic, not performance evaluation."
+  }
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "baseline": "ordinary",
+    "run": "paired",
+    "stage": "first",
+    "n_instances": 120,
+    "n_pairs": 60,
+    "improved": 0,
+    "regressed": 0,
+    "accuracy_difference": 0.0,
+    "stratified_pair_cluster_ci95": [
+      0.0,
+      0.0
+    ],
+    "improved_cases_previously_noncompilable": 0,
+    "improved_cases_previously_compilable_but_wrong": 0
+  },
+  {
+    "baseline": "ordinary",
+    "run": "paired",
+    "stage": "final",
+    "n_instances": 120,
+    "n_pairs": 60,
+    "improved": 0,
+    "regressed": 0,
+    "accuracy_difference": 0.0,
+    "stratified_pair_cluster_ci95": [
+      0.0,
+      0.0
+    ],
+    "improved_cases_previously_noncompilable": 0,
+    "improved_cases_previously_compilable_but_wrong": 0
+  },
+  {
+    "baseline": "base",
+    "run": "ordinary",
+    "stage": "first",
+    "n_instances": 120,
+    "n_pairs": 60,
+    "improved": 15,
+    "regressed": 0,
+    "accuracy_difference": 0.125,
+    "stratified_pair_cluster_ci95": [
+      0.09166666666666666,
+      0.15833333333333333
+    ],
+    "improved_cases_previously_noncompilable": 11,
+    "improved_cases_previously_compilable_but_wrong": 4
+  },
+  {
+    "baseline": "base",
+    "run": "ordinary",
+    "stage": "final",
+    "n_instances": 120,
+    "n_pairs": 60,
+    "improved": 13,
+    "regressed": 0,
+    "accuracy_difference": 0.10833333333333334,
+    "stratified_pair_cluster_ci95": [
+      0.08333333333333333,
+      0.13333333333333333
+    ],
+    "improved_cases_previously_noncompilable": 9,
+    "improved_cases_previously_compilable_but_wrong": 4
+  },
+  {
+    "baseline": "base",
+    "run": "paired",
+    "stage": "first",
+    "n_instances": 120,
+    "n_pairs": 60,
+    "improved": 15,
+    "regressed": 0,
+    "accuracy_difference": 0.125,
+    "stratified_pair_cluster_ci95": [
+      0.09166666666666666,
+      0.15833333333333333
+    ],
+    "improved_cases_previously_noncompilable": 11,
+    "improved_cases_previously_compilable_but_wrong": 4
+  },
+  {
+    "baseline": "base",
+    "run": "paired",
+    "stage": "final",
+    "n_instances": 120,
+    "n_pairs": 60,
+    "improved": 13,
+    "regressed": 0,
+    "accuracy_difference": 0.10833333333333334,
+    "stratified_pair_cluster_ci95": [
+      0.08333333333333333,
+      0.13333333333333333
+    ],
+    "improved_cases_previously_noncompilable": 9,
+    "improved_cases_previously_compilable_but_wrong": 4
+  },
+  {
+    "baseline": "round3",
+    "run": "ordinary",
+    "stage": "first",
+    "n_instances": 120,
+    "n_pairs": 60,
+    "improved": 53,
+    "regressed": 0,
+    "accuracy_difference": 0.44166666666666665,
+    "stratified_pair_cluster_ci95": [
+      0.4,
+      0.48333333333333334
+    ],
+    "improved_cases_previously_noncompilable": 53,
+    "improved_cases_previously_compilable_but_wrong": 0
+  },
+  {
+    "baseline": "round3",
+    "run": "ordinary",
+    "stage": "final",
+    "n_instances": 120,
+    "n_pairs": 60,
+    "improved": 4,
+    "regressed": 0,
+    "accuracy_difference": 0.03333333333333333,
+    "stratified_pair_cluster_ci95": [
+      0.008333333333333333,
+      0.06666666666666667
+    ],
+    "improved_cases_previously_noncompilable": 2,
+    "improved_cases_previously_compilable_but_wrong": 2
+  },
+  {
+    "baseline": "round3",
+    "run": "paired",
+    "stage": "first",
+    "n_instances": 120,
+    "n_pairs": 60,
+    "improved": 53,
+    "regressed": 0,
+    "accuracy_difference": 0.44166666666666665,
+    "stratified_pair_cluster_ci95": [
+      0.4,
+      0.48333333333333334
+    ],
+    "improved_cases_previously_noncompilable": 53,
+    "improved_cases_previously_compilable_but_wrong": 0
+  },
+  {
+    "baseline": "round3",
+    "run": "paired",
+    "stage": "final",
+    "n_instances": 120,
+    "n_pairs": 60,
+    "improved": 4,
+    "regressed": 0,
+    "accuracy_difference": 0.03333333333333333,
+    "stratified_pair_cluster_ci95": [
+      0.008333333333333333,
+      0.06666666666666667
+    ],
+    "improved_cases_previously_noncompilable": 2,
+    "improved_cases_previously_compilable_but_wrong": 2
+  }
+]

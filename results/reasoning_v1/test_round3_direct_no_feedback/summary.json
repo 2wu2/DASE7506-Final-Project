@@ -1,0 +1,66 @@
+{
+  "n": 120,
+  "update_accuracy": 0.7833333333333333,
+  "format_valid_rate": 0.975,
+  "status_accuracy": 0.975,
+  "reference_plan_feasible_rate": 0.85,
+  "plan_metric_n": 100,
+  "conditional_mean_relative_cost_gap": 0.00018510900863842042,
+  "cost_gap_n": 85,
+  "by_kind": {
+    "ambiguous": {
+      "n": 10,
+      "accuracy": 1.0
+    },
+    "capacity": {
+      "n": 60,
+      "accuracy": 0.6833333333333333
+    },
+    "combined": {
+      "n": 20,
+      "accuracy": 0.8
+    },
+    "delay": {
+      "n": 20,
+      "accuracy": 0.85
+    },
+    "irrelevant": {
+      "n": 10,
+      "accuracy": 1.0
+    }
+  },
+  "record_check_valid_rate": 0.975,
+  "llm_calls": 120,
+  "input_tokens": 63393,
+  "output_tokens": 4732,
+  "generation_seconds": 36.41061890416313,
+  "max_token_outputs": 0,
+  "repaired_wrong_to_correct": 0,
+  "damaged_correct_to_wrong": 0,
+  "by_stratum": {
+    "combined": {
+      "n": 20,
+      "correct": 16
+    },
+    "delay": {
+      "n": 20,
+      "correct": 17
+    },
+    "reduce": {
+      "n": 20,
+      "correct": 17
+    },
+    "retain": {
+      "n": 20,
+      "correct": 18
+    },
+    "status": {
+      "n": 20,
+      "correct": 20
+    },
+    "varying": {
+      "n": 20,
+      "correct": 6
+    }
+  }
+}

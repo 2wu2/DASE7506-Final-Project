@@ -1,0 +1,50 @@
+{
+  "purpose": "research_training",
+  "data_sha256": "4e186e3ea2471315f800a331bf107b50d32c6531a8b5a7895b8ba463e8d23507",
+  "n": 60,
+  "base_model": {
+    "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+    "quantized": true,
+    "seed": 7506,
+    "max_new_tokens": 384,
+    "prompt_version": "v2"
+  },
+  "arguments": {
+    "config": "configs/strong_prompt.json",
+    "data": "data/hard_v1/training_arms/verified_synthetic.jsonl",
+    "output": "checkpoints/round2_verified_synthetic_seed7506",
+    "max_steps": -1,
+    "limit": null,
+    "seed": 7506,
+    "epochs": 1.0,
+    "max_length": 1536,
+    "learning_rate": 0.0001
+  },
+  "environment": {
+    "python": "3.13.15",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "torch": "2.9.1+cu128",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "bitsandbytes": "0.48.2",
+      "accelerate": "1.10.1",
+      "scipy": "1.16.3",
+      "numpy": "2.3.4"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "memory_bytes": 8518369280
+  },
+  "metrics": {
+    "train_runtime": 1821.1954,
+    "train_samples_per_second": 0.033,
+    "train_steps_per_second": 0.004,
+    "total_flos": 1431038144471040.0,
+    "train_loss": 0.18102246709167957,
+    "epoch": 1.0
+  },
+  "max_input_tokens": 620,
+  "peak_gpu_memory_bytes": 10295447040
+}

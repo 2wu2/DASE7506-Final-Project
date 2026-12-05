@@ -1,0 +1,108 @@
+{
+  "first": {
+    "n": 120,
+    "update_accuracy": 0.4,
+    "format_valid_rate": 0.9083333333333333,
+    "status_accuracy": 0.9083333333333333,
+    "reference_plan_feasible_rate": 0.6363636363636364,
+    "plan_metric_n": 110,
+    "conditional_mean_relative_cost_gap": 0.006002246857280499,
+    "cost_gap_n": 70,
+    "by_kind": {
+      "by_vs_to": {
+        "n": 20,
+        "accuracy": 0.2
+      },
+      "combined_scope": {
+        "n": 20,
+        "accuracy": 0.1
+      },
+      "delay_replacement": {
+        "n": 20,
+        "accuracy": 1.0
+      },
+      "revision": {
+        "n": 20,
+        "accuracy": 0.15
+      },
+      "varying_limits": {
+        "n": 20,
+        "accuracy": 0.3
+      },
+      "withdrawal": {
+        "n": 20,
+        "accuracy": 0.65
+      }
+    }
+  },
+  "final": {
+    "n": 120,
+    "update_accuracy": 0.4,
+    "format_valid_rate": 0.9583333333333334,
+    "status_accuracy": 0.9583333333333334,
+    "reference_plan_feasible_rate": 0.6636363636363637,
+    "plan_metric_n": 110,
+    "conditional_mean_relative_cost_gap": 0.006380748891990642,
+    "cost_gap_n": 73,
+    "by_kind": {
+      "by_vs_to": {
+        "n": 20,
+        "accuracy": 0.2
+      },
+      "combined_scope": {
+        "n": 20,
+        "accuracy": 0.1
+      },
+      "delay_replacement": {
+        "n": 20,
+        "accuracy": 1.0
+      },
+      "revision": {
+        "n": 20,
+        "accuracy": 0.15
+      },
+      "varying_limits": {
+        "n": 20,
+        "accuracy": 0.3
+      },
+      "withdrawal": {
+        "n": 20,
+        "accuracy": 0.65
+      }
+    }
+  },
+  "llm_calls": 131,
+  "repairs": 11,
+  "output_tokens": 12470,
+  "input_tokens": 74281,
+  "generation_seconds": 64.90507978014648,
+  "max_token_outputs": 0,
+  "improved_by_repair": 0,
+  "damaged_by_repair": 0,
+  "by_stratum": {
+    "by_vs_to": {
+      "n": 20,
+      "correct": 4
+    },
+    "combined_scope": {
+      "n": 20,
+      "correct": 2
+    },
+    "delay_replacement": {
+      "n": 20,
+      "correct": 20
+    },
+    "revision": {
+      "n": 20,
+      "correct": 3
+    },
+    "varying_limits": {
+      "n": 20,
+      "correct": 6
+    },
+    "withdrawal": {
+      "n": 20,
+      "correct": 13
+    }
+  }
+}

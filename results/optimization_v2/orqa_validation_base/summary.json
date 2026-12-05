@@ -1,0 +1,54 @@
+{
+  "n": 45,
+  "correct": 19,
+  "accuracy": 0.4222222222222222,
+  "parse_valid": 35,
+  "output_tokens": 140,
+  "generation_seconds": 2.4278849289985374,
+  "by_type": {
+    "Q1": {
+      "n": 4,
+      "correct": 3
+    },
+    "Q10": {
+      "n": 4,
+      "correct": 1
+    },
+    "Q11": {
+      "n": 4,
+      "correct": 0
+    },
+    "Q2": {
+      "n": 4,
+      "correct": 3
+    },
+    "Q3": {
+      "n": 5,
+      "correct": 1
+    },
+    "Q4": {
+      "n": 4,
+      "correct": 0
+    },
+    "Q5": {
+      "n": 4,
+      "correct": 2
+    },
+    "Q6": {
+      "n": 4,
+      "correct": 1
+    },
+    "Q7": {
+      "n": 4,
+      "correct": 4
+    },
+    "Q8": {
+      "n": 4,
+      "correct": 2
+    },
+    "Q9": {
+      "n": 4,
+      "correct": 2
+    }
+  }
+}

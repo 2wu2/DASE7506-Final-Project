@@ -1,0 +1,260 @@
+{
+  "training": [
+    {
+      "arm": "ordinary",
+      "n": 600,
+      "optimizer_steps": 75,
+      "total_tokens": 351039,
+      "train_runtime_seconds": 121.5387,
+      "train_loss": 0.014365887156066796,
+      "peak_gpu_memory_bytes": 11138699776,
+      "weights": {
+        "sha256": "1c72a27a5bc3efd5500bce36d133fde18019f9ebc2c30de5bbc02b9c8d462475",
+        "finite_tensors": 112,
+        "nonzero_lora_B_tensors": 56,
+        "lora_B_joint_norm": 0.8886269666645
+      }
+    },
+    {
+      "arm": "paired",
+      "n": 600,
+      "optimizer_steps": 75,
+      "total_tokens": 350968,
+      "train_runtime_seconds": 121.7241,
+      "train_loss": 0.01557864653567473,
+      "peak_gpu_memory_bytes": 11120725504,
+      "weights": {
+        "sha256": "68d0b2cddbd09411051483228b1f28d26338e0c5d82c326419faf1877337c2e9",
+        "finite_tensors": 112,
+        "nonzero_lora_B_tensors": 56,
+        "lora_B_joint_norm": 0.8979142111242028
+      }
+    }
+  ],
+  "test_results": [
+    {
+      "split": "test",
+      "model": "base",
+      "n": 120,
+      "first_correct": 95,
+      "final_correct": 97,
+      "first_format_valid": 100,
+      "final_format_valid": 102,
+      "first_pairs_correct": 45,
+      "final_pairs_correct": 47,
+      "pairs_n": 60,
+      "reference_plan_feasible_rate": 0.79,
+      "plan_metric_n": 100,
+      "conditional_mean_relative_cost_gap": 0.00010824780629054833,
+      "cost_gap_n": 79,
+      "llm_calls": 140,
+      "repairs": 20,
+      "output_tokens": 10900,
+      "generation_seconds": 58.56779698072933,
+      "improved_by_repair": 2,
+      "damaged_by_repair": 0,
+      "by_stratum": {
+        "appointment": {
+          "n": 20,
+          "correct": 0
+        },
+        "clarification": {
+          "n": 20,
+          "correct": 20
+        },
+        "combined": {
+          "n": 20,
+          "correct": 20
+        },
+        "percentage": {
+          "n": 20,
+          "correct": 18
+        },
+        "revision": {
+          "n": 20,
+          "correct": 20
+        },
+        "withdrawal": {
+          "n": 20,
+          "correct": 19
+        }
+      }
+    },
+    {
+      "split": "test",
+      "model": "round3",
+      "n": 120,
+      "first_correct": 57,
+      "final_correct": 106,
+      "first_format_valid": 57,
+      "final_format_valid": 108,
+      "first_pairs_correct": 17,
+      "final_pairs_correct": 46,
+      "pairs_n": 60,
+      "reference_plan_feasible_rate": 0.86,
+      "plan_metric_n": 100,
+      "conditional_mean_relative_cost_gap": 0.0,
+      "cost_gap_n": 86,
+      "llm_calls": 183,
+      "repairs": 63,
+      "output_tokens": 7133,
+      "generation_seconds": 45.708465271862224,
+      "improved_by_repair": 49,
+      "damaged_by_repair": 0,
+      "by_stratum": {
+        "appointment": {
+          "n": 20,
+          "correct": 10
+        },
+        "clarification": {
+          "n": 20,
+          "correct": 20
+        },
+        "combined": {
+          "n": 20,
+          "correct": 20
+        },
+        "percentage": {
+          "n": 20,
+          "correct": 18
+        },
+        "revision": {
+          "n": 20,
+          "correct": 20
+        },
+        "withdrawal": {
+          "n": 20,
+          "correct": 18
+        }
+      }
+    },
+    {
+      "split": "test",
+      "model": "ordinary",
+      "n": 120,
+      "first_correct": 110,
+      "final_correct": 110,
+      "first_format_valid": 117,
+      "final_format_valid": 117,
+      "first_pairs_correct": 50,
+      "final_pairs_correct": 50,
+      "pairs_n": 60,
+      "reference_plan_feasible_rate": 0.9,
+      "plan_metric_n": 100,
+      "conditional_mean_relative_cost_gap": 0.0,
+      "cost_gap_n": 90,
+      "llm_calls": 123,
+      "repairs": 3,
+      "output_tokens": 4436,
+      "generation_seconds": 28.464267521048896,
+      "improved_by_repair": 0,
+      "damaged_by_repair": 0,
+      "by_stratum": {
+        "appointment": {
+          "n": 20,
+          "correct": 10
+        },
+        "clarification": {
+          "n": 20,
+          "correct": 20
+        },
+        "combined": {
+          "n": 20,
+          "correct": 20
+        },
+        "percentage": {
+          "n": 20,
+          "correct": 20
+        },
+        "revision": {
+          "n": 20,
+          "correct": 20
+        },
+        "withdrawal": {
+          "n": 20,
+          "correct": 20
+        }
+      }
+    },
+    {
+      "split": "test",
+      "model": "paired",
+      "n": 120,
+      "first_correct": 110,
+      "final_correct": 110,
+      "first_format_valid": 116,
+      "final_format_valid": 116,
+      "first_pairs_correct": 50,
+      "final_pairs_correct": 50,
+      "pairs_n": 60,
+      "reference_plan_feasible_rate": 0.9,
+      "plan_metric_n": 100,
+      "conditional_mean_relative_cost_gap": 0.0,
+      "cost_gap_n": 90,
+      "llm_calls": 124,
+      "repairs": 4,
+      "output_tokens": 4473,
+      "generation_seconds": 29.415973350056447,
+      "improved_by_repair": 0,
+      "damaged_by_repair": 0,
+      "by_stratum": {
+        "appointment": {
+          "n": 20,
+          "correct": 10
+        },
+        "clarification": {
+          "n": 20,
+          "correct": 20
+        },
+        "combined": {
+          "n": 20,
+          "correct": 20
+        },
+        "percentage": {
+          "n": 20,
+          "correct": 20
+        },
+        "revision": {
+          "n": 20,
+          "correct": 20
+        },
+        "withdrawal": {
+          "n": 20,
+          "correct": 20
+        }
+      }
+    }
+  ],
+  "selection": {
+    "selected_arm": "paired",
+    "adapter": "checkpoints/intent_paired_seed7506",
+    "candidates": [
+      {
+        "arm": "ordinary",
+        "first_correct": 56,
+        "first_pairs_correct": 26,
+        "dev_output_tokens": 2169,
+        "key": [
+          56,
+          26,
+          -2169,
+          1
+        ]
+      },
+      {
+        "arm": "paired",
+        "first_correct": 57,
+        "first_pairs_correct": 27,
+        "dev_output_tokens": 2119,
+        "key": [
+          57,
+          27,
+          -2119,
+          0
+        ]
+      }
+    ],
+    "used_test": false,
+    "created_utc": "2026-12-04T19:36:46.771086+00:00"
+  }
+}

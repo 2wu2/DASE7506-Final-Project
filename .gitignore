@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+cache/
+*.bin
+*.pt
+*.log
+external_benchmarks/orqa/dataset/
+external_benchmarks/orqa/src/
+external_benchmarks/orqa/README.md
+external_benchmarks/orqa/requirements.txt

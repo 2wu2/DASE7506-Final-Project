@@ -1,0 +1,9 @@
+{
+  "native_optiguide_reproduction": false,
+  "scope": "Post-audit fresh cloud interactions; external questions already inspected. Not a new blind test.",
+  "executor": "Restricted port; same safeguard and one error-feedback repair, HiGHS; no AutoGen or interpretation stage.",
+  "comparability": "Use within-cloud v3 comparisons with the same measured batch size. v2 was stopped at the protocol gate; old v1/replay are separate evidence.",
+  "semantic_metric": "Objective agreement is not full semantic equivalence; operation match reported for structured interface only.",
+  "timing": "Per-case generation seconds allocate shared batch wall time. This is throughput cost accounting, not individual request latency.",
+  "protocol_changes": "Bare-operation JSON and bounded public dictionary iteration/filter support, calibrated on authored pilot only."
+}

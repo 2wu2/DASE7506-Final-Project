@@ -1,0 +1,15 @@
+{
+  "seed": 750613,
+  "n": 120,
+  "data_sha256": "c8770ec1e74c80a8ff61d8a1ae8213e33f641fc2053e2eaaea741bacdc36a097",
+  "purpose": "controlled synthetic arithmetic generalization test, authored after development",
+  "new_conditions": [
+    "retain 75% / reduce BY 25%",
+    "three-week capacity window",
+    "supplier C included",
+    "capacity targets 6,9,12",
+    "three-week shipment delay"
+  ],
+  "frozen_before_model_evaluation": true,
+  "not_industrial_data": true
+}

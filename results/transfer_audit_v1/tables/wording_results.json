@@ -1,0 +1,978 @@
+[
+  {
+    "model": "base",
+    "style": "canonical",
+    "n": 120,
+    "first_correct": 94,
+    "final_correct": 96,
+    "pairs_correct": 46,
+    "pairs_n": 60,
+    "llm_calls": 140,
+    "output_tokens": 10768,
+    "generation_seconds": 56.523224859149195,
+    "repairs": 20,
+    "by_stratum": {
+      "appointment": {
+        "n": 20,
+        "correct": 0
+      },
+      "clarification": {
+        "n": 20,
+        "correct": 20
+      },
+      "combined": {
+        "n": 20,
+        "correct": 20
+      },
+      "percentage": {
+        "n": 20,
+        "correct": 20
+      },
+      "revision": {
+        "n": 20,
+        "correct": 20
+      },
+      "withdrawal": {
+        "n": 20,
+        "correct": 16
+      }
+    },
+    "reference_plan_feasible_rate": 0.77,
+    "plan_metric_n": 100,
+    "conditional_mean_relative_cost_gap": 3.88483786629165e-05,
+    "cost_gap_n": 77,
+    "extended_plan_eligible": 110,
+    "extended_plan_feasible": 90,
+    "protected_components_preserved": 100,
+    "extended_conditional_mean_gap": 3.323694618938412e-05,
+    "extended_cost_gap_n": 90,
+    "by_template": {
+      "percentage:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "percentage:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "percentage:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "revision:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "revision:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "revision:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "withdrawal:form0": {
+        "n": 8,
+        "correct": 6
+      },
+      "withdrawal:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "withdrawal:form2": {
+        "n": 6,
+        "correct": 4
+      },
+      "appointment:form0": {
+        "n": 8,
+        "correct": 0
+      },
+      "appointment:form1": {
+        "n": 6,
+        "correct": 0
+      },
+      "appointment:form2": {
+        "n": 6,
+        "correct": 0
+      },
+      "combined:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "combined:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "combined:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "clarification:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "clarification:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "clarification:form2": {
+        "n": 6,
+        "correct": 6
+      }
+    }
+  },
+  {
+    "model": "round3",
+    "style": "canonical",
+    "n": 120,
+    "first_correct": 50,
+    "final_correct": 105,
+    "pairs_correct": 45,
+    "pairs_n": 60,
+    "llm_calls": 188,
+    "output_tokens": 7327,
+    "generation_seconds": 47.55994681897573,
+    "repairs": 68,
+    "by_stratum": {
+      "appointment": {
+        "n": 20,
+        "correct": 10
+      },
+      "clarification": {
+        "n": 20,
+        "correct": 20
+      },
+      "combined": {
+        "n": 20,
+        "correct": 20
+      },
+      "percentage": {
+        "n": 20,
+        "correct": 19
+      },
+      "revision": {
+        "n": 20,
+        "correct": 20
+      },
+      "withdrawal": {
+        "n": 20,
+        "correct": 16
+      }
+    },
+    "reference_plan_feasible_rate": 0.85,
+    "plan_metric_n": 100,
+    "conditional_mean_relative_cost_gap": 0.0,
+    "cost_gap_n": 85,
+    "extended_plan_eligible": 110,
+    "extended_plan_feasible": 97,
+    "protected_components_preserved": 107,
+    "extended_conditional_mean_gap": 0.0,
+    "extended_cost_gap_n": 97,
+    "by_template": {
+      "percentage:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "percentage:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "percentage:form2": {
+        "n": 6,
+        "correct": 5
+      },
+      "revision:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "revision:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "revision:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "withdrawal:form0": {
+        "n": 8,
+        "correct": 7
+      },
+      "withdrawal:form1": {
+        "n": 6,
+        "correct": 5
+      },
+      "withdrawal:form2": {
+        "n": 6,
+        "correct": 4
+      },
+      "appointment:form0": {
+        "n": 8,
+        "correct": 4
+      },
+      "appointment:form1": {
+        "n": 6,
+        "correct": 3
+      },
+      "appointment:form2": {
+        "n": 6,
+        "correct": 3
+      },
+      "combined:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "combined:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "combined:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "clarification:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "clarification:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "clarification:form2": {
+        "n": 6,
+        "correct": 6
+      }
+    }
+  },
+  {
+    "model": "ordinary",
+    "style": "canonical",
+    "n": 120,
+    "first_correct": 110,
+    "final_correct": 110,
+    "pairs_correct": 50,
+    "pairs_n": 60,
+    "llm_calls": 123,
+    "output_tokens": 4435,
+    "generation_seconds": 28.596667402074672,
+    "repairs": 3,
+    "by_stratum": {
+      "appointment": {
+        "n": 20,
+        "correct": 10
+      },
+      "clarification": {
+        "n": 20,
+        "correct": 20
+      },
+      "combined": {
+        "n": 20,
+        "correct": 20
+      },
+      "percentage": {
+        "n": 20,
+        "correct": 20
+      },
+      "revision": {
+        "n": 20,
+        "correct": 20
+      },
+      "withdrawal": {
+        "n": 20,
+        "correct": 20
+      }
+    },
+    "reference_plan_feasible_rate": 0.9,
+    "plan_metric_n": 100,
+    "conditional_mean_relative_cost_gap": 0.0,
+    "cost_gap_n": 90,
+    "extended_plan_eligible": 110,
+    "extended_plan_feasible": 100,
+    "protected_components_preserved": 110,
+    "extended_conditional_mean_gap": 0.0,
+    "extended_cost_gap_n": 100,
+    "by_template": {
+      "percentage:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "percentage:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "percentage:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "revision:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "revision:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "revision:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "withdrawal:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "withdrawal:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "withdrawal:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "appointment:form0": {
+        "n": 8,
+        "correct": 4
+      },
+      "appointment:form1": {
+        "n": 6,
+        "correct": 3
+      },
+      "appointment:form2": {
+        "n": 6,
+        "correct": 3
+      },
+      "combined:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "combined:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "combined:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "clarification:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "clarification:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "clarification:form2": {
+        "n": 6,
+        "correct": 6
+      }
+    }
+  },
+  {
+    "model": "paired",
+    "style": "canonical",
+    "n": 120,
+    "first_correct": 110,
+    "final_correct": 110,
+    "pairs_correct": 50,
+    "pairs_n": 60,
+    "llm_calls": 123,
+    "output_tokens": 4436,
+    "generation_seconds": 28.996651138877496,
+    "repairs": 3,
+    "by_stratum": {
+      "appointment": {
+        "n": 20,
+        "correct": 10
+      },
+      "clarification": {
+        "n": 20,
+        "correct": 20
+      },
+      "combined": {
+        "n": 20,
+        "correct": 20
+      },
+      "percentage": {
+        "n": 20,
+        "correct": 20
+      },
+      "revision": {
+        "n": 20,
+        "correct": 20
+      },
+      "withdrawal": {
+        "n": 20,
+        "correct": 20
+      }
+    },
+    "reference_plan_feasible_rate": 0.9,
+    "plan_metric_n": 100,
+    "conditional_mean_relative_cost_gap": 0.0,
+    "cost_gap_n": 90,
+    "extended_plan_eligible": 110,
+    "extended_plan_feasible": 100,
+    "protected_components_preserved": 110,
+    "extended_conditional_mean_gap": 0.0,
+    "extended_cost_gap_n": 100,
+    "by_template": {
+      "percentage:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "percentage:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "percentage:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "revision:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "revision:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "revision:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "withdrawal:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "withdrawal:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "withdrawal:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "appointment:form0": {
+        "n": 8,
+        "correct": 4
+      },
+      "appointment:form1": {
+        "n": 6,
+        "correct": 3
+      },
+      "appointment:form2": {
+        "n": 6,
+        "correct": 3
+      },
+      "combined:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "combined:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "combined:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "clarification:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "clarification:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "clarification:form2": {
+        "n": 6,
+        "correct": 6
+      }
+    }
+  },
+  {
+    "model": "base",
+    "style": "paraphrase",
+    "n": 120,
+    "first_correct": 101,
+    "final_correct": 101,
+    "pairs_correct": 42,
+    "pairs_n": 60,
+    "llm_calls": 120,
+    "output_tokens": 7955,
+    "generation_seconds": 39.39646429079585,
+    "repairs": 0,
+    "by_stratum": {
+      "appointment": {
+        "n": 20,
+        "correct": 20
+      },
+      "clarification": {
+        "n": 20,
+        "correct": 19
+      },
+      "combined": {
+        "n": 20,
+        "correct": 16
+      },
+      "percentage": {
+        "n": 20,
+        "correct": 17
+      },
+      "revision": {
+        "n": 20,
+        "correct": 13
+      },
+      "withdrawal": {
+        "n": 20,
+        "correct": 16
+      }
+    },
+    "reference_plan_feasible_rate": 0.94,
+    "plan_metric_n": 100,
+    "conditional_mean_relative_cost_gap": 0.005758797693984242,
+    "cost_gap_n": 94,
+    "extended_plan_eligible": 110,
+    "extended_plan_feasible": 104,
+    "protected_components_preserved": 120,
+    "extended_conditional_mean_gap": 0.005205067146485757,
+    "extended_cost_gap_n": 104,
+    "by_template": {
+      "percentage:form0": {
+        "n": 8,
+        "correct": 6
+      },
+      "percentage:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "percentage:form2": {
+        "n": 6,
+        "correct": 5
+      },
+      "revision:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "revision:form1": {
+        "n": 6,
+        "correct": 2
+      },
+      "revision:form2": {
+        "n": 6,
+        "correct": 3
+      },
+      "withdrawal:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "withdrawal:form1": {
+        "n": 6,
+        "correct": 3
+      },
+      "withdrawal:form2": {
+        "n": 6,
+        "correct": 5
+      },
+      "appointment:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "appointment:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "appointment:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "combined:form0": {
+        "n": 8,
+        "correct": 6
+      },
+      "combined:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "combined:form2": {
+        "n": 6,
+        "correct": 4
+      },
+      "clarification:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "clarification:form1": {
+        "n": 6,
+        "correct": 5
+      },
+      "clarification:form2": {
+        "n": 6,
+        "correct": 6
+      }
+    }
+  },
+  {
+    "model": "round3",
+    "style": "paraphrase",
+    "n": 120,
+    "first_correct": 76,
+    "final_correct": 95,
+    "pairs_correct": 37,
+    "pairs_n": 60,
+    "llm_calls": 149,
+    "output_tokens": 5591,
+    "generation_seconds": 38.21665357716847,
+    "repairs": 29,
+    "by_stratum": {
+      "appointment": {
+        "n": 20,
+        "correct": 20
+      },
+      "clarification": {
+        "n": 20,
+        "correct": 19
+      },
+      "combined": {
+        "n": 20,
+        "correct": 14
+      },
+      "percentage": {
+        "n": 20,
+        "correct": 14
+      },
+      "revision": {
+        "n": 20,
+        "correct": 12
+      },
+      "withdrawal": {
+        "n": 20,
+        "correct": 16
+      }
+    },
+    "reference_plan_feasible_rate": 0.89,
+    "plan_metric_n": 100,
+    "conditional_mean_relative_cost_gap": 0.006024045784372417,
+    "cost_gap_n": 89,
+    "extended_plan_eligible": 110,
+    "extended_plan_feasible": 103,
+    "protected_components_preserved": 119,
+    "extended_conditional_mean_gap": 0.0052052434447489825,
+    "extended_cost_gap_n": 103,
+    "by_template": {
+      "percentage:form0": {
+        "n": 8,
+        "correct": 5
+      },
+      "percentage:form1": {
+        "n": 6,
+        "correct": 4
+      },
+      "percentage:form2": {
+        "n": 6,
+        "correct": 5
+      },
+      "revision:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "revision:form1": {
+        "n": 6,
+        "correct": 1
+      },
+      "revision:form2": {
+        "n": 6,
+        "correct": 3
+      },
+      "withdrawal:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "withdrawal:form1": {
+        "n": 6,
+        "correct": 3
+      },
+      "withdrawal:form2": {
+        "n": 6,
+        "correct": 5
+      },
+      "appointment:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "appointment:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "appointment:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "combined:form0": {
+        "n": 8,
+        "correct": 6
+      },
+      "combined:form1": {
+        "n": 6,
+        "correct": 4
+      },
+      "combined:form2": {
+        "n": 6,
+        "correct": 4
+      },
+      "clarification:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "clarification:form1": {
+        "n": 6,
+        "correct": 5
+      },
+      "clarification:form2": {
+        "n": 6,
+        "correct": 6
+      }
+    }
+  },
+  {
+    "model": "ordinary",
+    "style": "paraphrase",
+    "n": 120,
+    "first_correct": 106,
+    "final_correct": 106,
+    "pairs_correct": 48,
+    "pairs_n": 60,
+    "llm_calls": 120,
+    "output_tokens": 4236,
+    "generation_seconds": 26.5203543654643,
+    "repairs": 0,
+    "by_stratum": {
+      "appointment": {
+        "n": 20,
+        "correct": 20
+      },
+      "clarification": {
+        "n": 20,
+        "correct": 19
+      },
+      "combined": {
+        "n": 20,
+        "correct": 17
+      },
+      "percentage": {
+        "n": 20,
+        "correct": 18
+      },
+      "revision": {
+        "n": 20,
+        "correct": 15
+      },
+      "withdrawal": {
+        "n": 20,
+        "correct": 17
+      }
+    },
+    "reference_plan_feasible_rate": 0.95,
+    "plan_metric_n": 100,
+    "conditional_mean_relative_cost_gap": 0.0054734956376961885,
+    "cost_gap_n": 95,
+    "extended_plan_eligible": 110,
+    "extended_plan_feasible": 105,
+    "protected_components_preserved": 120,
+    "extended_conditional_mean_gap": 0.00495221033886798,
+    "extended_cost_gap_n": 105,
+    "by_template": {
+      "percentage:form0": {
+        "n": 8,
+        "correct": 7
+      },
+      "percentage:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "percentage:form2": {
+        "n": 6,
+        "correct": 5
+      },
+      "revision:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "revision:form1": {
+        "n": 6,
+        "correct": 1
+      },
+      "revision:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "withdrawal:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "withdrawal:form1": {
+        "n": 6,
+        "correct": 3
+      },
+      "withdrawal:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "appointment:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "appointment:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "appointment:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "combined:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "combined:form1": {
+        "n": 6,
+        "correct": 4
+      },
+      "combined:form2": {
+        "n": 6,
+        "correct": 5
+      },
+      "clarification:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "clarification:form1": {
+        "n": 6,
+        "correct": 5
+      },
+      "clarification:form2": {
+        "n": 6,
+        "correct": 6
+      }
+    }
+  },
+  {
+    "model": "paired",
+    "style": "paraphrase",
+    "n": 120,
+    "first_correct": 108,
+    "final_correct": 108,
+    "pairs_correct": 50,
+    "pairs_n": 60,
+    "llm_calls": 120,
+    "output_tokens": 4236,
+    "generation_seconds": 26.72046235529706,
+    "repairs": 0,
+    "by_stratum": {
+      "appointment": {
+        "n": 20,
+        "correct": 20
+      },
+      "clarification": {
+        "n": 20,
+        "correct": 19
+      },
+      "combined": {
+        "n": 20,
+        "correct": 18
+      },
+      "percentage": {
+        "n": 20,
+        "correct": 19
+      },
+      "revision": {
+        "n": 20,
+        "correct": 15
+      },
+      "withdrawal": {
+        "n": 20,
+        "correct": 17
+      }
+    },
+    "reference_plan_feasible_rate": 0.96,
+    "plan_metric_n": 100,
+    "conditional_mean_relative_cost_gap": 0.005416480058136853,
+    "cost_gap_n": 96,
+    "extended_plan_eligible": 110,
+    "extended_plan_feasible": 106,
+    "protected_components_preserved": 120,
+    "extended_conditional_mean_gap": 0.004905491373406961,
+    "extended_cost_gap_n": 106,
+    "by_template": {
+      "percentage:form0": {
+        "n": 8,
+        "correct": 7
+      },
+      "percentage:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "percentage:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "revision:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "revision:form1": {
+        "n": 6,
+        "correct": 1
+      },
+      "revision:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "withdrawal:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "withdrawal:form1": {
+        "n": 6,
+        "correct": 3
+      },
+      "withdrawal:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "appointment:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "appointment:form1": {
+        "n": 6,
+        "correct": 6
+      },
+      "appointment:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "combined:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "combined:form1": {
+        "n": 6,
+        "correct": 4
+      },
+      "combined:form2": {
+        "n": 6,
+        "correct": 6
+      },
+      "clarification:form0": {
+        "n": 8,
+        "correct": 8
+      },
+      "clarification:form1": {
+        "n": 6,
+        "correct": 5
+      },
+      "clarification:form2": {
+        "n": 6,
+        "correct": 6
+      }
+    }
+  }
+]

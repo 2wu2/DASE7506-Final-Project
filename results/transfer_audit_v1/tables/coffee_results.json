@@ -1,0 +1,522 @@
+[
+  {
+    "model": "base",
+    "method": "structured",
+    "n": 273,
+    "reused_historical_run": true,
+    "first_correct": 219,
+    "final_correct": 229,
+    "final_executable": 273,
+    "final_operation_match": 219,
+    "objective_matches_without_operation_match": 10,
+    "all_correct_macro_groups": 3,
+    "macro_groups": 7,
+    "llm_calls": 321,
+    "output_tokens": 27446,
+    "input_tokens": 421486,
+    "generation_seconds": 251.88013077981304,
+    "final_by_type": {
+      "demand-increase": {
+        "n": 60,
+        "correct": 60
+      },
+      "demand-increase-light": {
+        "n": 55,
+        "correct": 55
+      },
+      "exclusive-roastery-cafe": {
+        "n": 33,
+        "correct": 24
+      },
+      "incompatible-roastery-cafes": {
+        "n": 35,
+        "correct": 32
+      },
+      "supplier-capacity": {
+        "n": 19,
+        "correct": 19
+      },
+      "supplier-roastery-shipping": {
+        "n": 54,
+        "correct": 38
+      },
+      "supply-roastery": {
+        "n": 17,
+        "correct": 1
+      }
+    },
+    "execution_errors": {
+      "JSONDecodeError: Expecting value: line 1 column 1 (char 0)": 47,
+      "ValueError: Unknown operation or incorrect operation keys.": 1
+    }
+  },
+  {
+    "model": "base",
+    "method": "ported_optiguide_restricted",
+    "n": 273,
+    "reused_historical_run": true,
+    "first_correct": 109,
+    "final_correct": 168,
+    "final_executable": 240,
+    "final_operation_match": null,
+    "objective_matches_without_operation_match": null,
+    "all_correct_macro_groups": 1,
+    "macro_groups": 7,
+    "llm_calls": 782,
+    "output_tokens": 61349,
+    "input_tokens": 1070863,
+    "generation_seconds": 586.963107486139,
+    "final_by_type": {
+      "demand-increase": {
+        "n": 60,
+        "correct": 37
+      },
+      "demand-increase-light": {
+        "n": 55,
+        "correct": 52
+      },
+      "exclusive-roastery-cafe": {
+        "n": 33,
+        "correct": 3
+      },
+      "incompatible-roastery-cafes": {
+        "n": 35,
+        "correct": 7
+      },
+      "supplier-capacity": {
+        "n": 19,
+        "correct": 19
+      },
+      "supplier-roastery-shipping": {
+        "n": 54,
+        "correct": 43
+      },
+      "supply-roastery": {
+        "n": 17,
+        "correct": 7
+      }
+    },
+    "execution_errors": {
+      "ValueError: Require exactly one complete Python Markdown block.": 24,
+      "ValueError: Only data dictionary assignments or model.user_* constraints are supported.": 21,
+      "Safeguard did not approve snippet.": 32,
+      "ValueError: Unsupported function call.": 24,
+      "SyntaxError: unterminated string literal (detected at line 1) (<unknown>, line 1)": 11,
+      "SyntaxError: unterminated string literal (detected at line 3) (<unknown>, line 3)": 1,
+      "SyntaxError: unterminated string literal (detected at line 7) (<unknown>, line 7)": 1,
+      "SyntaxError: invalid syntax (<unknown>, line 1)": 3,
+      "SyntaxError: unterminated string literal (detected at line 31) (<unknown>, line 31)": 1,
+      "ValueError: Invalid constraint expression. The constraint expression resolved to a trivial Boolean (True) instead of a Pyomo object. Please modify your rule to return Constraint.Feasible instead of True.\n\nError thrown for Constraint 'user_allow_other_roasteries_to_buy_from_cafe2'": 1,
+      "TypeError: 'LinearExpression' object is not iterable": 2,
+      "SyntaxError: unterminated string literal (detected at line 21) (<unknown>, line 21)": 1,
+      "SyntaxError: unmatched ')' (<unknown>, line 5)": 2,
+      "ValueError: Unsupported Python syntax: Delete": 2,
+      "ValueError: Loops may iterate only over fixed model entity lists or public model dictionaries.": 1,
+      "SyntaxError: unterminated string literal (detected at line 23) (<unknown>, line 23)": 1,
+      "SyntaxError: unterminated string literal (detected at line 5) (<unknown>, line 5)": 1,
+      "PyomoException: Cannot convert non-constant Pyomo expression (x[supplier1,roastery2]  ==  0) to bool.\nThis error is usually caused by using a Var, unit, or mutable Param in a\nBoolean context such as an \"if\" statement, or when checking container\nmembership or equality. For example,\n    >>> m.x = Var()\n    >>> if m.x >= 1:\n    ...     pass\nand\n    >>> m.y = Var()\n    >>> if m.y in [m.x, m.y]:\n    ...     pass\nwould both cause this exception.": 1,
+      "PyomoException: Cannot convert non-constant Pyomo expression (y_dark[roastery2,cafe2]  ==  0) to bool.\nThis error is usually caused by using a Var, unit, or mutable Param in a\nBoolean context such as an \"if\" statement, or when checking container\nmembership or equality. For example,\n    >>> m.x = Var()\n    >>> if m.x >= 1:\n    ...     pass\nand\n    >>> m.y = Var()\n    >>> if m.y in [m.x, m.y]:\n    ...     pass\nwould both cause this exception.": 2,
+      "ValueError: Unsupported Python syntax: In": 4,
+      "NameError: name 'r' is not defined": 8,
+      "PyomoException: Cannot convert non-constant Pyomo expression (y_light[roastery1,cafe1]  ==  0) to bool.\nThis error is usually caused by using a Var, unit, or mutable Param in a\nBoolean context such as an \"if\" statement, or when checking container\nmembership or equality. For example,\n    >>> m.x = Var()\n    >>> if m.x >= 1:\n    ...     pass\nand\n    >>> m.y = Var()\n    >>> if m.y in [m.x, m.y]:\n    ...     pass\nwould both cause this exception.": 1,
+      "PyomoException: Cannot convert non-constant Pyomo expression (y_light[roastery1,cafe1] + y_light[roastery1,cafe3]  ==  0) to bool.\nThis error is usually caused by using a Var, unit, or mutable Param in a\nBoolean context such as an \"if\" statement, or when checking container\nmembership or equality. For example,\n    >>> m.x = Var()\n    >>> if m.x >= 1:\n    ...     pass\nand\n    >>> m.y = Var()\n    >>> if m.y in [m.x, m.y]:\n    ...     pass\nwould both cause this exception.": 2,
+      "PyomoException: Cannot convert non-constant Pyomo expression (y_light[roastery2,cafe2]  ==  0) to bool.\nThis error is usually caused by using a Var, unit, or mutable Param in a\nBoolean context such as an \"if\" statement, or when checking container\nmembership or equality. For example,\n    >>> m.x = Var()\n    >>> if m.x >= 1:\n    ...     pass\nand\n    >>> m.y = Var()\n    >>> if m.y in [m.x, m.y]:\n    ...     pass\nwould both cause this exception.": 1,
+      "KeyError: \"Cannot treat the scalar component 'user_roastery2_to_other_cafes' as an indexed component\"": 1,
+      "ValueError: Invalid constraint expression. The constraint expression resolved to a trivial Boolean (True) instead of a Pyomo object. Please modify your rule to return Constraint.Feasible instead of True.\n\nError thrown for Constraint 'user_custom_cost'": 1,
+      "ValueError: Unsupported attribute: Constraint.Eq": 1
+    }
+  },
+  {
+    "model": "round3",
+    "method": "structured",
+    "n": 273,
+    "reused_historical_run": true,
+    "first_correct": 229,
+    "final_correct": 231,
+    "final_executable": 272,
+    "final_operation_match": 221,
+    "objective_matches_without_operation_match": 10,
+    "all_correct_macro_groups": 3,
+    "macro_groups": 7,
+    "llm_calls": 294,
+    "output_tokens": 13578,
+    "input_tokens": 376433,
+    "generation_seconds": 168.7778236119775,
+    "final_by_type": {
+      "demand-increase": {
+        "n": 60,
+        "correct": 60
+      },
+      "demand-increase-light": {
+        "n": 55,
+        "correct": 55
+      },
+      "exclusive-roastery-cafe": {
+        "n": 33,
+        "correct": 21
+      },
+      "incompatible-roastery-cafes": {
+        "n": 35,
+        "correct": 33
+      },
+      "supplier-capacity": {
+        "n": 19,
+        "correct": 19
+      },
+      "supplier-roastery-shipping": {
+        "n": 54,
+        "correct": 37
+      },
+      "supply-roastery": {
+        "n": 17,
+        "correct": 6
+      }
+    },
+    "execution_errors": {
+      "JSONDecodeError: Expecting value: line 1 column 1 (char 0)": 20,
+      "ValueError: Unknown operation or incorrect operation keys.": 2
+    }
+  },
+  {
+    "model": "round3",
+    "method": "ported_optiguide_restricted",
+    "n": 273,
+    "reused_historical_run": true,
+    "first_correct": 140,
+    "final_correct": 173,
+    "final_executable": 235,
+    "final_operation_match": null,
+    "objective_matches_without_operation_match": null,
+    "all_correct_macro_groups": 0,
+    "macro_groups": 7,
+    "llm_calls": 732,
+    "output_tokens": 50783,
+    "input_tokens": 989614,
+    "generation_seconds": 548.2612797726179,
+    "final_by_type": {
+      "demand-increase": {
+        "n": 60,
+        "correct": 44
+      },
+      "demand-increase-light": {
+        "n": 55,
+        "correct": 54
+      },
+      "exclusive-roastery-cafe": {
+        "n": 33,
+        "correct": 3
+      },
+      "incompatible-roastery-cafes": {
+        "n": 35,
+        "correct": 8
+      },
+      "supplier-capacity": {
+        "n": 19,
+        "correct": 18
+      },
+      "supplier-roastery-shipping": {
+        "n": 54,
+        "correct": 42
+      },
+      "supply-roastery": {
+        "n": 17,
+        "correct": 4
+      }
+    },
+    "execution_errors": {
+      "ValueError: Only data dictionary assignments or model.user_* constraints are supported.": 10,
+      "Safeguard did not approve snippet.": 23,
+      "ValueError: Require exactly one complete Python Markdown block.": 20,
+      "ValueError: Unsupported function call.": 13,
+      "SyntaxError: unterminated string literal (detected at line 1) (<unknown>, line 1)": 13,
+      "SyntaxError: invalid character '’' (U+2019) (<unknown>, line 1)": 1,
+      "SyntaxError: invalid syntax (<unknown>, line 1)": 6,
+      "SyntaxError: unterminated string literal (detected at line 7) (<unknown>, line 7)": 1,
+      "SyntaxError: unterminated string literal (detected at line 29) (<unknown>, line 29)": 1,
+      "ValueError: Unsupported Python syntax: Delete": 4,
+      "SyntaxError: unmatched ')' (<unknown>, line 3)": 1,
+      "ValueError: Invalid constraint expression. The constraint expression resolved to a trivial Boolean (False) instead of a Pyomo object. Please modify your rule to return Constraint.Infeasible instead of False.\n\nError thrown for Constraint 'user_no_exclusivity_cafe2'": 1,
+      "KeyError: \"Index '('roastery2', 'cafe2')' is not valid for indexed component 'x'\"": 4,
+      "SyntaxError: unterminated string literal (detected at line 3) (<unknown>, line 3)": 3,
+      "ValueError: Invalid constraint expression. The constraint expression resolved to a trivial Boolean (True) instead of a Pyomo object. Please modify your rule to return Constraint.Feasible instead of True.\n\nError thrown for Constraint 'user_exclusive_supply'": 1,
+      "ValueError: Unsupported Python syntax: RShift": 1,
+      "ValueError: Constraint 'user_lane' encountered a strict inequality expression ('>' or '<').  All constraints must be formulated using using '<=', '>=', or '=='.": 1,
+      "TypeError: 'VarData' object is not iterable": 1,
+      "PyomoException: Cannot convert non-constant Pyomo expression (y_light[roastery2,cafe3]  ==  0) to bool.\nThis error is usually caused by using a Var, unit, or mutable Param in a\nBoolean context such as an \"if\" statement, or when checking container\nmembership or equality. For example,\n    >>> m.x = Var()\n    >>> if m.x >= 1:\n    ...     pass\nand\n    >>> m.y = Var()\n    >>> if m.y in [m.x, m.y]:\n    ...     pass\nwould both cause this exception.": 1,
+      "ValueError: Invalid constraint expression. The constraint expression resolved to a trivial Boolean (True) instead of a Pyomo object. Please modify your rule to return Constraint.Feasible instead of True.\n\nError thrown for Constraint 'user_no_roastery1_to_cafe1'": 1,
+      "SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='? (<unknown>, line 2)": 2,
+      "PyomoException: Cannot convert non-constant Pyomo expression (y_light[roastery2,cafe1]  ==  0) to bool.\nThis error is usually caused by using a Var, unit, or mutable Param in a\nBoolean context such as an \"if\" statement, or when checking container\nmembership or equality. For example,\n    >>> m.x = Var()\n    >>> if m.x >= 1:\n    ...     pass\nand\n    >>> m.y = Var()\n    >>> if m.y in [m.x, m.y]:\n    ...     pass\nwould both cause this exception.": 1,
+      "KeyError: \"Index '('roastery2', 'cafe1')' is not valid for indexed component 'x'\"": 1,
+      "KeyError: \"Index '('roastery2', 'cafe3')' is not valid for indexed component 'x'\"": 1,
+      "PyomoException: Cannot convert non-constant Pyomo expression (0  <  y_light[roastery2,cafe2]) to bool.\nThis error is usually caused by using a Var, unit, or mutable Param in a\nBoolean context such as an \"if\" statement, or when checking container\nmembership or equality. For example,\n    >>> m.x = Var()\n    >>> if m.x >= 1:\n    ...     pass\nand\n    >>> m.y = Var()\n    >>> if m.y in [m.x, m.y]:\n    ...     pass\nwould both cause this exception.": 2,
+      "NameError: name 'r' is not defined": 8,
+      "NameError: name 's' is not defined": 1,
+      "ValueError: Unsupported Python syntax: In": 2,
+      "PyomoException: Cannot convert non-constant Pyomo expression (10.0  <=  y_light[roastery1,cafe1] + y_dark[roastery1,cafe1] + y_light[roastery2,cafe1] + y_dark[roastery2,cafe1]) to bool.\nThis error is usually caused by using a Var, unit, or mutable Param in a\nBoolean context such as an \"if\" statement, or when checking container\nmembership or equality. For example,\n    >>> m.x = Var()\n    >>> if m.x >= 1:\n    ...     pass\nand\n    >>> m.y = Var()\n    >>> if m.y in [m.x, m.y]:\n    ...     pass\nwould both cause this exception.": 1,
+      "ValueError: Invalid constraint expression. The constraint expression resolved to a trivial Boolean (False) instead of a Pyomo object. Please modify your rule to return Constraint.Infeasible instead of False.\n\nError thrown for Constraint 'user_counterfactual_cost'": 1,
+      "ValueError: Invalid constraint expression. The constraint expression resolved to a trivial Boolean (True) instead of a Pyomo object. Please modify your rule to return Constraint.Feasible instead of True.\n\nError thrown for Constraint 'user_custom_cost'": 1,
+      "ValueError: Unsupported attribute: Constraint.Eq": 2,
+      "ValueError: Invalid constraint expression. The constraint expression resolved to a trivial Boolean (True) instead of a Pyomo object. Please modify your rule to return Constraint.Feasible instead of True.\n\nError thrown for Constraint 'user_no_other_supply_to_cafe1'": 1
+    }
+  },
+  {
+    "model": "ordinary",
+    "method": "structured",
+    "n": 273,
+    "reused_historical_run": false,
+    "first_correct": 218,
+    "final_correct": 222,
+    "final_executable": 271,
+    "final_operation_match": 212,
+    "objective_matches_without_operation_match": 10,
+    "all_correct_macro_groups": 3,
+    "macro_groups": 7,
+    "llm_calls": 304,
+    "output_tokens": 17389,
+    "input_tokens": 393085,
+    "generation_seconds": 216.94328444299754,
+    "final_by_type": {
+      "demand-increase": {
+        "n": 60,
+        "correct": 60
+      },
+      "demand-increase-light": {
+        "n": 55,
+        "correct": 55
+      },
+      "exclusive-roastery-cafe": {
+        "n": 33,
+        "correct": 20
+      },
+      "incompatible-roastery-cafes": {
+        "n": 35,
+        "correct": 32
+      },
+      "supplier-capacity": {
+        "n": 19,
+        "correct": 19
+      },
+      "supplier-roastery-shipping": {
+        "n": 54,
+        "correct": 31
+      },
+      "supply-roastery": {
+        "n": 17,
+        "correct": 5
+      }
+    },
+    "execution_errors": {
+      "JSONDecodeError: Expecting value: line 1 column 1 (char 0)": 30,
+      "ValueError: Unknown supplier.": 1,
+      "ValueError: Unknown operation or incorrect operation keys.": 2
+    }
+  },
+  {
+    "model": "ordinary",
+    "method": "ported_optiguide_restricted",
+    "n": 273,
+    "reused_historical_run": false,
+    "first_correct": 130,
+    "final_correct": 167,
+    "final_executable": 237,
+    "final_operation_match": null,
+    "objective_matches_without_operation_match": null,
+    "all_correct_macro_groups": 1,
+    "macro_groups": 7,
+    "llm_calls": 754,
+    "output_tokens": 55841,
+    "input_tokens": 1025678,
+    "generation_seconds": 570.176047478104,
+    "final_by_type": {
+      "demand-increase": {
+        "n": 60,
+        "correct": 37
+      },
+      "demand-increase-light": {
+        "n": 55,
+        "correct": 53
+      },
+      "exclusive-roastery-cafe": {
+        "n": 33,
+        "correct": 1
+      },
+      "incompatible-roastery-cafes": {
+        "n": 35,
+        "correct": 7
+      },
+      "supplier-capacity": {
+        "n": 19,
+        "correct": 19
+      },
+      "supplier-roastery-shipping": {
+        "n": 54,
+        "correct": 44
+      },
+      "supply-roastery": {
+        "n": 17,
+        "correct": 6
+      }
+    },
+    "execution_errors": {
+      "ValueError: Require exactly one complete Python Markdown block.": 26,
+      "SyntaxError: unmatched ')' (<unknown>, line 8)": 1,
+      "ValueError: Only data dictionary assignments or model.user_* constraints are supported.": 18,
+      "ValueError: Unsupported function call.": 16,
+      "Safeguard did not approve snippet.": 16,
+      "ValueError: Unsupported Python syntax: BitAnd": 1,
+      "SyntaxError: unterminated string literal (detected at line 3) (<unknown>, line 3)": 2,
+      "SyntaxError: invalid syntax (<unknown>, line 1)": 7,
+      "SyntaxError: unterminated string literal (detected at line 1) (<unknown>, line 1)": 10,
+      "SyntaxError: unterminated string literal (detected at line 7) (<unknown>, line 7)": 1,
+      "SyntaxError: unterminated string literal (detected at line 31) (<unknown>, line 31)": 1,
+      "ValueError: Unsupported Python syntax: Delete": 5,
+      "ValueError: Invalid constraint expression. The constraint expression resolved to a trivial Boolean (False) instead of a Pyomo object. Please modify your rule to return Constraint.Infeasible instead of False.\n\nError thrown for Constraint 'user_allow_other_roasteries_to_supply_cafe2'": 1,
+      "ValueError: Unsupported attribute: Constraint.Ge": 1,
+      "KeyError: \"Index '('roastery2', 'cafe2')' is not valid for indexed component 'x'\"": 4,
+      "SyntaxError: unterminated string literal (detected at line 21) (<unknown>, line 21)": 1,
+      "SyntaxError: unmatched ')' (<unknown>, line 4)": 2,
+      "SyntaxError: '(' was never closed (<unknown>, line 1)": 1,
+      "KeyError: \"Index '('supplier1', 'roastery3')' is not valid for indexed component 'x'\"": 1,
+      "PyomoException: Cannot convert non-constant Pyomo expression (y_light[roastery2,cafe3]  ==  0) to bool.\nThis error is usually caused by using a Var, unit, or mutable Param in a\nBoolean context such as an \"if\" statement, or when checking container\nmembership or equality. For example,\n    >>> m.x = Var()\n    >>> if m.x >= 1:\n    ...     pass\nand\n    >>> m.y = Var()\n    >>> if m.y in [m.x, m.y]:\n    ...     pass\nwould both cause this exception.": 1,
+      "NameError: name 'r' is not defined": 12,
+      "KeyError: \"Index '('roastery2', 'cafe1')' is not valid for indexed component 'x'\"": 1,
+      "KeyError: \"Index '('roastery2', 'cafe3')' is not valid for indexed component 'x'\"": 1,
+      "KeyError: \"Index '('roastery3', 'cafe2')' is not valid for indexed component 'y_light'\"": 1,
+      "ValueError: Unsupported Python syntax: In": 4,
+      "PyomoException: Cannot convert non-constant Pyomo expression (y_light[roastery1,cafe1]  ==  0) to bool.\nThis error is usually caused by using a Var, unit, or mutable Param in a\nBoolean context such as an \"if\" statement, or when checking container\nmembership or equality. For example,\n    >>> m.x = Var()\n    >>> if m.x >= 1:\n    ...     pass\nand\n    >>> m.y = Var()\n    >>> if m.y in [m.x, m.y]:\n    ...     pass\nwould both cause this exception.": 1,
+      "PyomoException: Cannot convert non-constant Pyomo expression (y_light[roastery2,cafe1]  ==  0) to bool.\nThis error is usually caused by using a Var, unit, or mutable Param in a\nBoolean context such as an \"if\" statement, or when checking container\nmembership or equality. For example,\n    >>> m.x = Var()\n    >>> if m.x >= 1:\n    ...     pass\nand\n    >>> m.y = Var()\n    >>> if m.y in [m.x, m.y]:\n    ...     pass\nwould both cause this exception.": 1,
+      "PyomoException: Cannot convert non-constant Pyomo expression (y_light[roastery2,cafe2]  ==  0) to bool.\nThis error is usually caused by using a Var, unit, or mutable Param in a\nBoolean context such as an \"if\" statement, or when checking container\nmembership or equality. For example,\n    >>> m.x = Var()\n    >>> if m.x >= 1:\n    ...     pass\nand\n    >>> m.y = Var()\n    >>> if m.y in [m.x, m.y]:\n    ...     pass\nwould both cause this exception.": 1,
+      "KeyError: \"Cannot treat the scalar component 'user_roastery2_to_other_cafes' as an indexed component\"": 1,
+      "SyntaxError: unterminated string literal (detected at line 19) (<unknown>, line 19)": 1
+    }
+  },
+  {
+    "model": "paired",
+    "method": "structured",
+    "n": 273,
+    "reused_historical_run": false,
+    "first_correct": 221,
+    "final_correct": 226,
+    "final_executable": 272,
+    "final_operation_match": 216,
+    "objective_matches_without_operation_match": 10,
+    "all_correct_macro_groups": 3,
+    "macro_groups": 7,
+    "llm_calls": 305,
+    "output_tokens": 18381,
+    "input_tokens": 395348,
+    "generation_seconds": 222.31488180463202,
+    "final_by_type": {
+      "demand-increase": {
+        "n": 60,
+        "correct": 60
+      },
+      "demand-increase-light": {
+        "n": 55,
+        "correct": 55
+      },
+      "exclusive-roastery-cafe": {
+        "n": 33,
+        "correct": 19
+      },
+      "incompatible-roastery-cafes": {
+        "n": 35,
+        "correct": 32
+      },
+      "supplier-capacity": {
+        "n": 19,
+        "correct": 19
+      },
+      "supplier-roastery-shipping": {
+        "n": 54,
+        "correct": 36
+      },
+      "supply-roastery": {
+        "n": 17,
+        "correct": 5
+      }
+    },
+    "execution_errors": {
+      "JSONDecodeError: Expecting value: line 1 column 1 (char 0)": 32,
+      "ValueError: Unknown supplier.": 1
+    }
+  },
+  {
+    "model": "paired",
+    "method": "ported_optiguide_restricted",
+    "n": 273,
+    "reused_historical_run": false,
+    "first_correct": 123,
+    "final_correct": 162,
+    "final_executable": 234,
+    "final_operation_match": null,
+    "objective_matches_without_operation_match": null,
+    "all_correct_macro_groups": 1,
+    "macro_groups": 7,
+    "llm_calls": 758,
+    "output_tokens": 57399,
+    "input_tokens": 1032773,
+    "generation_seconds": 610.4791607860243,
+    "final_by_type": {
+      "demand-increase": {
+        "n": 60,
+        "correct": 37
+      },
+      "demand-increase-light": {
+        "n": 55,
+        "correct": 52
+      },
+      "exclusive-roastery-cafe": {
+        "n": 33,
+        "correct": 3
+      },
+      "incompatible-roastery-cafes": {
+        "n": 35,
+        "correct": 8
+      },
+      "supplier-capacity": {
+        "n": 19,
+        "correct": 19
+      },
+      "supplier-roastery-shipping": {
+        "n": 54,
+        "correct": 40
+      },
+      "supply-roastery": {
+        "n": 17,
+        "correct": 3
+      }
+    },
+    "execution_errors": {
+      "ValueError: Require exactly one complete Python Markdown block.": 26,
+      "ValueError: Only data dictionary assignments or model.user_* constraints are supported.": 17,
+      "ValueError: Unsupported function call.": 23,
+      "Safeguard did not approve snippet.": 23,
+      "SyntaxError: unmatched ')' (<unknown>, line 8)": 1,
+      "SyntaxError: unterminated string literal (detected at line 3) (<unknown>, line 3)": 2,
+      "SyntaxError: unterminated string literal (detected at line 1) (<unknown>, line 1)": 12,
+      "SyntaxError: unterminated string literal (detected at line 7) (<unknown>, line 7)": 1,
+      "SyntaxError: unterminated string literal (detected at line 19) (<unknown>, line 19)": 1,
+      "SyntaxError: unterminated string literal (detected at line 31) (<unknown>, line 31)": 1,
+      "KeyError: \"Index '('roastery2', 'cafe2')' is not valid for indexed component 'x'\"": 2,
+      "ValueError: Invalid constraint expression. The constraint expression resolved to a trivial Boolean (True) instead of a Pyomo object. Please modify your rule to return Constraint.Feasible instead of True.\n\nError thrown for Constraint 'user_exclusive_supply'": 1,
+      "SyntaxError: unterminated string literal (detected at line 21) (<unknown>, line 21)": 1,
+      "SyntaxError: invalid syntax (<unknown>, line 1)": 6,
+      "ValueError: Loops may iterate only over fixed model entity lists or public model dictionaries.": 1,
+      "KeyError: \"Index '('supplier1', 'roastery3')' is not valid for indexed component 'x'\"": 1,
+      "PyomoException: Cannot convert non-constant Pyomo expression (y_light[roastery2,cafe3]  ==  0) to bool.\nThis error is usually caused by using a Var, unit, or mutable Param in a\nBoolean context such as an \"if\" statement, or when checking container\nmembership or equality. For example,\n    >>> m.x = Var()\n    >>> if m.x >= 1:\n    ...     pass\nand\n    >>> m.y = Var()\n    >>> if m.y in [m.x, m.y]:\n    ...     pass\nwould both cause this exception.": 1,
+      "NameError: name 'r' is not defined": 8,
+      "KeyError: \"Index '('roastery2', 'cafe1')' is not valid for indexed component 'x'\"": 2,
+      "PyomoException: Cannot convert non-constant Pyomo expression (0  <  y_light[roastery2,cafe2]) to bool.\nThis error is usually caused by using a Var, unit, or mutable Param in a\nBoolean context such as an \"if\" statement, or when checking container\nmembership or equality. For example,\n    >>> m.x = Var()\n    >>> if m.x >= 1:\n    ...     pass\nand\n    >>> m.y = Var()\n    >>> if m.y in [m.x, m.y]:\n    ...     pass\nwould both cause this exception.": 2,
+      "PyomoException: Cannot convert non-constant Pyomo expression (y_light[roastery1,cafe1]  ==  0) to bool.\nThis error is usually caused by using a Var, unit, or mutable Param in a\nBoolean context such as an \"if\" statement, or when checking container\nmembership or equality. For example,\n    >>> m.x = Var()\n    >>> if m.x >= 1:\n    ...     pass\nand\n    >>> m.y = Var()\n    >>> if m.y in [m.x, m.y]:\n    ...     pass\nwould both cause this exception.": 1,
+      "PyomoException: Cannot convert non-constant Pyomo expression (y_light[roastery1,cafe1] + y_light[roastery1,cafe3]  ==  0) to bool.\nThis error is usually caused by using a Var, unit, or mutable Param in a\nBoolean context such as an \"if\" statement, or when checking container\nmembership or equality. For example,\n    >>> m.x = Var()\n    >>> if m.x >= 1:\n    ...     pass\nand\n    >>> m.y = Var()\n    >>> if m.y in [m.x, m.y]:\n    ...     pass\nwould both cause this exception.": 2,
+      "ValueError: Unsupported Python syntax: In": 4,
+      "PyomoException: Cannot convert non-constant Pyomo expression (y_light[roastery2,cafe1]  ==  0) to bool.\nThis error is usually caused by using a Var, unit, or mutable Param in a\nBoolean context such as an \"if\" statement, or when checking container\nmembership or equality. For example,\n    >>> m.x = Var()\n    >>> if m.x >= 1:\n    ...     pass\nand\n    >>> m.y = Var()\n    >>> if m.y in [m.x, m.y]:\n    ...     pass\nwould both cause this exception.": 1,
+      "ValueError: Invalid constraint expression. The constraint expression resolved to a trivial Boolean (False) instead of a Pyomo object. Please modify your rule to return Constraint.Infeasible instead of False.\n\nError thrown for Constraint 'user_counterfactual_cost'": 1,
+      "ValueError: Invalid constraint expression. The constraint expression resolved to a trivial Boolean (True) instead of a Pyomo object. Please modify your rule to return Constraint.Feasible instead of True.\n\nError thrown for Constraint 'user_custom_cost'": 1,
+      "ValueError: Unsupported attribute: Constraint.Eq": 1,
+      "SyntaxError: unmatched ')' (<unknown>, line 9)": 1,
+      "SyntaxError: unterminated string literal (detected at line 15) (<unknown>, line 15)": 1
+    }
+  }
+]

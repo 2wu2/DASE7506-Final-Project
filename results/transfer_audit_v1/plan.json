@@ -1,0 +1,92 @@
+{
+  "kind": "frozen_latest_adapter_external_and_wording_transfer",
+  "created_utc": "2026-12-04T20:13:59.871384+00:00",
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+    "packages": {
+      "torch": "2.8.0+cu128",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "bitsandbytes": "0.48.2",
+      "accelerate": "1.10.1",
+      "scipy": "1.16.3",
+      "numpy": "2.3.4"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "memory_bytes": 33670758400
+  },
+  "models": {
+    "base": null,
+    "round3": "checkpoints/round3_hard_replay_seed7506",
+    "ordinary": "checkpoints/intent_ordinary_seed7506",
+    "paired": "checkpoints/intent_paired_seed7506"
+  },
+  "adapter_sha256": {
+    "round3": "c6962eb07db5f00bf5777a54db048a1168c128fbff0e3fe00914eb9ef9572ee9",
+    "ordinary": "1c72a27a5bc3efd5500bce36d133fde18019f9ebc2c30de5bbc02b9c8d462475",
+    "paired": "68d0b2cddbd09411051483228b1f28d26338e0c5d82c326419faf1877337c2e9"
+  },
+  "wording_data": {
+    "seed": 75062050,
+    "n_per_wording": 120,
+    "semantic_pairs": 60,
+    "sha256": {
+      "canonical": "589e78c61681bb678da3bbd8a8974cd3ddde2fbe6060c0521563e5294d9bf605",
+      "paraphrase": "67b94afdc957d6eb93015acfb7e111426e8e2ea17a2a054e4a9e91e57c5e5c55"
+    },
+    "variants_per_stratum": 3,
+    "fresh_initial_instances": true,
+    "same_reference_per_wording_pair": true,
+    "kind": "authored paired wording-transfer audit, not official or industrial benchmark",
+    "designed_after_historical_error_analysis": true,
+    "no_tuning_or_training_on_this_data": true
+  },
+  "fresh_baselines": false,
+  "reused_baseline_files_sha256": {
+    "results/external_coffee_v3_cloud/structured_base/predictions.jsonl": "6299f92bc593e820ea88f35709e14f49fb9ebe0df1cbf61caa732a52fdaa3c4d",
+    "results/external_coffee_v3_cloud/structured_base/summary.json": "df84a9b21d2c0bb30df7092fa9f9e95c567db9d4d801a662ae3234e57295feaf",
+    "results/external_coffee_v3_cloud/structured_base/run.json": "f2fe1ca5244122606f9ba1667c99e42c655fc5da988ec754dda31c01b078e4ce",
+    "results/external_coffee_v3_cloud/ported_optiguide_restricted_base/predictions.jsonl": "9f2d59fc237d6d6a7308713ef33be9219b314a813d5c3034cc2395b68d15ff9f",
+    "results/external_coffee_v3_cloud/ported_optiguide_restricted_base/summary.json": "83a94b009366528c8e2e6151496c11535f41ee4a423be1e0d4146b3984281191",
+    "results/external_coffee_v3_cloud/ported_optiguide_restricted_base/run.json": "c90e81f4488d31c6a7e4bbef4b68c649618d6fcec7b2acf28baa12b2fc386321",
+    "results/external_coffee_v3_cloud/structured_round3/predictions.jsonl": "f088769c946d402329fd7728c33b5a7f6bc035330c82d9b30d6e47782ff2815f",
+    "results/external_coffee_v3_cloud/structured_round3/summary.json": "96cf6fe332b77efab1bbf2d949f3baa4c20984003b3121ad7b9c0d470e90e229",
+    "results/external_coffee_v3_cloud/structured_round3/run.json": "d006df11eb822ddbe2d353bef0d3eec9651fbc6c9145207d4752c482d4cd4b15",
+    "results/external_coffee_v3_cloud/ported_optiguide_restricted_round3/predictions.jsonl": "0da385b3b94c3d9222a0e09f216feb036f2f2bacc3763a7cd349fb847bc6fec1",
+    "results/external_coffee_v3_cloud/ported_optiguide_restricted_round3/summary.json": "f1a0f4a1a75843f037ffee4b883dc34d00c479de2c4806ec4ee2c8d0e0bc121e",
+    "results/external_coffee_v3_cloud/ported_optiguide_restricted_round3/run.json": "5628593741acf8720933d1e640d583cf64927e43fb25b916edcb1b745c137082"
+  },
+  "source_sha256": {
+    "experiment/transfer_pipeline.py": "a31fcb0d7af279a563a1caf834c68b547af444ddf829186850ce5518b7439abf",
+    "experiment/transfer_wording.py": "eddf5fbca76f0cb37d8bee843f58202cc990bb367a8f7926d3bf73c14cde7f0d",
+    "experiment/transfer_eval.py": "4ad95e273a5325920a1840d93e1578d7d3a29c2e87f4b70c6f88dfe393319fe8",
+    "experiment/intent_sft_data.py": "c3d8bb094be290efcc03ba713c14966e3bc226b9565f11950dd47b66b95cb11e",
+    "experiment/event_tool.py": "cddae9df6c9609bf0aa02adbc974f3d62f79838659bd170b919c28ff6c7d9b3d",
+    "experiment/optimization_v2_run.py": "5bd4056e6da4b53a696dffe49e8abb0e6a801da622dabc3cb9384c8292306c78",
+    "experiment/coffee_run_v3.py": "71d476b13fa822d41db6fe845d3bf94a8a7915995f9991381fdce123a9213211",
+    "experiment/coffee_protocol_v3.py": "57dad26c3f8f2124bd61baa714580185ddfc5b42737b6fc960c9166f8bd545c2",
+    "experiment/coffee_interface_v3.py": "36b13d0198e733d3a41a886721e573e130f2acbe3a539513e57ffd2d45a83a18",
+    "experiment/coffee_interface_v2.py": "6202e4abd01c91efe604a51a91c9b74c2080f1cb9fe7a6e6f3d487403389ff6e",
+    "experiment/coffee_interface.py": "06a00762c92cfdc12dbf0f13d8cd0efcdc83f97a5d04179237c2fae8dcc50f56",
+    "experiment/coffee_run.py": "b1706bf4dd10bc33b7e963b7f29aa89d4eda043d71a3fc85b6dfbb3d77fb465c",
+    "experiment/coffee_run_v2.py": "006cfc906ec4f7df94b7f4d4e4b8eec7270574ca6e405ec473874afbb226610d",
+    "experiment/coffee_reference.py": "0db928ff6b0ac541f7cb17e180284bc72fac2ee8859a6d7a73d102433a632d24",
+    "experiment/batch_inference.py": "692658ff4f8112206269705bb36d03f93d0686b24e8a1bc0c720eaaa411c32ec",
+    "experiment/model.py": "5b2e207d22ffeaba24290eb118b92873e07be1c40468e31d1c5859a7412ae488",
+    "experiment/data.py": "679e12a56910650cf0a5152cca3b4e4f55e1ca53f0e19108ca389ecbf5fbb313",
+    "experiment/planning.py": "61585dbd4b57803bc9d9ad8f43f305dd14da551d1385252727f98bf9501e6c6d",
+    "experiment/evaluation.py": "037cdfa74140d77791d3cdfcf84f5f97c7d88c4d7550efd4eef45ac2e6e483aa",
+    "experiment/prompts.py": "a78e90a1aa6fd3b913a18e200455bedc3cb4c6a7c5a9c351a163972312378a72",
+    "configs/strong_prompt.json": "cf1947fb7259d7cea282deaf52ba729ba3e4be53766420eca87b31fba588288d",
+    "TRANSFER_AUDIT_PROTOCOL.md": "dd1cd33eb7f333808d42dabcf561b9a3871c5e527700d1ada64ed28e805d8d4f"
+  },
+  "batch_size": 8,
+  "max_new_tokens": 384,
+  "max_repairs": 1,
+  "new_training": false,
+  "no_test_based_selection": true,
+  "coffee_status": "previously inspected public benchmark, not blind or native full OptiGuide",
+  "scope": "coffee only; one source optimization model, seven macro groups, no multi-scenario claim"
+}

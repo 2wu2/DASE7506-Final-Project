@@ -1,0 +1,53 @@
+{
+  "kind": "post_audit_exploratory_fresh_interaction",
+  "adapter_sha256": "c6962eb07db5f00bf5777a54db048a1168c128fbff0e3fe00914eb9ef9572ee9",
+  "weights_frozen": true,
+  "pilot_n": 14,
+  "pilot_sha256": "4be1caee51111406877e5ac24346de9a464e176cd242554ff08369f24ddeafec",
+  "pilot_gate": {
+    "first_executable_min": 0.8,
+    "final_executable_min": 0.9,
+    "applies_to": "every model/interface pilot, no accuracy-based selection"
+  },
+  "full_evaluation": "all 273 official coffee questions per run; four fixed runs",
+  "methods": [
+    "structured",
+    "ported_optiguide_restricted"
+  ],
+  "models": [
+    "base",
+    "round3"
+  ],
+  "changes": [
+    "v2 lossless normalization",
+    "explicit whole-object / amendment-only contract",
+    "same model source for both, without host solve/print footer"
+  ],
+  "inference": {
+    "greedy": true,
+    "seed": 7506,
+    "writer_new_tokens": 384,
+    "guard_new_tokens": 16,
+    "max_repairs": 1
+  },
+  "baseline": "Official OptiGuide prompt-based restricted port, not native full implementation.",
+  "rules": [
+    "No training or model changes.",
+    "Stop if any pilot fails gate.",
+    "Do not change this recipe based on full benchmark outcomes.",
+    "Do not describe reused public questions as new blind evaluation.",
+    "Keep all failures and report execution coverage."
+  ],
+  "versions": {
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.1",
+    "peft": "0.17.1",
+    "pyomo": "6.9.5",
+    "highspy": "1.12.0"
+  },
+  "source_sha256": {
+    "experiment/coffee_run_v2.py": "006cfc906ec4f7df94b7f4d4e4b8eec7270574ca6e405ec473874afbb226610d",
+    "experiment/coffee_interface_v2.py": "6202e4abd01c91efe604a51a91c9b74c2080f1cb9fe7a6e6f3d487403389ff6e",
+    "experiment/coffee_report_v2.py": "f1b17c31c441a013ee92956d5d3b417e72f8fbc18536e08bb4509831819de801"
+  }
+}

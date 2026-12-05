@@ -1,0 +1,124 @@
+{
+  "kind": "posthoc_diagnostic_not_primary_or_new_inference",
+  "rule": "Only parse complete JSON. Extract existing patch dictionary or existing root patch keys; ignore checks metadata. No brace healing, value correction, oracle selection or LLM calls.",
+  "results": [
+    {
+      "run": "test_base_records_no_feedback",
+      "n": 120,
+      "primary_correct": 50,
+      "posthoc_patch_only_correct": 50,
+      "posthoc_patch_valid": 76,
+      "correct_patches_excluded_by_record_contract": 0,
+      "checker_consistent_but_reference_wrong": 1,
+      "final_root_schema_counts": {
+        "['checks', 'patch']": 120,
+        "invalid_JSON": 0
+      },
+      "first_feedback_counts": {
+        "ValueError: Old value must equal the original input value.": 14,
+        "ValueError: Calculation result differs from patch value.": 8,
+        "PatchError: Shipment updates need shipment_id and arrival_week.": 20,
+        "PatchError: Use exactly status, capacity_updates, shipment_updates.": 24,
+        "ValueError: Evidence must be a nonempty exact notice substring.": 26,
+        "ValueError: Arithmetic result does not match the stated operands.": 3,
+        "ValueError: Calculation operands must be integers.": 1
+      }
+    },
+    {
+      "run": "test_base_records_feedback",
+      "n": 120,
+      "primary_correct": 51,
+      "posthoc_patch_only_correct": 68,
+      "posthoc_patch_valid": 100,
+      "correct_patches_excluded_by_record_contract": 17,
+      "checker_consistent_but_reference_wrong": 1,
+      "final_root_schema_counts": {
+        "['checks', 'patch']": 96,
+        "['capacity_updates', 'shipment_updates', 'status']": 23,
+        "['capacity_updates', 'checks', 'shipment_updates', 'status']": 1,
+        "invalid_JSON": 0
+      },
+      "first_feedback_counts": {
+        "ValueError: Old value must equal the original input value.": 14,
+        "ValueError: Calculation result differs from patch value.": 8,
+        "PatchError: Shipment updates need shipment_id and arrival_week.": 20,
+        "PatchError: Use exactly status, capacity_updates, shipment_updates.": 24,
+        "ValueError: Evidence must be a nonempty exact notice substring.": 26,
+        "ValueError: Arithmetic result does not match the stated operands.": 3,
+        "ValueError: Calculation operands must be integers.": 1
+      }
+    },
+    {
+      "run": "test_round3_records_no_feedback",
+      "n": 120,
+      "primary_correct": 40,
+      "posthoc_patch_only_correct": 73,
+      "posthoc_patch_valid": 109,
+      "correct_patches_excluded_by_record_contract": 33,
+      "checker_consistent_but_reference_wrong": 3,
+      "final_root_schema_counts": {
+        "['checks', 'patch']": 70,
+        "['patch']": 39,
+        "invalid_JSON": 11
+      },
+      "first_feedback_counts": {
+        "ValueError: Provide exactly one calculation record per patch update.": 8,
+        "JSONDecodeError: Extra data: line 1 column 755 (char 754)": 1,
+        "ValueError: Old value must equal the original input value.": 9,
+        "ValueError: Use exactly patch and checks (an array).": 39,
+        "ValueError: Arithmetic result does not match the stated operands.": 4,
+        "JSONDecodeError: Extra data: line 1 column 746 (char 745)": 1,
+        "ValueError: Calculation result differs from patch value.": 7,
+        "JSONDecodeError: Extra data: line 1 column 761 (char 760)": 1,
+        "JSONDecodeError: Extra data: line 1 column 809 (char 808)": 1,
+        "JSONDecodeError: Extra data: line 1 column 764 (char 763)": 2,
+        "JSONDecodeError: Expecting ',' delimiter: line 1 column 86 (char 85)": 1,
+        "JSONDecodeError: Extra data: line 1 column 808 (char 807)": 1,
+        "JSONDecodeError: Extra data: line 1 column 748 (char 747)": 1,
+        "JSONDecodeError: Extra data: line 1 column 533 (char 532)": 1,
+        "JSONDecodeError: Extra data: line 1 column 752 (char 751)": 1
+      }
+    },
+    {
+      "run": "test_round3_records_feedback",
+      "n": 120,
+      "primary_correct": 73,
+      "posthoc_patch_only_correct": 73,
+      "posthoc_patch_valid": 98,
+      "correct_patches_excluded_by_record_contract": 0,
+      "checker_consistent_but_reference_wrong": 3,
+      "final_root_schema_counts": {
+        "['checks', 'patch']": 97,
+        "['patch']": 1,
+        "invalid_JSON": 22
+      },
+      "first_feedback_counts": {
+        "ValueError: Provide exactly one calculation record per patch update.": 8,
+        "JSONDecodeError: Extra data: line 1 column 755 (char 754)": 1,
+        "ValueError: Old value must equal the original input value.": 9,
+        "ValueError: Use exactly patch and checks (an array).": 39,
+        "ValueError: Arithmetic result does not match the stated operands.": 4,
+        "JSONDecodeError: Extra data: line 1 column 746 (char 745)": 1,
+        "ValueError: Calculation result differs from patch value.": 7,
+        "JSONDecodeError: Extra data: line 1 column 761 (char 760)": 1,
+        "JSONDecodeError: Extra data: line 1 column 809 (char 808)": 1,
+        "JSONDecodeError: Extra data: line 1 column 764 (char 763)": 2,
+        "JSONDecodeError: Expecting ',' delimiter: line 1 column 86 (char 85)": 1,
+        "JSONDecodeError: Extra data: line 1 column 808 (char 807)": 1,
+        "JSONDecodeError: Extra data: line 1 column 748 (char 747)": 1,
+        "JSONDecodeError: Extra data: line 1 column 533 (char 532)": 1,
+        "JSONDecodeError: Extra data: line 1 column 752 (char 751)": 1
+      }
+    }
+  ],
+  "posthoc_feedback_transitions": {
+    "base": {
+      "patch_only_improved": 18,
+      "patch_only_regressed": 0
+    },
+    "round3": {
+      "patch_only_improved": 0,
+      "patch_only_regressed": 0
+    }
+  }
+}

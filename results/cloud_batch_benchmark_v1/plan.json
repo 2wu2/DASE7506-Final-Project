@@ -1,0 +1,13 @@
+{
+  "purpose": "actual greedy inference throughput only; no accuracy selection or training",
+  "batch_sizes": [
+    1,
+    4,
+    8
+  ],
+  "cases_sha256": "e1a13bc7cbf7139deba37db1a42d0c64d93a6c60c9d3f2954f6a90364c3313db",
+  "n_cases": 8,
+  "max_new_tokens": 384,
+  "selection": "highest combined output-token throughput over both prompt styles; raw output differences recorded",
+  "note": "Representative protocol-v2 prompts; subsequent v3 pilot independently checks execution coverage."
+}

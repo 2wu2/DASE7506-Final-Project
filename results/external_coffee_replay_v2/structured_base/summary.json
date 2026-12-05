@@ -1,0 +1,14 @@
+{
+  "run": "structured_base",
+  "n": 273,
+  "original_first_answer_accuracy": 0.03296703296703297,
+  "replayed_first_answer_accuracy": 0.9194139194139194,
+  "original_final_answer_accuracy": 0.6776556776556777,
+  "replayed_saved_final_answer_accuracy": 0.6776556776556777,
+  "earliest_executable_saved_answer_accuracy": 0.9194139194139194,
+  "first_executable_rate": 0.9816849816849816,
+  "new_llm_calls": 0,
+  "first_operation_accuracy": 0.8717948717948718,
+  "saved_final_operation_accuracy": 0.63003663003663,
+  "earliest_executable_saved_operation_accuracy": 0.8717948717948718
+}

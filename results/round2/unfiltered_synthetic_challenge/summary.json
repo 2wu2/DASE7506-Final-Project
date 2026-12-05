@@ -1,0 +1,61 @@
+{
+  "completed": 24,
+  "expected": 24,
+  "complete": true,
+  "first_pass": {
+    "n": 24,
+    "update_accuracy": 0.7916666666666666,
+    "format_valid_rate": 0.875,
+    "status_accuracy": 0.875,
+    "reference_plan_feasible_rate": 0.75,
+    "plan_metric_n": 20,
+    "conditional_mean_relative_cost_gap": 0.0,
+    "cost_gap_n": 15,
+    "by_kind": {
+      "capacity": {
+        "n": 8,
+        "accuracy": 0.375
+      },
+      "combined": {
+        "n": 4,
+        "accuracy": 1.0
+      },
+      "delay": {
+        "n": 8,
+        "accuracy": 1.0
+      },
+      "irrelevant": {
+        "n": 4,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "final": {
+    "n": 24,
+    "update_accuracy": 0.9166666666666666,
+    "format_valid_rate": 1.0,
+    "status_accuracy": 1.0,
+    "reference_plan_feasible_rate": 0.9,
+    "plan_metric_n": 20,
+    "conditional_mean_relative_cost_gap": 0.0,
+    "cost_gap_n": 18,
+    "by_kind": {
+      "capacity": {
+        "n": 8,
+        "accuracy": 0.75
+      },
+      "combined": {
+        "n": 4,
+        "accuracy": 1.0
+      },
+      "delay": {
+        "n": 8,
+        "accuracy": 1.0
+      },
+      "irrelevant": {
+        "n": 4,
+        "accuracy": 1.0
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "baseline": "results\\rule_pilot",
+    "run": "results\\qwen7b_pilot",
+    "stage": "first_score",
+    "mean_paired_accuracy_difference": -0.3,
+    "ci95": [
+      -0.4666666666666667,
+      -0.16666666666666666
+    ]
+  },
+  {
+    "baseline": "results\\rule_pilot",
+    "run": "results\\qwen7b_pilot",
+    "stage": "final_score",
+    "mean_paired_accuracy_difference": -0.3,
+    "ci95": [
+      -0.4666666666666667,
+      -0.16666666666666666
+    ]
+  }
+]

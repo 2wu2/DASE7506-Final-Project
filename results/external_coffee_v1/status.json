@@ -1,0 +1,14 @@
+{
+  "state": "completed",
+  "completed_stages": [
+    "structured_base",
+    "ported_optiguide_restricted_base",
+    "structured_round3",
+    "ported_optiguide_restricted_round3",
+    "report"
+  ],
+  "total_stages": 5,
+  "stage": "report",
+  "log": "results\\external_coffee_v1\\report.log",
+  "updated_utc": "2026-12-04T12:38:15.233790+00:00"
+}

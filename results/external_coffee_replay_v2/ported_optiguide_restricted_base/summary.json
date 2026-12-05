@@ -1,0 +1,11 @@
+{
+  "run": "ported_optiguide_restricted_base",
+  "n": 273,
+  "original_first_answer_accuracy": 0.01098901098901099,
+  "replayed_first_answer_accuracy": 0.04395604395604396,
+  "original_final_answer_accuracy": 0.029304029304029304,
+  "replayed_saved_final_answer_accuracy": 0.03663003663003663,
+  "earliest_executable_saved_answer_accuracy": 0.04395604395604396,
+  "first_executable_rate": 0.10622710622710622,
+  "new_llm_calls": 0
+}

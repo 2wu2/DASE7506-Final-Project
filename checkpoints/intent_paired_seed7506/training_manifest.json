@@ -1,0 +1,69 @@
+{
+  "purpose": "research_training",
+  "data_sha256": "31bf4dba0a1e52adf3db32c3fc9b98297ac0ecc248c01aa7e8f12299131035ad",
+  "n": 600,
+  "base_model": {
+    "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+    "quantized": true,
+    "seed": 7506,
+    "max_new_tokens": 384,
+    "prompt_version": "v2"
+  },
+  "arguments": {
+    "config": "configs/strong_prompt.json",
+    "data": "data/intent_sft_v1/paired.jsonl",
+    "output": "checkpoints/intent_paired_seed7506",
+    "max_steps": -1,
+    "limit": null,
+    "seed": 7506,
+    "epochs": 1.0,
+    "max_length": 1536,
+    "learning_rate": 5e-05,
+    "frozen_io_bf16": true,
+    "warmup_ratio": 0.05,
+    "checkpoint_steps": 0,
+    "interface": "event",
+    "micro_batch_size": 4,
+    "gradient_accumulation": 2
+  },
+  "frozen_io_precision": [
+    {
+      "module": "input_embeddings",
+      "parameters": 544997376,
+      "dtype": "bfloat16"
+    },
+    {
+      "module": "output_embeddings",
+      "parameters": 544997376,
+      "dtype": "bfloat16"
+    }
+  ],
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+    "packages": {
+      "torch": "2.8.0+cu128",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "bitsandbytes": "0.48.2",
+      "accelerate": "1.10.1",
+      "scipy": "1.16.3",
+      "numpy": "2.3.4"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "memory_bytes": 33670758400
+  },
+  "metrics": {
+    "train_runtime": 121.7241,
+    "train_samples_per_second": 4.929,
+    "train_steps_per_second": 0.616,
+    "total_flos": 1.5368976209707008e+16,
+    "train_loss": 0.01557864653567473,
+    "epoch": 1.0
+  },
+  "max_input_tokens": 617,
+  "total_training_tokens": 350968,
+  "peak_gpu_memory_bytes": 11120725504
+}

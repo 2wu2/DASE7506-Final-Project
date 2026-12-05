@@ -1,0 +1,122 @@
+[
+  {
+    "comparison": "records_vs_direct",
+    "baseline": "test_base_direct_no_feedback",
+    "run": "test_base_records_no_feedback",
+    "n": 120,
+    "improved": 4,
+    "regressed": 41,
+    "accuracy_difference": -0.30833333333333335,
+    "stratified_instance_bootstrap_ci95": [
+      -0.38333333333333336,
+      -0.23333333333333334
+    ],
+    "mcnemar_exact_two_sided_p": 9.334883088740753e-09,
+    "limitation": "Synthetic within-generator instances, not unseen tasks; multiple exploratory comparisons, no multiplicity adjustment."
+  },
+  {
+    "comparison": "records_vs_direct",
+    "baseline": "test_base_direct_feedback",
+    "run": "test_base_records_feedback",
+    "n": 120,
+    "improved": 5,
+    "regressed": 41,
+    "accuracy_difference": -0.3,
+    "stratified_instance_bootstrap_ci95": [
+      -0.375,
+      -0.225
+    ],
+    "mcnemar_exact_two_sided_p": 4.405936238072172e-08,
+    "limitation": "Synthetic within-generator instances, not unseen tasks; multiple exploratory comparisons, no multiplicity adjustment."
+  },
+  {
+    "comparison": "feedback_effect",
+    "baseline": "test_base_direct_no_feedback",
+    "run": "test_base_direct_feedback",
+    "n": 120,
+    "improved": 0,
+    "regressed": 0,
+    "accuracy_difference": 0.0,
+    "stratified_instance_bootstrap_ci95": [
+      0.0,
+      0.0
+    ],
+    "mcnemar_exact_two_sided_p": 1.0,
+    "limitation": "Synthetic within-generator instances, not unseen tasks; multiple exploratory comparisons, no multiplicity adjustment."
+  },
+  {
+    "comparison": "feedback_effect",
+    "baseline": "test_base_records_no_feedback",
+    "run": "test_base_records_feedback",
+    "n": 120,
+    "improved": 1,
+    "regressed": 0,
+    "accuracy_difference": 0.008333333333333333,
+    "stratified_instance_bootstrap_ci95": [
+      0.0,
+      0.025
+    ],
+    "mcnemar_exact_two_sided_p": 1.0,
+    "limitation": "Synthetic within-generator instances, not unseen tasks; multiple exploratory comparisons, no multiplicity adjustment."
+  },
+  {
+    "comparison": "records_vs_direct",
+    "baseline": "test_round3_direct_no_feedback",
+    "run": "test_round3_records_no_feedback",
+    "n": 120,
+    "improved": 4,
+    "regressed": 58,
+    "accuracy_difference": -0.45,
+    "stratified_instance_bootstrap_ci95": [
+      -0.5333333333333333,
+      -0.3747916666666697
+    ],
+    "mcnemar_exact_two_sided_p": 2.5917592724744587e-13,
+    "limitation": "Synthetic within-generator instances, not unseen tasks; multiple exploratory comparisons, no multiplicity adjustment."
+  },
+  {
+    "comparison": "records_vs_direct",
+    "baseline": "test_round3_direct_feedback",
+    "run": "test_round3_records_feedback",
+    "n": 120,
+    "improved": 5,
+    "regressed": 26,
+    "accuracy_difference": -0.175,
+    "stratified_instance_bootstrap_ci95": [
+      -0.25,
+      -0.1
+    ],
+    "mcnemar_exact_two_sided_p": 0.00019219517707824707,
+    "limitation": "Synthetic within-generator instances, not unseen tasks; multiple exploratory comparisons, no multiplicity adjustment."
+  },
+  {
+    "comparison": "feedback_effect",
+    "baseline": "test_round3_direct_no_feedback",
+    "run": "test_round3_direct_feedback",
+    "n": 120,
+    "improved": 0,
+    "regressed": 0,
+    "accuracy_difference": 0.0,
+    "stratified_instance_bootstrap_ci95": [
+      0.0,
+      0.0
+    ],
+    "mcnemar_exact_two_sided_p": 1.0,
+    "limitation": "Synthetic within-generator instances, not unseen tasks; multiple exploratory comparisons, no multiplicity adjustment."
+  },
+  {
+    "comparison": "feedback_effect",
+    "baseline": "test_round3_records_no_feedback",
+    "run": "test_round3_records_feedback",
+    "n": 120,
+    "improved": 33,
+    "regressed": 0,
+    "accuracy_difference": 0.275,
+    "stratified_instance_bootstrap_ci95": [
+      0.23333333333333334,
+      0.30833333333333335
+    ],
+    "mcnemar_exact_two_sided_p": 2.3283064365386963e-10,
+    "limitation": "Synthetic within-generator instances, not unseen tasks; multiple exploratory comparisons, no multiplicity adjustment."
+  }
+]

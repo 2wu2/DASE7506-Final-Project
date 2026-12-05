@@ -1,0 +1,29 @@
+{
+  "selected_adapter": "checkpoints/round3_hard_replay_seed7506",
+  "adapter_sha256": "c6962eb07db5f00bf5777a54db048a1168c128fbff0e3fe00914eb9ef9572ee9",
+  "config": {
+    "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+    "quantized": true,
+    "seed": 7506,
+    "max_new_tokens": 384,
+    "prompt_version": "v2"
+  },
+  "datasets": {
+    "original_test": {
+      "path": "data/test.jsonl",
+      "sha256": "4979d785cf6606c214b67c6f5f2141c5a808513f79f0ca9d33c3c0f2427ca8eb",
+      "n": 120
+    },
+    "arithmetic_generalization": {
+      "path": "data/final_arithmetic_v1/test.jsonl",
+      "sha256": "c8770ec1e74c80a8ff61d8a1ae8213e33f641fc2053e2eaaea741bacdc36a097",
+      "n": 120
+    }
+  },
+  "selection_basis": "round-3 final epoch, selected using development evidence only",
+  "max_structural_feedback": 1,
+  "freeze_rule": "No prompt/checkpoint/training changes based on these results; retain negative outcomes.",
+  "legacy_ood_warning": "Combined events are now present in training; old ood.jsonl is not a strict held-out-event test for round 3.",
+  "scope": "Original synthetic task plus pre-specified arithmetic shifts; not OptiGuide or industrial evidence."
+}

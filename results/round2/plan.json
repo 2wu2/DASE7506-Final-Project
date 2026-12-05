@@ -1,0 +1,35 @@
+{
+  "seed": 7506,
+  "epochs": 1,
+  "learning_rate": 0.0001,
+  "lora_rank": 8,
+  "initialization": "same original base model for each arm",
+  "config": {
+    "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+    "quantized": true,
+    "seed": 7506,
+    "max_new_tokens": 384,
+    "prompt_version": "v2"
+  },
+  "arms": {
+    "unfiltered_synthetic": {
+      "n": 60,
+      "correct_training_targets": 47,
+      "data_sha256": "be37df2c6ffb5ec2a71c8d9d2ced4e27a26007c12d8fc102cd0a91ade0b6d5db"
+    },
+    "verified_synthetic": {
+      "n": 60,
+      "correct_training_targets": 60,
+      "data_sha256": "4e186e3ea2471315f800a331bf107b50d32c6531a8b5a7895b8ba463e8d23507"
+    },
+    "gold_sft": {
+      "n": 60,
+      "correct_training_targets": 60,
+      "data_sha256": "7f426b93d31b3c4874070602fed3449c0c18af1c5794804ddd2a9100bd46d57b"
+    }
+  },
+  "validation_sha256": "2ea0b142838648b8428b47bf60f3d03feaae78b85f83ab4db43a5087b12a8b9f",
+  "external_or_final_test_used": false,
+  "warning": "Oracle-filtered arms may differ in difficulty; single seed, 60 training cases per arm."
+}

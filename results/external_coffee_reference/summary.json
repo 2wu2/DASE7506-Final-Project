@@ -1,0 +1,51 @@
+{
+  "kind": "solver_port_reference_check_NOT_LLM_evaluation",
+  "implementation": "official coffee_pyomo.py model; Gurobi addConstr reference expressions bridged to Pyomo ConstraintList; HiGHS solver",
+  "official_pyomo_source_sha256": "507e899464305223b7c9a46d9628900e3318f72b1119023b00de6cd94bf644cd",
+  "official_qa_sha256": "2269e05c10e6a453f418ff15ab3d49011dc37ac2c9a8587576ff55155944f335",
+  "baseline": {
+    "status": "optimal",
+    "objective": 2470.0
+  },
+  "n": 273,
+  "reference_matches": 273,
+  "status_counts": {
+    "optimal": 266,
+    "infeasible": 7
+  },
+  "by_type": {
+    "demand-increase": {
+      "n": 60,
+      "matches": 60
+    },
+    "demand-increase-light": {
+      "n": 55,
+      "matches": 55
+    },
+    "exclusive-roastery-cafe": {
+      "n": 33,
+      "matches": 33
+    },
+    "incompatible-roastery-cafes": {
+      "n": 35,
+      "matches": 35
+    },
+    "supplier-capacity": {
+      "n": 19,
+      "matches": 19
+    },
+    "supplier-roastery-shipping": {
+      "n": 54,
+      "matches": 54
+    },
+    "supply-roastery": {
+      "n": 17,
+      "matches": 17
+    }
+  },
+  "seconds": 3.942423400003463,
+  "versions": {
+    "pyomo": "6.9.5",
+    "highspy": "1.12.0"
+  }
+}

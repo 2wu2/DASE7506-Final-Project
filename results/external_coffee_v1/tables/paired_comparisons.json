@@ -1,0 +1,98 @@
+[
+  {
+    "baseline": "structured_base",
+    "run": "structured_round3",
+    "stage": "first",
+    "question_accuracy_difference": -0.03296703296703297,
+    "macro_family_count": 7,
+    "cluster_bootstrap_ci95": [
+      -0.07309941520467836,
+      0.0
+    ],
+    "warning": "Only seven public macro families; interval excludes training-seed uncertainty."
+  },
+  {
+    "baseline": "structured_base",
+    "run": "structured_round3",
+    "stage": "final",
+    "question_accuracy_difference": -0.1978021978021978,
+    "macro_family_count": 7,
+    "cluster_bootstrap_ci95": [
+      -0.3622291021671827,
+      -0.04304635761589404
+    ],
+    "warning": "Only seven public macro families; interval excludes training-seed uncertainty."
+  },
+  {
+    "baseline": "ported_optiguide_restricted_base",
+    "run": "ported_optiguide_restricted_round3",
+    "stage": "first",
+    "question_accuracy_difference": 0.01098901098901099,
+    "macro_family_count": 7,
+    "cluster_bootstrap_ci95": [
+      0.0,
+      0.024489795918367346
+    ],
+    "warning": "Only seven public macro families; interval excludes training-seed uncertainty."
+  },
+  {
+    "baseline": "ported_optiguide_restricted_base",
+    "run": "ported_optiguide_restricted_round3",
+    "stage": "final",
+    "question_accuracy_difference": 0.018315018315018316,
+    "macro_family_count": 7,
+    "cluster_bootstrap_ci95": [
+      0.0031746031746031746,
+      0.04081632653061224
+    ],
+    "warning": "Only seven public macro families; interval excludes training-seed uncertainty."
+  },
+  {
+    "baseline": "ported_optiguide_restricted_base",
+    "run": "structured_base",
+    "stage": "first",
+    "question_accuracy_difference": 0.02197802197802198,
+    "macro_family_count": 7,
+    "cluster_bootstrap_ci95": [
+      -0.030927835051546393,
+      0.06784660766961652
+    ],
+    "warning": "Only seven public macro families; interval excludes training-seed uncertainty."
+  },
+  {
+    "baseline": "ported_optiguide_restricted_base",
+    "run": "structured_base",
+    "stage": "final",
+    "question_accuracy_difference": 0.6483516483516484,
+    "macro_family_count": 7,
+    "cluster_bootstrap_ci95": [
+      0.46646341463414637,
+      0.8436213991769548
+    ],
+    "warning": "Only seven public macro families; interval excludes training-seed uncertainty."
+  },
+  {
+    "baseline": "ported_optiguide_restricted_round3",
+    "run": "structured_round3",
+    "stage": "first",
+    "question_accuracy_difference": -0.02197802197802198,
+    "macro_family_count": 7,
+    "cluster_bootstrap_ci95": [
+      -0.056,
+      0.0
+    ],
+    "warning": "Only seven public macro families; interval excludes training-seed uncertainty."
+  },
+  {
+    "baseline": "ported_optiguide_restricted_round3",
+    "run": "structured_round3",
+    "stage": "final",
+    "question_accuracy_difference": 0.43223443223443225,
+    "macro_family_count": 7,
+    "cluster_bootstrap_ci95": [
+      0.14106583072100312,
+      0.7553191489361702
+    ],
+    "warning": "Only seven public macro families; interval excludes training-seed uncertainty."
+  }
+]

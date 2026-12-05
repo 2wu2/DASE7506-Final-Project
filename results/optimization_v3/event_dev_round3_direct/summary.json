@@ -1,0 +1,100 @@
+{
+  "first": {
+    "n": 24,
+    "update_accuracy": 0.7083333333333334,
+    "format_valid_rate": 1.0,
+    "status_accuracy": 1.0,
+    "reference_plan_feasible_rate": 0.8,
+    "plan_metric_n": 20,
+    "conditional_mean_relative_cost_gap": 0.0033547527739825173,
+    "cost_gap_n": 16,
+    "by_kind": {
+      "ambiguous": {
+        "n": 2,
+        "accuracy": 1.0
+      },
+      "capacity": {
+        "n": 12,
+        "accuracy": 0.4166666666666667
+      },
+      "combined": {
+        "n": 4,
+        "accuracy": 1.0
+      },
+      "delay": {
+        "n": 4,
+        "accuracy": 1.0
+      },
+      "irrelevant": {
+        "n": 2,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "final": {
+    "n": 24,
+    "update_accuracy": 0.7083333333333334,
+    "format_valid_rate": 1.0,
+    "status_accuracy": 1.0,
+    "reference_plan_feasible_rate": 0.8,
+    "plan_metric_n": 20,
+    "conditional_mean_relative_cost_gap": 0.0033547527739825173,
+    "cost_gap_n": 16,
+    "by_kind": {
+      "ambiguous": {
+        "n": 2,
+        "accuracy": 1.0
+      },
+      "capacity": {
+        "n": 12,
+        "accuracy": 0.4166666666666667
+      },
+      "combined": {
+        "n": 4,
+        "accuracy": 1.0
+      },
+      "delay": {
+        "n": 4,
+        "accuracy": 1.0
+      },
+      "irrelevant": {
+        "n": 2,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "llm_calls": 24,
+  "repairs": 0,
+  "output_tokens": 941,
+  "input_tokens": 12631,
+  "generation_seconds": 7.36814705200959,
+  "max_token_outputs": 0,
+  "improved_by_repair": 0,
+  "damaged_by_repair": 0,
+  "by_stratum": {
+    "combined": {
+      "n": 4,
+      "correct": 4
+    },
+    "delay": {
+      "n": 4,
+      "correct": 4
+    },
+    "reduce": {
+      "n": 4,
+      "correct": 2
+    },
+    "retain": {
+      "n": 4,
+      "correct": 3
+    },
+    "status": {
+      "n": 4,
+      "correct": 4
+    },
+    "varying": {
+      "n": 4,
+      "correct": 0
+    }
+  }
+}

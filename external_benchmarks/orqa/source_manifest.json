@@ -1,0 +1,64 @@
+{
+  "repository": "https://github.com/nl4opt/ORQA",
+  "revision": "793beee5d9bd8083a1c5eb6fc567ed088801e5fe",
+  "files": {
+    "README.md": {
+      "sha256": "661503a4561d9d1aeb142c375c3a2efed694028565b7346a543fd1e274fa0453",
+      "bytes": 4011
+    },
+    "dataset/ORQA_test.jsonl": {
+      "sha256": "1568ae5165e3cc0ae81efba844500b19cc156e0782d171f4e07fb422a3381703",
+      "bytes": 2431466
+    },
+    "dataset/ORQA_validation.jsonl": {
+      "sha256": "9d2456bcc239a5527f8d7beb3da82249b82043df80405d73bc4485df1bf65ae2",
+      "bytes": 100230
+    },
+    "requirements.txt": {
+      "sha256": "2ca979c132210182984c6d2557ccf9640596b58d07df3d81958aebafbf57007e",
+      "bytes": 2367
+    },
+    "src/cot_inference.py": {
+      "sha256": "1ed87ea173b34a2a0e97298220b0b9db50003e5ee23bca76fb954c9ee42faee8",
+      "bytes": 5641
+    },
+    "src/cot_inference_endpoints.py": {
+      "sha256": "fa7c89c0ba8f634bf779c3dedbed1a44695599dfaed28043d0cc8d07ab5fbff2",
+      "bytes": 5483
+    },
+    "src/eval_acc_and_f1.py": {
+      "sha256": "6fb46eb146c2e8dc71aef8c1e0967f6c1deef2827dd2721e99c5d6e26350ad3d",
+      "bytes": 2647
+    },
+    "src/final_inference_utils.py": {
+      "sha256": "9dfad3bef21dd8f484d91675aa79a658bb9db78678cdc60bc45b070a41b484df",
+      "bytes": 3389
+    },
+    "src/standard_inference.py": {
+      "sha256": "49fecec6863210e6c8028a56dfc98867ba0676e42cc585ca2c763d47c1cf874b",
+      "bytes": 3839
+    },
+    "src/standard_inference_endpoints.py": {
+      "sha256": "bc17607df3b849ab3a9564d6f880232fc334c5b05a91950ac912f8426108d8ae",
+      "bytes": 4222
+    },
+    "src/task/__init__.py": {
+      "sha256": "3b86a97ad7d367e7f15738a3baa9461de557e359391443d96edd82320e12dfec",
+      "bytes": 70
+    },
+    "src/task/base_task.py": {
+      "sha256": "267c54a8ba9dbb106f8df4c609eabd4ae16a67df2fa912e69c3dd858f6aec84b",
+      "bytes": 3705
+    },
+    "src/task/cot_task.py": {
+      "sha256": "b2435f088d666fdc658d833967b08562546814b2950cbe713507cc1ddcb1395c",
+      "bytes": 2706
+    },
+    "src/task/standard_task.py": {
+      "sha256": "347bc28db16794af284f04679a4c83a31aae796da7eb75ea1a54a7040e8a49f5",
+      "bytes": 1009
+    }
+  },
+  "usage": "evaluation only; no training",
+  "license_found": false
+}

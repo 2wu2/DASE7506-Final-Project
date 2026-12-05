@@ -1,0 +1,62 @@
+[
+  {
+    "baseline": "results\\hard_v1_base_validation",
+    "run": "results\\round2\\unfiltered_synthetic_validation",
+    "stage": "first_score",
+    "mean_paired_accuracy_difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "baseline": "results\\hard_v1_base_validation",
+    "run": "results\\round2\\unfiltered_synthetic_validation",
+    "stage": "final_score",
+    "mean_paired_accuracy_difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "baseline": "results\\hard_v1_base_validation",
+    "run": "results\\round2\\verified_synthetic_validation",
+    "stage": "first_score",
+    "mean_paired_accuracy_difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "baseline": "results\\hard_v1_base_validation",
+    "run": "results\\round2\\verified_synthetic_validation",
+    "stage": "final_score",
+    "mean_paired_accuracy_difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "baseline": "results\\hard_v1_base_validation",
+    "run": "results\\round2\\gold_sft_validation",
+    "stage": "first_score",
+    "mean_paired_accuracy_difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "baseline": "results\\hard_v1_base_validation",
+    "run": "results\\round2\\gold_sft_validation",
+    "stage": "final_score",
+    "mean_paired_accuracy_difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  }
+]

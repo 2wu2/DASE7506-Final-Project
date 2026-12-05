@@ -1,0 +1,11 @@
+{
+  "run": "ported_optiguide_restricted_round3",
+  "n": 273,
+  "original_first_answer_accuracy": 0.02197802197802198,
+  "replayed_first_answer_accuracy": 0.08058608058608059,
+  "original_final_answer_accuracy": 0.047619047619047616,
+  "replayed_saved_final_answer_accuracy": 0.047619047619047616,
+  "earliest_executable_saved_answer_accuracy": 0.08058608058608059,
+  "first_executable_rate": 0.1794871794871795,
+  "new_llm_calls": 0
+}

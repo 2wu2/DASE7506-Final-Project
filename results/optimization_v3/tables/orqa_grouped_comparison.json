@@ -1,0 +1,12 @@
+{
+  "contexts": 142,
+  "n_questions": 1468,
+  "accuracy_difference": -0.0013623978201634877,
+  "context_cluster_ci95": [
+    -0.006110083403435757,
+    0.0033047473046646865
+  ],
+  "improved": 5,
+  "regressed": 7,
+  "limitation": "Exact CONTEXT grouping only; related/paraphrased contexts may remain dependent; one model training seed."
+}

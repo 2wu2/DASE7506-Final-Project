@@ -1,0 +1,32 @@
+{
+  "selected_arm": "paired",
+  "adapter": "checkpoints/intent_paired_seed7506",
+  "candidates": [
+    {
+      "arm": "ordinary",
+      "first_correct": 56,
+      "first_pairs_correct": 26,
+      "dev_output_tokens": 2169,
+      "key": [
+        56,
+        26,
+        -2169,
+        1
+      ]
+    },
+    {
+      "arm": "paired",
+      "first_correct": 57,
+      "first_pairs_correct": 27,
+      "dev_output_tokens": 2119,
+      "key": [
+        57,
+        27,
+        -2119,
+        0
+      ]
+    }
+  ],
+  "used_test": false,
+  "created_utc": "2026-12-04T19:36:46.771086+00:00"
+}

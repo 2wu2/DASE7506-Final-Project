@@ -1,0 +1,63 @@
+{
+  "created_utc": "2026-12-04T18:41:58.068982+00:00",
+  "kind": "event_extraction_calculator_plus_official_ORQA",
+  "models": [
+    "base",
+    "round3"
+  ],
+  "no_training": true,
+  "adapter_sha256": "c6962eb07db5f00bf5777a54db048a1168c128fbff0e3fe00914eb9ef9572ee9",
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+    "packages": {
+      "torch": "2.8.0+cu128",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "bitsandbytes": "0.48.2",
+      "accelerate": "1.10.1",
+      "scipy": "1.16.3",
+      "numpy": "2.3.4"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "memory_bytes": 33670758400
+  },
+  "event_dataset_sha256": {
+    "dev": "c6c9a6bca78aa4967e8f5dff22b90cb2a47492e6f6d502788b294cd1be0730bf",
+    "test": "39702ce49c93dc1ebc37dad32d7093ba859de735f2de060c656e1992a053f068"
+  },
+  "orqa_dataset_sha256": {
+    "validation": "2544982e15d5ff51f465bd54bc86bb33921face82d7d11ebe70d1de10f664147",
+    "test": "33f14c2325c2ce3cd2c87625931720c01ad598ec0d7a52f4f3fbc867c00291bf"
+  },
+  "orqa_revision": "793beee5d9bd8083a1c5eb6fc567ed088801e5fe",
+  "event_methods": [
+    "direct",
+    "calculator"
+  ],
+  "batch_size": 8,
+  "event_max_new_tokens": 384,
+  "event_max_repairs": 1,
+  "orqa_max_new_tokens": 16,
+  "orqa_retries": 0,
+  "gate": {
+    "event_final_format_valid_min": 0.9,
+    "orqa_validation_parse_valid_min": 0.9
+  },
+  "rules": [
+    "No test-score-based changes",
+    "No hidden answers in prompts or tool feedback",
+    "All failures retained"
+  ],
+  "source_sha256": {
+    "experiment/event_tool.py": "cddae9df6c9609bf0aa02adbc974f3d62f79838659bd170b919c28ff6c7d9b3d",
+    "experiment/orqa.py": "92da185eae2a684c5c9777f0a89aeec48e81bfbb1a6ba6e5a1f88c3266b88ee2",
+    "experiment/optimization_v2_run.py": "5bd4056e6da4b53a696dffe49e8abb0e6a801da622dabc3cb9384c8292306c78",
+    "OPTIMIZATION_V2_PROTOCOL.md": "d008b53fcfe0c0f9b7bb7fe70dd53033afece12f27a3de17c0cc55bc545f4cfb",
+    "experiment/data.py": "679e12a56910650cf0a5152cca3b4e4f55e1ca53f0e19108ca389ecbf5fbb313",
+    "experiment/evaluation.py": "037cdfa74140d77791d3cdfcf84f5f97c7d88c4d7550efd4eef45ac2e6e483aa",
+    "experiment/prompts.py": "a78e90a1aa6fd3b913a18e200455bedc3cb4c6a7c5a9c351a163972312378a72",
+    "experiment/batch_inference.py": "692658ff4f8112206269705bb36d03f93d0686b24e8a1bc0c720eaaa411c32ec"
+  }
+}

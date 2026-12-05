@@ -1,0 +1,47 @@
+{
+  "scope": "all 273 official coffee questions, seven macro families",
+  "methods": [
+    "structured",
+    "ported_optiguide_restricted"
+  ],
+  "models": [
+    "base",
+    "round3"
+  ],
+  "selected_adapter": "checkpoints/round3_hard_replay_seed7506",
+  "adapter_sha256": "c6962eb07db5f00bf5777a54db048a1168c128fbff0e3fe00914eb9ef9572ee9",
+  "max_repairs": 1,
+  "writer_max_new_tokens": 384,
+  "safeguard_max_new_tokens": 16,
+  "greedy": true,
+  "seed": 7506,
+  "answer_tolerance": {
+    "relative": 1e-06,
+    "absolute": 1e-06
+  },
+  "rules": [
+    "Evaluate all questions, do not select based on success.",
+    "Repair uses executable errors, not published answers.",
+    "No model/prompt changes after observing outcomes.",
+    "Numeric equality does not prove mathematical equivalence."
+  ],
+  "original_optiguide_full_reproduction": false,
+  "port_changes": [
+    "local Qwen driver instead of AutoGen orchestration",
+    "official Pyomo example with HiGHS instead of Gurobi",
+    "restricted expression executor and 40s subprocess timeout",
+    "one error-feedback repair, no natural-language interpretation stage"
+  ],
+  "versions": {
+    "torch": "2.9.1+cu128",
+    "transformers": "4.57.1",
+    "peft": "0.17.1",
+    "pyomo": "6.9.5",
+    "highspy": "1.12.0"
+  },
+  "source_sha256": {
+    "experiment/coffee_run.py": "b1706bf4dd10bc33b7e963b7f29aa89d4eda043d71a3fc85b6dfbb3d77fb465c",
+    "experiment/coffee_interface.py": "06a00762c92cfdc12dbf0f13d8cd0efcdc83f97a5d04179237c2fae8dcc50f56",
+    "experiment/coffee_report.py": "c72257720afd48862cf70f83f35b1d044543ae4157872df7ac8f811ec80c3ad4"
+  }
+}

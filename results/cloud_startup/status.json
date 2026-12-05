@@ -1,0 +1,22 @@
+{
+  "state": "completed",
+  "completed_stages": [
+    "create_environment",
+    "verify_image_torch",
+    "install_project_dependencies",
+    "dependency_check",
+    "tests",
+    "verified_base_download",
+    "base_inference_smoke",
+    "adapter_inference_smoke",
+    "training_two_step_smoke"
+  ],
+  "pid": 3601,
+  "root": "/root/autodl-tmp/dase7506",
+  "total_stages": 9,
+  "torch_policy": "reuse image PyTorch; differs from local 2.9.1",
+  "stage": "training_two_step_smoke",
+  "log": "/root/autodl-tmp/dase7506/DASE7506_Experiment/results/cloud_startup/training_two_step_smoke.log",
+  "updated_utc": "2026-12-04T16:04:50.407884+00:00",
+  "note": "Environment and smoke tests complete; no full experiment launched. Instance remains running."
+}

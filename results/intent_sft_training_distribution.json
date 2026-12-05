@@ -1,0 +1,69 @@
+{
+  "arms": {
+    "ordinary": {
+      "n": 600,
+      "contexts": 600,
+      "strata": {
+        "percentage": 100,
+        "clarification": 100,
+        "combined": 100,
+        "withdrawal": 100,
+        "appointment": 100,
+        "revision": 100
+      },
+      "status": {
+        "apply": 500,
+        "no_change": 50,
+        "clarify": 50
+      },
+      "capacity_mode_value": {
+        "reduce_percent:20": 41,
+        "reduce_percent:25": 58,
+        "reduce_percent:40": 55,
+        "reduce_percent:60": 39,
+        "reduce_percent:75": 46,
+        "reduce_percent:80": 61,
+        "retain_percent:20": 18,
+        "retain_percent:25": 14,
+        "retain_percent:40": 10,
+        "retain_percent:60": 22,
+        "retain_percent:75": 15,
+        "retain_percent:80": 21
+      },
+      "mean_notice_characters": 330.19166666666666
+    },
+    "paired": {
+      "n": 600,
+      "contexts": 300,
+      "strata": {
+        "revision": 100,
+        "withdrawal": 100,
+        "percentage": 100,
+        "clarification": 100,
+        "combined": 100,
+        "appointment": 100
+      },
+      "status": {
+        "apply": 500,
+        "clarify": 50,
+        "no_change": 50
+      },
+      "capacity_mode_value": {
+        "reduce_percent:20": 46,
+        "reduce_percent:25": 48,
+        "reduce_percent:40": 66,
+        "reduce_percent:60": 42,
+        "reduce_percent:75": 53,
+        "reduce_percent:80": 45,
+        "retain_percent:20": 16,
+        "retain_percent:25": 15,
+        "retain_percent:40": 18,
+        "retain_percent:60": 12,
+        "retain_percent:75": 22,
+        "retain_percent:80": 17
+      },
+      "mean_notice_characters": 330.4633333333333
+    }
+  },
+  "limitation": "Strata and sample budgets matched, not identical wording or exact value distributions; recipe comparison, not isolated causal proof of pairing."
+}

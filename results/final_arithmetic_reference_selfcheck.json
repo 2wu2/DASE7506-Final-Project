@@ -1,0 +1,35 @@
+{
+  "type": "reference_and_infrastructure_selfcheck_not_llm_evaluation",
+  "summary": {
+    "n": 120,
+    "update_accuracy": 1.0,
+    "format_valid_rate": 1.0,
+    "status_accuracy": 1.0,
+    "reference_plan_feasible_rate": 1.0,
+    "plan_metric_n": 80,
+    "conditional_mean_relative_cost_gap": 0.0,
+    "cost_gap_n": 80,
+    "by_kind": {
+      "ambiguous": {
+        "n": 20,
+        "accuracy": 1.0
+      },
+      "capacity": {
+        "n": 40,
+        "accuracy": 1.0
+      },
+      "combined": {
+        "n": 20,
+        "accuracy": 1.0
+      },
+      "delay": {
+        "n": 20,
+        "accuracy": 1.0
+      },
+      "irrelevant": {
+        "n": 20,
+        "accuracy": 1.0
+      }
+    }
+  }
+}

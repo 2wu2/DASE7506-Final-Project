@@ -1,0 +1,29 @@
+{
+  "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "quantized": true,
+  "adapter": null,
+  "max_new_tokens": 384,
+  "repairs": 1,
+  "data_sha256": "984ed8bf610cfdd7a656f4a6fe59894028c53d323d7d6f5e3da392f6bd72d658",
+  "framework": "adapted_structured_v1",
+  "prompt_version": "v2",
+  "system_prompt": "You update a procurement planning model after a disruption notice.\nReturn ONLY a JSON object. Do not return Python or prose.\nSchema: {\"status\":\"apply|clarify|no_change\",\"capacity_updates\":[{\"supplier\":\"A\",\"week\":2,\"capacity\":3}],\"shipment_updates\":[{\"shipment_id\":\"S1\",\"arrival_week\":4}]}\nWeeks are one-based. List every affected week separately. NEW-order capacity and confirmed shipments are distinct. Preserve all unaffected data. If a required numeric limit is missing, use clarify with empty arrays. For irrelevant notices use no_change with empty arrays. Use exactly the three top-level keys in the schema. Do not copy example values unless the notice requires them.\nStatus semantics are mandatory:\n- apply: the notice gives a definite change to the planning model. Use apply for a confirmed shipment delay, even if NEW-order capacity is unchanged.\n- clarify: information required to determine the numeric update is missing. Both update arrays must be empty.\n- no_change: no planning data change is needed. Both update arrays must be empty.\nIf either update array is nonempty, status MUST be apply. A shipment rescheduling is a model change, not no_change.\nBefore returning, check that the status agrees with the arrays and the notice. Do not discard a required update merely to satisfy the schema.",
+  "seed": 7506,
+  "environment": {
+    "python": "3.13.15",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "torch": "2.9.1+cu128",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "bitsandbytes": "0.48.2",
+      "accelerate": "1.10.1",
+      "scipy": "1.16.3",
+      "numpy": "2.3.4"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "memory_bytes": 8518369280
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "state": "completed",
+  "completed_stages": [
+    "train_unfiltered_synthetic",
+    "unfiltered_synthetic_validation",
+    "unfiltered_synthetic_challenge",
+    "train_verified_synthetic",
+    "verified_synthetic_validation",
+    "verified_synthetic_challenge",
+    "train_gold_sft",
+    "gold_sft_validation",
+    "gold_sft_challenge",
+    "report_validation",
+    "report_challenge"
+  ],
+  "total_stages": 11,
+  "pid": 38448,
+  "stage": "report_challenge",
+  "updated_utc": "2026-12-04T02:20:43.002337+00:00",
+  "log": "results\\round2\\report_challenge.log",
+  "final_test_used": false,
+  "external_benchmark_used": false
+}

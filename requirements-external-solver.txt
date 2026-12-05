@@ -1,0 +1,4 @@
+# Optional CPU-only environment for the official coffee Pyomo model.
+pyomo==6.9.5
+highspy==1.12.0
+ply==3.11

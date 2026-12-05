@@ -1,0 +1,9 @@
+﻿run,split,model,method,n,first_correct,final_correct,first_format_valid,final_format_valid,llm_calls,repairs,output_tokens,generation_seconds,max_token_outputs,improved_by_repair,damaged_by_repair,reference_plan_feasible_rate,plan_metric_n,conditional_mean_relative_cost_gap,cost_gap_n
+event_dev_base_direct,dev,base,direct,24,15,16,20,23,28,4,2301,16.22514958807733,0,1,0,0.85,20,0.007110031875995097,17
+event_dev_base_calculator,dev,base,calculator,24,24,24,24,24,24,0,1596,10.391039020963944,0,0,0,1.0,20,0.0,20
+event_dev_round3_direct,dev,round3,direct,24,17,17,24,24,24,0,941,7.36814705200959,0,0,0,0.8,20,0.0033547527739825173,16
+event_dev_round3_calculator,dev,round3,calculator,24,20,23,20,24,28,4,969,8.560742925968952,0,3,0,0.95,20,0.0,19
+event_test_base_direct,test,base,direct,120,81,84,107,118,133,13,10248,67.1260834003333,0,3,0,0.84,100,0.0029948136060562558,84
+event_test_base_calculator,test,base,calculator,120,120,120,120,120,120,0,7972,52.440767108812,0,0,0,1.0,100,0.0,100
+event_test_round3_direct,test,round3,direct,120,91,91,119,120,121,1,4576,37.69249938882422,0,0,0,0.93,100,0.0021687880467306923,93
+event_test_round3_calculator,test,round3,calculator,120,111,118,111,120,129,9,4511,37.741606063907966,0,7,0,0.98,100,0.0,98

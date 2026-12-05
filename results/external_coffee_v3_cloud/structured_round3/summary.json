@@ -1,0 +1,51 @@
+{
+  "complete": true,
+  "completed": 273,
+  "expected": 273,
+  "n": 273,
+  "first": {
+    "answer_accuracy": 0.8388278388278388,
+    "executable_rate": 0.9230769230769231,
+    "structured_operation_accuracy": 0.8021978021978022
+  },
+  "final": {
+    "answer_accuracy": 0.8461538461538461,
+    "executable_rate": 0.9963369963369964,
+    "structured_operation_accuracy": 0.8095238095238095
+  },
+  "llm_calls": 294,
+  "generation_seconds": 168.7778236119775,
+  "input_tokens": 376433,
+  "output_tokens": 13578,
+  "final_by_type": {
+    "demand-increase": {
+      "n": 60,
+      "correct": 60
+    },
+    "demand-increase-light": {
+      "n": 55,
+      "correct": 55
+    },
+    "exclusive-roastery-cafe": {
+      "n": 33,
+      "correct": 21
+    },
+    "incompatible-roastery-cafes": {
+      "n": 35,
+      "correct": 33
+    },
+    "supplier-capacity": {
+      "n": 19,
+      "correct": 19
+    },
+    "supplier-roastery-shipping": {
+      "n": 54,
+      "correct": 37
+    },
+    "supply-roastery": {
+      "n": 17,
+      "correct": 6
+    }
+  },
+  "inference_pipeline_wall_seconds": 175.3980636940105
+}

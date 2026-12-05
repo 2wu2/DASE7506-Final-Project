@@ -1,0 +1,9 @@
+{
+  "kind": "historical_diagnostic_not_blind",
+  "selected_arm": "paired",
+  "adapter": "checkpoints/intent_paired_seed7506",
+  "adapter_sha256": "68d0b2cddbd09411051483228b1f28d26338e0c5d82c326419faf1877337c2e9",
+  "data_path": "data/recovery_stress_v1/test.jsonl",
+  "data_sha256": "472c1db624fe19b0a12c66b1e6ddf083c2a9c49c5ff6b013c4f6e449a9611775",
+  "used_for_selection": false
+}

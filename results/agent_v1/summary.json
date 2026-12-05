@@ -1,0 +1,16 @@
+{
+  "mode": "archived_response_replay",
+  "new_llm_calls": 0,
+  "n": 240,
+  "correct": 218,
+  "states": {
+    "abstain": 3,
+    "ask_user": 20,
+    "propose_plan": 217
+  },
+  "per_style": {
+    "canonical": 110,
+    "paraphrase": 108
+  },
+  "semantic_verification_claimed": false
+}

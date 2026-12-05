@@ -1,0 +1,15 @@
+{
+  "seed": 750610,
+  "purpose": "post_pilot_training_development",
+  "shared_wording_templates_across_splits": true,
+  "files": {
+    "train": {
+      "n": 240,
+      "sha256": "84af110c7f1f55d7d509e1aa0f3716aa768ec9ebe3e11038171d99dcfeb4603c"
+    },
+    "validation": {
+      "n": 60,
+      "sha256": "2ea0b142838648b8428b47bf60f3d03feaae78b85f83ab4db43a5087b12a8b9f"
+    }
+  }
+}

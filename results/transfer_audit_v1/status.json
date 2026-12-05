@@ -1,0 +1,17 @@
+{
+  "state": "completed",
+  "completed_stages": [
+    "wording_base",
+    "wording_round3",
+    "wording_ordinary",
+    "wording_paired",
+    "coffee_structured_ordinary",
+    "coffee_ported_optiguide_restricted_ordinary",
+    "coffee_structured_paired",
+    "coffee_ported_optiguide_restricted_paired"
+  ],
+  "total_stages": 8,
+  "stage": "all_transfer_outputs_saved",
+  "log": "results/transfer_audit_v1/coffee_ported_optiguide_restricted_paired.log",
+  "updated_utc": "2026-12-04T20:48:15.265422+00:00"
+}

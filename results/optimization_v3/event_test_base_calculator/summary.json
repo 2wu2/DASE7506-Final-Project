@@ -1,0 +1,100 @@
+{
+  "first": {
+    "n": 120,
+    "update_accuracy": 1.0,
+    "format_valid_rate": 1.0,
+    "status_accuracy": 1.0,
+    "reference_plan_feasible_rate": 1.0,
+    "plan_metric_n": 100,
+    "conditional_mean_relative_cost_gap": 0.0,
+    "cost_gap_n": 100,
+    "by_kind": {
+      "ambiguous": {
+        "n": 10,
+        "accuracy": 1.0
+      },
+      "capacity": {
+        "n": 60,
+        "accuracy": 1.0
+      },
+      "combined": {
+        "n": 20,
+        "accuracy": 1.0
+      },
+      "delay": {
+        "n": 20,
+        "accuracy": 1.0
+      },
+      "irrelevant": {
+        "n": 10,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "final": {
+    "n": 120,
+    "update_accuracy": 1.0,
+    "format_valid_rate": 1.0,
+    "status_accuracy": 1.0,
+    "reference_plan_feasible_rate": 1.0,
+    "plan_metric_n": 100,
+    "conditional_mean_relative_cost_gap": 0.0,
+    "cost_gap_n": 100,
+    "by_kind": {
+      "ambiguous": {
+        "n": 10,
+        "accuracy": 1.0
+      },
+      "capacity": {
+        "n": 60,
+        "accuracy": 1.0
+      },
+      "combined": {
+        "n": 20,
+        "accuracy": 1.0
+      },
+      "delay": {
+        "n": 20,
+        "accuracy": 1.0
+      },
+      "irrelevant": {
+        "n": 10,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "llm_calls": 120,
+  "repairs": 0,
+  "output_tokens": 7972,
+  "input_tokens": 63596,
+  "generation_seconds": 52.440767108812,
+  "max_token_outputs": 0,
+  "improved_by_repair": 0,
+  "damaged_by_repair": 0,
+  "by_stratum": {
+    "combined": {
+      "n": 20,
+      "correct": 20
+    },
+    "delay": {
+      "n": 20,
+      "correct": 20
+    },
+    "reduce": {
+      "n": 20,
+      "correct": 20
+    },
+    "retain": {
+      "n": 20,
+      "correct": 20
+    },
+    "status": {
+      "n": 20,
+      "correct": 20
+    },
+    "varying": {
+      "n": 20,
+      "correct": 20
+    }
+  }
+}

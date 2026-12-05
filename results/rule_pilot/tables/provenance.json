@@ -1,0 +1,8 @@
+{
+  "results\\rule_pilot": {
+    "model_id": "deterministic_regex_not_llm",
+    "revision": "47c49a536d7a13fafccbad56132faa023376e21fa2aaa5905a7e7ee82de75bdd",
+    "data_sha256": "5b5b1e4edc9df1051f433623ef20f15b1dfe46fc9178f7f3713620dffc2cf4cb",
+    "framework": "rule_baseline"
+  }
+}

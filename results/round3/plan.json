@@ -1,0 +1,63 @@
+{
+  "kind": "development_recipe_improvement_not_single_factor_ablation",
+  "data": {
+    "seed": 750612,
+    "n": 360,
+    "hard_n": 240,
+    "easy_replay_n": 120,
+    "kind_counts": {
+      "ambiguous": 78,
+      "capacity": 78,
+      "delay": 78,
+      "irrelevant": 78,
+      "combined": 48
+    },
+    "data_sha256": "260259fd05be94b1e2c89576bd1368fa6747bf61ef3195fb4bae9074ef190690",
+    "source_hard_sha256": "84af110c7f1f55d7d509e1aa0f3716aa768ec9ebe3e11038171d99dcfeb4603c",
+    "source_easy_sha256": "014faf99391f3e9cd2eaf587f62253ef4b7aed3f25f15a19eb31c90c5ee46096",
+    "target_source": "independent synthetic event reference, not model outputs",
+    "final_or_external_test_used": false
+  },
+  "config": {
+    "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+    "quantized": true,
+    "seed": 7506,
+    "max_new_tokens": 384,
+    "prompt_version": "v2"
+  },
+  "train_command": [
+    "C:\\Users\\25807\\Documents\\Codex\\2026-11-02\\new-chat\\work\\llm_experiment\\.venv\\Scripts\\python.exe",
+    "-u",
+    "-m",
+    "experiment.train",
+    "--config",
+    "configs/strong_prompt.json",
+    "--data",
+    "data/round3/train.jsonl",
+    "--output",
+    "checkpoints/round3_hard_replay_seed7506",
+    "--epochs",
+    "2",
+    "--seed",
+    "7506",
+    "--learning-rate",
+    "0.00005",
+    "--warmup-ratio",
+    "0.05",
+    "--frozen-io-bf16",
+    "--checkpoint-steps",
+    "15"
+  ],
+  "expected_optimizer_steps": 90,
+  "initialize_from": "original pinned Qwen base",
+  "changes": [
+    "all 240 hard training targets instead of 60 selected examples",
+    "120 easy replay examples",
+    "two epochs",
+    "learning rate 5e-5 with 5% warmup",
+    "frozen input/output embeddings BF16; normalization parameters remain FP32"
+  ],
+  "selection_rule": "Report final epoch checkpoint even if it degrades; no checkpoint selection on final test.",
+  "test_or_external_benchmark_used": false
+}

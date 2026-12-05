@@ -1,0 +1,146 @@
+{
+  "samples": [
+    {
+      "phase": "first_generation",
+      "gpu_percent": 12.0,
+      "memory_MiB": 7430.0
+    },
+    {
+      "phase": "first_generation",
+      "gpu_percent": 100.0,
+      "memory_MiB": 8716.0
+    },
+    {
+      "phase": "first_generation",
+      "gpu_percent": 92.0,
+      "memory_MiB": 8716.0
+    },
+    {
+      "phase": "first_generation",
+      "gpu_percent": 93.0,
+      "memory_MiB": 8716.0
+    },
+    {
+      "phase": "first_generation",
+      "gpu_percent": 93.0,
+      "memory_MiB": 8716.0
+    },
+    {
+      "phase": "first_generation",
+      "gpu_percent": 92.0,
+      "memory_MiB": 8716.0
+    },
+    {
+      "phase": "first_generation",
+      "gpu_percent": 92.0,
+      "memory_MiB": 8716.0
+    },
+    {
+      "phase": "first_generation",
+      "gpu_percent": 92.0,
+      "memory_MiB": 8716.0
+    },
+    {
+      "phase": "first_generation",
+      "gpu_percent": 92.0,
+      "memory_MiB": 8716.0
+    },
+    {
+      "phase": "first_generation",
+      "gpu_percent": 91.0,
+      "memory_MiB": 8716.0
+    },
+    {
+      "phase": "first_generation",
+      "gpu_percent": 93.0,
+      "memory_MiB": 8716.0
+    },
+    {
+      "phase": "first_generation",
+      "gpu_percent": 100.0,
+      "memory_MiB": 8716.0
+    },
+    {
+      "phase": "first_generation",
+      "gpu_percent": 30.0,
+      "memory_MiB": 8716.0
+    },
+    {
+      "phase": "first_generation",
+      "gpu_percent": 82.0,
+      "memory_MiB": 8716.0
+    },
+    {
+      "phase": "first_generation",
+      "gpu_percent": 84.0,
+      "memory_MiB": 8716.0
+    },
+    {
+      "phase": "first_generation",
+      "gpu_percent": 85.0,
+      "memory_MiB": 8716.0
+    },
+    {
+      "phase": "first_generation",
+      "gpu_percent": 100.0,
+      "memory_MiB": 8716.0
+    },
+    {
+      "phase": "first_execution_completion",
+      "gpu_percent": 0.0,
+      "memory_MiB": 8716.0
+    },
+    {
+      "phase": "first_execution_completion",
+      "gpu_percent": 0.0,
+      "memory_MiB": 8716.0
+    },
+    {
+      "phase": "repair_generation",
+      "gpu_percent": 75.0,
+      "memory_MiB": 8718.0
+    },
+    {
+      "phase": "repair_generation",
+      "gpu_percent": 77.0,
+      "memory_MiB": 8718.0
+    },
+    {
+      "phase": "repair_generation",
+      "gpu_percent": 77.0,
+      "memory_MiB": 8718.0
+    },
+    {
+      "phase": "repair_generation",
+      "gpu_percent": 77.0,
+      "memory_MiB": 8718.0
+    },
+    {
+      "phase": "repair_generation",
+      "gpu_percent": 79.0,
+      "memory_MiB": 8718.0
+    },
+    {
+      "phase": "repair_generation",
+      "gpu_percent": 73.0,
+      "memory_MiB": 8718.0
+    },
+    {
+      "phase": "repair_generation",
+      "gpu_percent": 78.0,
+      "memory_MiB": 8718.0
+    },
+    {
+      "phase": "repair_generation",
+      "gpu_percent": 80.0,
+      "memory_MiB": 8718.0
+    },
+    {
+      "phase": "repair_generation",
+      "gpu_percent": 100.0,
+      "memory_MiB": 8718.0
+    }
+  ],
+  "mean_gpu_utilization": 76.39285714285714,
+  "max_memory_MiB": 8718.0
+}

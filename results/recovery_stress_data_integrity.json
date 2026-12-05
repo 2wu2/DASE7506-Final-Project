@@ -1,0 +1,7 @@
+{
+  "n": 144,
+  "prior_unique_inputs": 1602,
+  "exact_input_overlap": 0,
+  "dev_test_family_overlap": 0,
+  "independent_reference_models_checked": 144
+}

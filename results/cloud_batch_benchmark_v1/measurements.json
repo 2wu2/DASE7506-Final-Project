@@ -1,0 +1,490 @@
+[
+  {
+    "batch_size": 1,
+    "style": "structured",
+    "n": 8,
+    "wall_seconds": 8.974771646899171,
+    "output_tokens": 400,
+    "output_tokens_per_second": 44.56937911486606,
+    "error": null,
+    "peak_allocated_bytes": 5911876096,
+    "mean_gpu_utilization": 44.75,
+    "max_gpu_utilization": 94.0,
+    "gpu_samples": [
+      [
+        35.0,
+        7444.0
+      ],
+      [
+        38.0,
+        7444.0
+      ],
+      [
+        39.0,
+        7444.0
+      ],
+      [
+        38.0,
+        7444.0
+      ],
+      [
+        38.0,
+        7444.0
+      ],
+      [
+        38.0,
+        7444.0
+      ],
+      [
+        94.0,
+        7444.0
+      ],
+      [
+        38.0,
+        7444.0
+      ],
+      [
+        93.0,
+        7444.0
+      ],
+      [
+        38.0,
+        7444.0
+      ],
+      [
+        38.0,
+        7444.0
+      ],
+      [
+        37.0,
+        7444.0
+      ],
+      [
+        38.0,
+        7444.0
+      ],
+      [
+        38.0,
+        7444.0
+      ],
+      [
+        38.0,
+        7444.0
+      ],
+      [
+        38.0,
+        7444.0
+      ]
+    ],
+    "outputs": [
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"scale_demand\",\n      \"cafe\": \"cafe1\",\n      \"coffee\": \"both\",\n      \"factor\": 1.175\n    }\n  ]\n}\n```",
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"scale_demand\",\n      \"cafe\": \"cafe1\",\n      \"coffee\": \"light\",\n      \"factor\": 1.175\n    }\n  ]\n}\n```",
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"scale_supply\",\n      \"supplier\": \"supplier1\",\n      \"factor\": 0.5\n    }\n  ]\n}\n```",
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"set_shipping_cost\",\n      \"supplier\": \"supplier1\",\n      \"roastery\": \"roastery2\",\n      \"value\": 4.25\n    }\n  ]\n}\n```",
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"ban_supply_lane\",\n      \"supplier\": \"supplier1\",\n      \"roastery\": \"roastery2\"\n    }\n  ]\n}\n```",
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"exclusive_pair\",\n      \"roastery\": \"roastery2\",\n      \"cafe\": \"cafe1\"\n    }\n  ]\n}\n```",
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"roastery_only_serves\",\n      \"roastery\": \"roastery2\",\n      \"cafe\": \"cafe1\"\n    }\n  ]\n}\n```",
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"scale_demand\",\n      \"cafe\": \"cafe3\",\n      \"coffee\": \"both\",\n      \"factor\": 1.325\n    }\n  ]\n}\n```"
+    ]
+  },
+  {
+    "batch_size": 1,
+    "style": "python",
+    "n": 8,
+    "wall_seconds": 9.682923473999836,
+    "output_tokens": 432,
+    "output_tokens_per_second": 44.61462503137483,
+    "error": null,
+    "peak_allocated_bytes": 5945084928,
+    "mean_gpu_utilization": 47.388888888888886,
+    "max_gpu_utilization": 96.0,
+    "gpu_samples": [
+      [
+        96.0,
+        7444.0
+      ],
+      [
+        39.0,
+        7444.0
+      ],
+      [
+        72.0,
+        7444.0
+      ],
+      [
+        62.0,
+        7444.0
+      ],
+      [
+        43.0,
+        7444.0
+      ],
+      [
+        45.0,
+        7444.0
+      ],
+      [
+        39.0,
+        7444.0
+      ],
+      [
+        39.0,
+        7444.0
+      ],
+      [
+        38.0,
+        7444.0
+      ],
+      [
+        38.0,
+        7444.0
+      ],
+      [
+        39.0,
+        7444.0
+      ],
+      [
+        38.0,
+        7444.0
+      ],
+      [
+        39.0,
+        7444.0
+      ],
+      [
+        70.0,
+        7444.0
+      ],
+      [
+        39.0,
+        7444.0
+      ],
+      [
+        39.0,
+        7444.0
+      ],
+      [
+        39.0,
+        7444.0
+      ],
+      [
+        39.0,
+        7444.0
+      ]
+    ],
+    "outputs": [
+      "```python\nlight_coffee_needed_for_cafe['cafe1'] *= 1.175\ndark_coffee_needed_for_cafe['cafe1'] *= 1.175\n```",
+      "```python\nlight_coffee_needed_for_cafe['cafe1'] *= 1.175\n```",
+      "```python\ncapacity_in_supplier['supplier1'] /= 2\n```",
+      "```python\nshipping_cost_from_supplier_to_roastery[('supplier1', 'roastery2')] = 4.25\n```",
+      "```python\nmodel.user_lane = Constraint(expr=model.x['supplier1', 'roastery2'] == 0)\n```",
+      "```python\nmodel.user_cafe1_supply = Constraint(expr=model.x['supplier1', 'roastery1'] == 0)\nmodel.user_cafe1_supply = Constraint(expr=model.x['supplier2', 'roastery1'] == 0)\nmodel.user_cafe1_supply = Constraint(expr=model.x['supplier3', 'roastery1'] == 0)\n\nmodel.user_roastery2_demand = Constraint(expr=model.y_light['roastery2', 'cafe2'] == 0)\nmodel.user_roastery2_demand = Constraint(expr=model.y_light['roastery2', 'cafe3'] == 0)\nmodel.user_roastery2_demand = Constraint(expr=model.y_dark['roastery2', 'cafe2'] == 0)\nmodel.user_roastery2_demand = Constraint(expr=model.y_dark['roastery2', 'cafe3'] == 0)\n```",
+      "```python\nmodel.user_roastery2_cafe1 = Constraint(expr=sum(model.y_light[j] + model.y_dark[j] for j in shipping_cost_from_roastery_to_cafe if j[0] == 'roastery2' and j[1] != 'cafe1') == 0)\n```",
+      "```python\nlight_coffee_needed_for_cafe['cafe3'] *= 1.325\ndark_coffee_needed_for_cafe['cafe3'] *= 1.325\n```"
+    ]
+  },
+  {
+    "batch_size": 4,
+    "style": "structured",
+    "n": 8,
+    "wall_seconds": 4.15299756906461,
+    "output_tokens": 400,
+    "output_tokens_per_second": 96.31597258317034,
+    "error": null,
+    "peak_allocated_bytes": 6595030016,
+    "mean_gpu_utilization": 80.375,
+    "max_gpu_utilization": 100.0,
+    "gpu_samples": [
+      [
+        67.0,
+        7444.0
+      ],
+      [
+        79.0,
+        7444.0
+      ],
+      [
+        77.0,
+        7444.0
+      ],
+      [
+        80.0,
+        7444.0
+      ],
+      [
+        100.0,
+        7444.0
+      ],
+      [
+        80.0,
+        7444.0
+      ],
+      [
+        81.0,
+        7444.0
+      ],
+      [
+        79.0,
+        7444.0
+      ]
+    ],
+    "outputs": [
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"scale_demand\",\n      \"cafe\": \"cafe1\",\n      \"coffee\": \"both\",\n      \"factor\": 1.175\n    }\n  ]\n}\n```",
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"scale_demand\",\n      \"cafe\": \"cafe1\",\n      \"coffee\": \"light\",\n      \"factor\": 1.175\n    }\n  ]\n}\n```",
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"scale_supply\",\n      \"supplier\": \"supplier1\",\n      \"factor\": 0.5\n    }\n  ]\n}\n```",
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"set_shipping_cost\",\n      \"supplier\": \"supplier1\",\n      \"roastery\": \"roastery2\",\n      \"value\": 4.25\n    }\n  ]\n}\n```",
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"ban_supply_lane\",\n      \"supplier\": \"supplier1\",\n      \"roastery\": \"roastery2\"\n    }\n  ]\n}\n```",
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"exclusive_pair\",\n      \"roastery\": \"roastery2\",\n      \"cafe\": \"cafe1\"\n    }\n  ]\n}\n```",
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"roastery_only_serves\",\n      \"roastery\": \"roastery2\",\n      \"cafe\": \"cafe1\"\n    }\n  ]\n}\n```",
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"scale_demand\",\n      \"cafe\": \"cafe3\",\n      \"coffee\": \"both\",\n      \"factor\": 1.325\n    }\n  ]\n}\n```"
+    ]
+  },
+  {
+    "batch_size": 4,
+    "style": "python",
+    "n": 8,
+    "wall_seconds": 11.051067921915092,
+    "output_tokens": 532,
+    "output_tokens_per_second": 48.14014389912529,
+    "error": null,
+    "peak_allocated_bytes": 6723858432,
+    "mean_gpu_utilization": 83.9,
+    "max_gpu_utilization": 100.0,
+    "gpu_samples": [
+      [
+        94.0,
+        7444.0
+      ],
+      [
+        79.0,
+        7444.0
+      ],
+      [
+        81.0,
+        7444.0
+      ],
+      [
+        80.0,
+        7444.0
+      ],
+      [
+        100.0,
+        7444.0
+      ],
+      [
+        81.0,
+        7444.0
+      ],
+      [
+        80.0,
+        7444.0
+      ],
+      [
+        81.0,
+        7444.0
+      ],
+      [
+        82.0,
+        7444.0
+      ],
+      [
+        83.0,
+        7444.0
+      ],
+      [
+        84.0,
+        7444.0
+      ],
+      [
+        82.0,
+        7444.0
+      ],
+      [
+        84.0,
+        7444.0
+      ],
+      [
+        82.0,
+        7444.0
+      ],
+      [
+        83.0,
+        7444.0
+      ],
+      [
+        84.0,
+        7444.0
+      ],
+      [
+        84.0,
+        7444.0
+      ],
+      [
+        83.0,
+        7444.0
+      ],
+      [
+        85.0,
+        7444.0
+      ],
+      [
+        86.0,
+        7444.0
+      ]
+    ],
+    "outputs": [
+      "```python\nlight_coffee_needed_for_cafe['cafe1'] *= 1.175\ndark_coffee_needed_for_cafe['cafe1'] *= 1.175\n```",
+      "```python\nlight_coffee_needed_for_cafe['cafe1'] *= 1.175\n```",
+      "```python\ncapacity_in_supplier['supplier1'] /= 2\n```",
+      "```python\nshipping_cost_from_supplier_to_roastery[('supplier1', 'roastery2')] = 4.25\n```",
+      "```python\nmodel.user_lane = Constraint(expr=model.x['supplier1', 'roastery2'] == 0)\n```",
+      "```python\nmodel.user_cafe1_supply = Constraint(expr=model.x['supplier1', 'roastery1'] == 0)\nmodel.user_cafe1_supply = Constraint(expr=model.x['supplier2', 'roastery1'] == 0)\nmodel.user_cafe1_supply = Constraint(expr=model.x['supplier3', 'roastery1'] == 0)\n\nmodel.user_roastery2_supply = Constraint(expr=model.x['supplier1', 'roastery2'] == 0)\nmodel.user_roastery2_supply = Constraint(expr=model.x['supplier3', 'roastery2'] == 0)\n\nmodel.user_roastery2_demand = Constraint(expr=model.y_light['roastery2', 'cafe1'] == 0)\nmodel.user_roastery2_demand = Constraint(expr=model.y_dark['roastery2', 'cafe1'] == 0)\nmodel.user_roastery2_demand = Constraint(expr=model.y_light['roastery2', 'cafe2'] == 0)\nmodel.user_roastery2_demand = Constraint(expr=model.y_dark['roastery2', 'cafe2'] == 0)\nmodel.user_roastery2_demand = Constraint(expr=model.y_light['roastery2', 'cafe3'] == 0)\nmodel.user_roastery2_demand = Constraint(expr=model.y_dark['roastery2', 'cafe3'] == 0)\n```",
+      "```python\nmodel.user_roastery2_cafe1 = Constraint(expr=sum(model.y_light[j] + model.y_dark[j] for j in shipping_cost_from_roastery_to_cafe if j[0] == 'roastery2' and j[1] != 'cafe1') == 0)\n```",
+      "```python\nlight_coffee_needed_for_cafe['cafe3'] *= 1.325\ndark_coffee_needed_for_cafe['cafe3'] *= 1.325\n```"
+    ]
+  },
+  {
+    "batch_size": 8,
+    "style": "structured",
+    "n": 8,
+    "wall_seconds": 2.524682314018719,
+    "output_tokens": 400,
+    "output_tokens_per_second": 158.4357753761467,
+    "error": null,
+    "peak_allocated_bytes": 7623368704,
+    "mean_gpu_utilization": 91.6,
+    "max_gpu_utilization": 100.0,
+    "gpu_samples": [
+      [
+        79.0,
+        8554.0
+      ],
+      [
+        100.0,
+        8554.0
+      ],
+      [
+        93.0,
+        8554.0
+      ],
+      [
+        93.0,
+        8554.0
+      ],
+      [
+        93.0,
+        8554.0
+      ]
+    ],
+    "outputs": [
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"scale_demand\",\n      \"cafe\": \"cafe1\",\n      \"coffee\": \"both\",\n      \"factor\": 1.175\n    }\n  ]\n}\n```",
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"scale_demand\",\n      \"cafe\": \"cafe1\",\n      \"coffee\": \"light\",\n      \"factor\": 1.175\n    }\n  ]\n}\n```",
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"scale_supply\",\n      \"supplier\": \"supplier1\",\n      \"factor\": 0.5\n    }\n  ]\n}\n```",
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"set_shipping_cost\",\n      \"supplier\": \"supplier1\",\n      \"roastery\": \"roastery2\",\n      \"value\": 4.25\n    }\n  ]\n}\n```",
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"ban_supply_lane\",\n      \"supplier\": \"supplier1\",\n      \"roastery\": \"roastery2\"\n    }\n  ]\n}\n```",
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"exclusive_pair\",\n      \"roastery\": \"roastery2\",\n      \"cafe\": \"cafe1\"\n    }\n  ]\n}\n```",
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"roastery_only_serves\",\n      \"roastery\": \"roastery2\",\n      \"cafe\": \"cafe1\"\n    }\n  ]\n}\n```",
+      "```json\n{\n  \"operations\": [\n    {\n      \"op\": \"scale_demand\",\n      \"cafe\": \"cafe3\",\n      \"coffee\": \"both\",\n      \"factor\": 1.325\n    }\n  ]\n}\n```"
+    ]
+  },
+  {
+    "batch_size": 8,
+    "style": "python",
+    "n": 8,
+    "wall_seconds": 10.477067439933307,
+    "output_tokens": 532,
+    "output_tokens_per_second": 50.7775675827268,
+    "error": null,
+    "peak_allocated_bytes": 7879043584,
+    "mean_gpu_utilization": 92.21052631578948,
+    "max_gpu_utilization": 100.0,
+    "gpu_samples": [
+      [
+        76.0,
+        8968.0
+      ],
+      [
+        100.0,
+        8968.0
+      ],
+      [
+        93.0,
+        8968.0
+      ],
+      [
+        93.0,
+        8968.0
+      ],
+      [
+        93.0,
+        8968.0
+      ],
+      [
+        92.0,
+        8968.0
+      ],
+      [
+        93.0,
+        8968.0
+      ],
+      [
+        93.0,
+        8968.0
+      ],
+      [
+        91.0,
+        8968.0
+      ],
+      [
+        93.0,
+        8968.0
+      ],
+      [
+        92.0,
+        8968.0
+      ],
+      [
+        93.0,
+        8968.0
+      ],
+      [
+        93.0,
+        8968.0
+      ],
+      [
+        93.0,
+        8968.0
+      ],
+      [
+        94.0,
+        8968.0
+      ],
+      [
+        93.0,
+        8968.0
+      ],
+      [
+        93.0,
+        8968.0
+      ],
+      [
+        95.0,
+        8968.0
+      ],
+      [
+        89.0,
+        8968.0
+      ]
+    ],
+    "outputs": [
+      "```python\nlight_coffee_needed_for_cafe['cafe1'] *= 1.175\ndark_coffee_needed_for_cafe['cafe1'] *= 1.175\n```",
+      "```python\nlight_coffee_needed_for_cafe['cafe1'] *= 1.175\n```",
+      "```python\ncapacity_in_supplier['supplier1'] /= 2\n```",
+      "```python\nshipping_cost_from_supplier_to_roastery[('supplier1', 'roastery2')] = 4.25\n```",
+      "```python\nmodel.user_lane = Constraint(expr=model.x['supplier1', 'roastery2'] == 0)\n```",
+      "```python\nmodel.user_cafe1_supply = Constraint(expr=model.x['supplier1', 'roastery1'] == 0)\nmodel.user_cafe1_supply = Constraint(expr=model.x['supplier2', 'roastery1'] == 0)\nmodel.user_cafe1_supply = Constraint(expr=model.x['supplier3', 'roastery1'] == 0)\nmodel.user_cafe1_supply = Constraint(expr=model.x['supplier1', 'roastery2'] == 0)\nmodel.user_cafe1_supply = Constraint(expr=model.x['supplier3', 'roastery2'] == 0)\n\nmodel.user_roastery2_demand = Constraint(expr=model.y_light['roastery2', 'cafe1'] == 0)\nmodel.user_roastery2_demand = Constraint(expr=model.y_light['roastery2', 'cafe2'] == 0)\nmodel.user_roastery2_demand = Constraint(expr=model.y_light['roastery2', 'cafe3'] == 0)\nmodel.user_roastery2_demand = Constraint(expr=model.y_dark['roastery2', 'cafe1'] == 0)\nmodel.user_roastery2_demand = Constraint(expr=model.y_dark['roastery2', 'cafe2'] == 0)\nmodel.user_roastery2_demand = Constraint(expr=model.y_dark['roastery2', 'cafe3'] == 0)\n```",
+      "```python\nmodel.user_roastery2_cafe1 = Constraint(expr=sum(model.y_light[j] + model.y_dark[j] for j in shipping_cost_from_roastery_to_cafe if j[0] == 'roastery2' and j[1] != 'cafe1') == 0)\n```",
+      "```python\nlight_coffee_needed_for_cafe['cafe3'] *= 1.325\ndark_coffee_needed_for_cafe['cafe3'] *= 1.325\n```"
+    ]
+  }
+]

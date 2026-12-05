@@ -1,0 +1,108 @@
+{
+  "first": {
+    "n": 120,
+    "update_accuracy": 0.4166666666666667,
+    "format_valid_rate": 0.43333333333333335,
+    "status_accuracy": 0.4166666666666667,
+    "reference_plan_feasible_rate": 0.3,
+    "plan_metric_n": 100,
+    "conditional_mean_relative_cost_gap": 0.0,
+    "cost_gap_n": 30,
+    "by_kind": {
+      "appointment": {
+        "n": 20,
+        "accuracy": 0.0
+      },
+      "clarification": {
+        "n": 20,
+        "accuracy": 0.65
+      },
+      "combined": {
+        "n": 20,
+        "accuracy": 0.0
+      },
+      "percentage": {
+        "n": 20,
+        "accuracy": 0.7
+      },
+      "revision": {
+        "n": 20,
+        "accuracy": 0.65
+      },
+      "withdrawal": {
+        "n": 20,
+        "accuracy": 0.5
+      }
+    }
+  },
+  "final": {
+    "n": 120,
+    "update_accuracy": 0.875,
+    "format_valid_rate": 0.8916666666666667,
+    "status_accuracy": 0.875,
+    "reference_plan_feasible_rate": 0.85,
+    "plan_metric_n": 100,
+    "conditional_mean_relative_cost_gap": 0.0,
+    "cost_gap_n": 85,
+    "by_kind": {
+      "appointment": {
+        "n": 20,
+        "accuracy": 0.5
+      },
+      "clarification": {
+        "n": 20,
+        "accuracy": 1.0
+      },
+      "combined": {
+        "n": 20,
+        "accuracy": 1.0
+      },
+      "percentage": {
+        "n": 20,
+        "accuracy": 0.95
+      },
+      "revision": {
+        "n": 20,
+        "accuracy": 1.0
+      },
+      "withdrawal": {
+        "n": 20,
+        "accuracy": 0.8
+      }
+    }
+  },
+  "llm_calls": 188,
+  "repairs": 68,
+  "output_tokens": 7327,
+  "input_tokens": 109404,
+  "generation_seconds": 47.55994681897573,
+  "max_token_outputs": 0,
+  "improved_by_repair": 55,
+  "damaged_by_repair": 0,
+  "by_stratum": {
+    "appointment": {
+      "n": 20,
+      "correct": 10
+    },
+    "clarification": {
+      "n": 20,
+      "correct": 20
+    },
+    "combined": {
+      "n": 20,
+      "correct": 20
+    },
+    "percentage": {
+      "n": 20,
+      "correct": 19
+    },
+    "revision": {
+      "n": 20,
+      "correct": 20
+    },
+    "withdrawal": {
+      "n": 20,
+      "correct": 16
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "seed": 7506,
+  "counts": {
+    "ambiguous": {
+      "parseable": 48,
+      "accepted": 48,
+      "selected": 12
+    },
+    "capacity": {
+      "parseable": 47,
+      "accepted": 26,
+      "selected": 12
+    },
+    "combined": {
+      "parseable": 45,
+      "accepted": 26,
+      "selected": 12
+    },
+    "delay": {
+      "parseable": 48,
+      "accepted": 41,
+      "selected": 12
+    },
+    "irrelevant": {
+      "parseable": 48,
+      "accepted": 48,
+      "selected": 12
+    }
+  },
+  "n_per_arm": 60,
+  "warning": "Unfiltered synthetic targets may be wrong; include the clean gold_sft control."
+}

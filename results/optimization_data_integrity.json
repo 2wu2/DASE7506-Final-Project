@@ -1,0 +1,8 @@
+{
+  "new_inputs": 144,
+  "prior_unique_inputs": 1458,
+  "exact_input_overlap": 0,
+  "family_id_overlap": 0,
+  "varying_cases_with_distinct_old_values": 24,
+  "limitation": "No exact overlap does not imply semantic/template independence."
+}

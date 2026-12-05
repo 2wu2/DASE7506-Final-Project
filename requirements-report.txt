@@ -1,0 +1,2 @@
+# Report build dependencies
+reportlab==4.4.9

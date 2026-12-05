@@ -1,0 +1,5 @@
+run,stage,n,update_accuracy,format_valid_rate,status_accuracy,reference_plan_feasible_rate,plan_metric_n,conditional_mean_relative_cost_gap,cost_gap_n,family_accuracy_ci_low,family_accuracy_ci_high,total_generation_seconds
+results\final_evaluation_v1\original_test_base,first_score,120,1.0,1.0,1.0,1.0,80,0.0,80,1.0,1.0,330.9713196007069
+results\final_evaluation_v1\original_test_base,final_score,120,1.0,1.0,1.0,1.0,80,0.0,80,1.0,1.0,330.9713196007069
+results\final_evaluation_v1\original_test_round3,first_score,120,1.0,1.0,1.0,1.0,80,0.0,80,1.0,1.0,227.42836509970948
+results\final_evaluation_v1\original_test_round3,final_score,120,1.0,1.0,1.0,1.0,80,0.0,80,1.0,1.0,227.42836509970948

@@ -1,0 +1,8 @@
+{
+  "verified": true,
+  "raw_attempts_rescored": 836,
+  "training_targets_and_hashes_checked": true,
+  "nonzero_trained_weights_checked": true,
+  "dev_only_selection_verified": true,
+  "new_llm_calls": 0
+}

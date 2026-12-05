@@ -1,0 +1,27 @@
+{
+  "seed": 75062030,
+  "strata": [
+    "by_vs_to",
+    "varying_limits",
+    "revision",
+    "withdrawal",
+    "delay_replacement",
+    "combined_scope"
+  ],
+  "n": {
+    "dev": 24,
+    "test": 120
+  },
+  "families": {
+    "dev": 12,
+    "test": 60
+  },
+  "sha256": {
+    "dev": "01c9470a8471fa8503d8b46511a6ea7b33078d9fef0866c8d80100779c575a7f",
+    "test": "472c1db624fe19b0a12c66b1e6ddf083c2a9c49c5ff6b013c4f6e449a9611775"
+  },
+  "kind": "paired authored supply disruption reasoning stress test",
+  "public_official_benchmark": false,
+  "historical_error_informed": true,
+  "no_training": true
+}

@@ -1,0 +1,15 @@
+{
+  "state": "stopped_protocol_gate",
+  "completed_stages": [
+    "pilot_structured_base",
+    "pilot_ported_optiguide_restricted_base",
+    "pilot_structured_round3",
+    "pilot_ported_optiguide_restricted_round3",
+    "protocol_gate"
+  ],
+  "total_stages": 10,
+  "stage": "protocol_review_required",
+  "log": "results/external_coffee_v2_cloud/pilot_ported_optiguide_restricted_round3.log",
+  "updated_utc": "2026-12-04T16:34:23.127893+00:00",
+  "note": "Full evaluation not launched. Inspect pilot protocol failures; do not report a full comparison."
+}

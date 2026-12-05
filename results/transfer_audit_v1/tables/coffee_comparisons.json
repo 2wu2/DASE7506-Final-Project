@@ -1,0 +1,162 @@
+[
+  {
+    "type": "interface_difference",
+    "model": "base",
+    "n": 273,
+    "macro_groups": 7,
+    "difference": 0.22344322344322345,
+    "cluster_ci95": [
+      -0.008,
+      0.46524498760982164
+    ],
+    "warning": "Only seven coffee groups; one source model, one training seed; exploratory, no multiple-comparison adjustment."
+  },
+  {
+    "type": "interface_difference",
+    "model": "round3",
+    "n": 273,
+    "macro_groups": 7,
+    "difference": 0.21245421245421245,
+    "cluster_ci95": [
+      0.020202020202020204,
+      0.44755244755244755
+    ],
+    "warning": "Only seven coffee groups; one source model, one training seed; exploratory, no multiple-comparison adjustment."
+  },
+  {
+    "type": "interface_difference",
+    "model": "ordinary",
+    "n": 273,
+    "macro_groups": 7,
+    "difference": 0.20146520146520147,
+    "cluster_ci95": [
+      -0.05148064748057757,
+      0.4686404309098035
+    ],
+    "warning": "Only seven coffee groups; one source model, one training seed; exploratory, no multiple-comparison adjustment."
+  },
+  {
+    "type": "interface_difference",
+    "model": "paired",
+    "n": 273,
+    "macro_groups": 7,
+    "difference": 0.23443223443223443,
+    "cluster_ci95": [
+      0.037267080745341616,
+      0.44906847133757927
+    ],
+    "warning": "Only seven coffee groups; one source model, one training seed; exploratory, no multiple-comparison adjustment."
+  },
+  {
+    "type": "model_transfer",
+    "method": "structured",
+    "baseline": "base",
+    "model": "ordinary",
+    "n": 273,
+    "macro_groups": 7,
+    "difference": -0.02564102564102564,
+    "cluster_ci95": [
+      -0.08115942028985507,
+      0.038290401748886135
+    ],
+    "warning": "Only seven coffee groups; one source model, one training seed; exploratory, no multiple-comparison adjustment."
+  },
+  {
+    "type": "model_transfer",
+    "method": "structured",
+    "baseline": "round3",
+    "model": "ordinary",
+    "n": 273,
+    "macro_groups": 7,
+    "difference": -0.03296703296703297,
+    "cluster_ci95": [
+      -0.07216494845360824,
+      -0.005509641873278237
+    ],
+    "warning": "Only seven coffee groups; one source model, one training seed; exploratory, no multiple-comparison adjustment."
+  },
+  {
+    "type": "model_transfer",
+    "method": "structured",
+    "baseline": "base",
+    "model": "paired",
+    "n": 273,
+    "macro_groups": 7,
+    "difference": -0.01098901098901099,
+    "cluster_ci95": [
+      -0.05838177006549532,
+      0.043496276723516435
+    ],
+    "warning": "Only seven coffee groups; one source model, one training seed; exploratory, no multiple-comparison adjustment."
+  },
+  {
+    "type": "model_transfer",
+    "method": "structured",
+    "baseline": "round3",
+    "model": "paired",
+    "n": 273,
+    "macro_groups": 7,
+    "difference": -0.018315018315018316,
+    "cluster_ci95": [
+      -0.038461538461538464,
+      -0.005277044854881266
+    ],
+    "warning": "Only seven coffee groups; one source model, one training seed; exploratory, no multiple-comparison adjustment."
+  },
+  {
+    "type": "model_transfer",
+    "method": "ported_optiguide_restricted",
+    "baseline": "base",
+    "model": "ordinary",
+    "n": 273,
+    "macro_groups": 7,
+    "difference": -0.003663003663003663,
+    "cluster_ci95": [
+      -0.030303030303030304,
+      0.012307692307692308
+    ],
+    "warning": "Only seven coffee groups; one source model, one training seed; exploratory, no multiple-comparison adjustment."
+  },
+  {
+    "type": "model_transfer",
+    "method": "ported_optiguide_restricted",
+    "baseline": "round3",
+    "model": "ordinary",
+    "n": 273,
+    "macro_groups": 7,
+    "difference": -0.02197802197802198,
+    "cluster_ci95": [
+      -0.071875,
+      0.03184713375796178
+    ],
+    "warning": "Only seven coffee groups; one source model, one training seed; exploratory, no multiple-comparison adjustment."
+  },
+  {
+    "type": "model_transfer",
+    "method": "ported_optiguide_restricted",
+    "baseline": "base",
+    "model": "paired",
+    "n": 273,
+    "macro_groups": 7,
+    "difference": -0.02197802197802198,
+    "cluster_ci95": [
+      -0.06827309236947791,
+      0.006970481425136156
+    ],
+    "warning": "Only seven coffee groups; one source model, one training seed; exploratory, no multiple-comparison adjustment."
+  },
+  {
+    "type": "model_transfer",
+    "method": "ported_optiguide_restricted",
+    "baseline": "round3",
+    "model": "paired",
+    "n": 273,
+    "macro_groups": 7,
+    "difference": -0.040293040293040296,
+    "cluster_ci95": [
+      -0.07612456747404844,
+      0.0
+    ],
+    "warning": "Only seven coffee groups; one source model, one training seed; exploratory, no multiple-comparison adjustment."
+  }
+]

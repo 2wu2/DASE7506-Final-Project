@@ -1,0 +1,15 @@
+{
+  "state": "completed",
+  "completed": [
+    "dev_base_direct",
+    "dev_base_records",
+    "test_base_direct",
+    "test_base_records",
+    "dev_round3_direct",
+    "dev_round3_records",
+    "test_round3_direct",
+    "test_round3_records"
+  ],
+  "stage": "all_eight_test_conditions_saved",
+  "stage_wall_seconds": 233.6923459470272
+}

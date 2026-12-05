@@ -1,0 +1,11 @@
+{
+  "kind": "historical_seen_task_diagnostic_not_primary",
+  "selected_arm": "paired",
+  "n": 120,
+  "first_correct": 120,
+  "final_correct": 120,
+  "prior_five_known_errors_now_correct": 5,
+  "known_error_n": 5,
+  "verified": true,
+  "used_for_selection": false
+}

@@ -1,0 +1,291 @@
+{
+  "created_utc": "2026-12-04T00:00:39.481539+00:00",
+  "evaluation_only": true,
+  "upstream_optiguide_commit": "3da334a48c68af9f82035d6dece9e952a46626a9",
+  "upstream_orlm_commit": "33bc47d0a1d1710d24ab839118bdf4cb89b9e31b",
+  "upstream_industryor_revision": "b00811923f167cdf4ae1677c33cd61d4eea78f48",
+  "downloads": [
+    {
+      "path": "optiguide/upstream/LICENSE",
+      "url": "https://raw.githubusercontent.com/microsoft/OptiGuide/3da334a48c68af9f82035d6dece9e952a46626a9/LICENSE",
+      "bytes": 1141,
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "git_blob": "9e841e7a26e4eb057b24511e7b92d42b257a80e5"
+    },
+    {
+      "path": "optiguide/upstream/README.md",
+      "url": "https://raw.githubusercontent.com/microsoft/OptiGuide/3da334a48c68af9f82035d6dece9e952a46626a9/README.md",
+      "bytes": 5279,
+      "sha256": "cd4932865a506e65acb34ca4d57a2caedfe4aef52e241a37c4567940f8e34878",
+      "git_blob": "4941cde2d41ab33719583c6b67a7be8546b84f61"
+    },
+    {
+      "path": "optiguide/upstream/what-if/LICENSE",
+      "url": "https://raw.githubusercontent.com/microsoft/OptiGuide/3da334a48c68af9f82035d6dece9e952a46626a9/what-if/LICENSE",
+      "bytes": 1141,
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "git_blob": "9e841e7a26e4eb057b24511e7b92d42b257a80e5"
+    },
+    {
+      "path": "optiguide/upstream/what-if/README.md",
+      "url": "https://raw.githubusercontent.com/microsoft/OptiGuide/3da334a48c68af9f82035d6dece9e952a46626a9/what-if/README.md",
+      "bytes": 8964,
+      "sha256": "8e7b9b2bd364f1e2ea35f4afcda0b224fbdc3a159e7428d23fcb06ddc24bcf21",
+      "git_blob": "1c7c2ae997aefc2920f54bc689251da97e381338"
+    },
+    {
+      "path": "optiguide/upstream/what-if/benchmark/QAs/coffee.benchmark.json",
+      "url": "https://raw.githubusercontent.com/microsoft/OptiGuide/3da334a48c68af9f82035d6dece9e952a46626a9/what-if/benchmark/QAs/coffee.benchmark.json",
+      "bytes": 174852,
+      "sha256": "2269e05c10e6a453f418ff15ab3d49011dc37ac2c9a8587576ff55155944f335",
+      "git_blob": "5396a743f42e7101df0ea9fdd5e26bcd1dbcedcc"
+    },
+    {
+      "path": "optiguide/upstream/what-if/benchmark/QAs/diet.benchmark.json",
+      "url": "https://raw.githubusercontent.com/microsoft/OptiGuide/3da334a48c68af9f82035d6dece9e952a46626a9/what-if/benchmark/QAs/diet.benchmark.json",
+      "bytes": 112298,
+      "sha256": "15cd7b1b1ba36ec8a7f65357733ebbe78cf173570ec157f3e2f5cf845602a88c",
+      "git_blob": "ed41358de985ad3227323d3ee663518ee72b3602"
+    },
+    {
+      "path": "optiguide/upstream/what-if/benchmark/QAs/facility.benchmark.json",
+      "url": "https://raw.githubusercontent.com/microsoft/OptiGuide/3da334a48c68af9f82035d6dece9e952a46626a9/what-if/benchmark/QAs/facility.benchmark.json",
+      "bytes": 67327,
+      "sha256": "5972e7e390c2d5240a369905539272b1b0832f1750c0155c968b6a887a891445",
+      "git_blob": "c70a47c2081af916bb0cd439ba7f56d27cb6d0c7"
+    },
+    {
+      "path": "optiguide/upstream/what-if/benchmark/QAs/netflow.benchmark.json",
+      "url": "https://raw.githubusercontent.com/microsoft/OptiGuide/3da334a48c68af9f82035d6dece9e952a46626a9/what-if/benchmark/QAs/netflow.benchmark.json",
+      "bytes": 112626,
+      "sha256": "4cf437440f95544892714e41e9f658104d400552c1c9bc13c0d4646a9c3e159e",
+      "git_blob": "3415787dba1eca10a15425ef3cf3d2bafce306d9"
+    },
+    {
+      "path": "optiguide/upstream/what-if/benchmark/QAs/tsp.benchmark.json",
+      "url": "https://raw.githubusercontent.com/microsoft/OptiGuide/3da334a48c68af9f82035d6dece9e952a46626a9/what-if/benchmark/QAs/tsp.benchmark.json",
+      "bytes": 126752,
+      "sha256": "e96f498e60281c377aa3f3a83b4803188019dc4187c847577f841b89ba51b740",
+      "git_blob": "e8e23696368f0a662f7fab6a451893a24438614a"
+    },
+    {
+      "path": "optiguide/upstream/what-if/benchmark/QAs/workforce1.benchmark.json",
+      "url": "https://raw.githubusercontent.com/microsoft/OptiGuide/3da334a48c68af9f82035d6dece9e952a46626a9/what-if/benchmark/QAs/workforce1.benchmark.json",
+      "bytes": 124143,
+      "sha256": "7956dba8add6da088e9ecfbacc6e55ccbfff89c325c67430b607ad31445ad07f",
+      "git_blob": "7e9bf5385b32cdcda151db64facb43de7242fe43"
+    },
+    {
+      "path": "optiguide/upstream/what-if/benchmark/application/coffee.py",
+      "url": "https://raw.githubusercontent.com/microsoft/OptiGuide/3da334a48c68af9f82035d6dece9e952a46626a9/what-if/benchmark/application/coffee.py",
+      "bytes": 3569,
+      "sha256": "a7cac04bc2c02fab95e37f4d4af55f854871c2ab9367bdd89a3dbe986ff208da",
+      "git_blob": "06e96d791f564e5a757ec5b809fdfeba8cdc3d89"
+    },
+    {
+      "path": "optiguide/upstream/what-if/benchmark/application/coffee_pyomo.py",
+      "url": "https://raw.githubusercontent.com/microsoft/OptiGuide/3da334a48c68af9f82035d6dece9e952a46626a9/what-if/benchmark/application/coffee_pyomo.py",
+      "bytes": 3780,
+      "sha256": "507e899464305223b7c9a46d9628900e3318f72b1119023b00de6cd94bf644cd",
+      "git_blob": "b40705b75b3ea86c8fa85af243eba8a384031399"
+    },
+    {
+      "path": "optiguide/upstream/what-if/benchmark/macro/coffee.md",
+      "url": "https://raw.githubusercontent.com/microsoft/OptiGuide/3da334a48c68af9f82035d6dece9e952a46626a9/what-if/benchmark/macro/coffee.md",
+      "bytes": 4466,
+      "sha256": "eb4593434527f27b2ecd50d714eb862a4d88cda808d6e27e3e1dcc252d0db504",
+      "git_blob": "bc0b00fb56fbc99d89d0f8ea8abf172841a706c7"
+    },
+    {
+      "path": "optiguide/upstream/what-if/benchmark/macro/diet.md",
+      "url": "https://raw.githubusercontent.com/microsoft/OptiGuide/3da334a48c68af9f82035d6dece9e952a46626a9/what-if/benchmark/macro/diet.md",
+      "bytes": 2475,
+      "sha256": "95c2e3afdcb41953a2220ebc2d3c6382c2ef121403bffed08de9c4ce510fd0af",
+      "git_blob": "7aca05ad10ea6134862bbcd44372ad5b9dde69d3"
+    },
+    {
+      "path": "optiguide/upstream/what-if/benchmark/macro/facility.md",
+      "url": "https://raw.githubusercontent.com/microsoft/OptiGuide/3da334a48c68af9f82035d6dece9e952a46626a9/what-if/benchmark/macro/facility.md",
+      "bytes": 2218,
+      "sha256": "e55b0b5dcce11b453a7effa408c0172568b7267b6fcc21dedc7128999cc48846",
+      "git_blob": "f04d440a63908588f3479619317082e013a66dd1"
+    },
+    {
+      "path": "optiguide/upstream/what-if/benchmark/macro/netflow.md",
+      "url": "https://raw.githubusercontent.com/microsoft/OptiGuide/3da334a48c68af9f82035d6dece9e952a46626a9/what-if/benchmark/macro/netflow.md",
+      "bytes": 2843,
+      "sha256": "471aae36259a129a85edfe1947859d3f523eadc10f4f25e2851a98ca547884ee",
+      "git_blob": "01bf8de732beec2e07625fa6773e5c16cf48329a"
+    },
+    {
+      "path": "optiguide/upstream/what-if/benchmark/macro/tsp.md",
+      "url": "https://raw.githubusercontent.com/microsoft/OptiGuide/3da334a48c68af9f82035d6dece9e952a46626a9/what-if/benchmark/macro/tsp.md",
+      "bytes": 1714,
+      "sha256": "6eaed26a339dffd8af1f4ae5bd84e4909c59a668bda3c9ad508546dc01d0f881",
+      "git_blob": "ea7ca4e4fa92246e75b0422511171e9f98540f8e"
+    },
+    {
+      "path": "optiguide/upstream/what-if/benchmark/macro/workforce1.md",
+      "url": "https://raw.githubusercontent.com/microsoft/OptiGuide/3da334a48c68af9f82035d6dece9e952a46626a9/what-if/benchmark/macro/workforce1.md",
+      "bytes": 3083,
+      "sha256": "5f15b5b0385988f4c2a146b6b0793ad75dcb9d6991a433635b30bd572c604ddd",
+      "git_blob": "c2adeab5b18938347f99a5fba6e5feff0350bde5"
+    },
+    {
+      "path": "optiguide/upstream/what-if/download.py",
+      "url": "https://raw.githubusercontent.com/microsoft/OptiGuide/3da334a48c68af9f82035d6dece9e952a46626a9/what-if/download.py",
+      "bytes": 6176,
+      "sha256": "a000d3f3383800c6acc0473990b841e929a75c4b39a841a5e93d65bead0abf24",
+      "git_blob": "9bfc3426cae6f3c837d051a289f34b983f8d1f16"
+    },
+    {
+      "path": "optiguide/upstream/what-if/optiguide/__init__.py",
+      "url": "https://raw.githubusercontent.com/microsoft/OptiGuide/3da334a48c68af9f82035d6dece9e952a46626a9/what-if/optiguide/__init__.py",
+      "bytes": 71,
+      "sha256": "6b59f436d29546983293d8cc1461b5e004662f2efaba56f8a46a005237c39214",
+      "git_blob": "0fd1db9e9f95407ade5ed882b513d006543bfb8d"
+    },
+    {
+      "path": "optiguide/upstream/what-if/optiguide/optiguide.py",
+      "url": "https://raw.githubusercontent.com/microsoft/OptiGuide/3da334a48c68af9f82035d6dece9e952a46626a9/what-if/optiguide/optiguide.py",
+      "bytes": 13261,
+      "sha256": "0a1eb1d3779add6c885768d24d72064e279ea7f853853b56457d4edabd4b9115",
+      "git_blob": "13fe2e63946733f831a21128152f6a1a77849b8c"
+    },
+    {
+      "path": "optiguide/upstream/what-if/optiguide/version.py",
+      "url": "https://raw.githubusercontent.com/microsoft/OptiGuide/3da334a48c68af9f82035d6dece9e952a46626a9/what-if/optiguide/version.py",
+      "bytes": 22,
+      "sha256": "e0664a8b5de50d30f6e5806419a9216721106564c447f39640c34fa07fd43367",
+      "git_blob": "27fdca497c37a411ce6797129774810e4f937b5b"
+    },
+    {
+      "path": "orlm_reference/upstream/LICENSE",
+      "url": "https://raw.githubusercontent.com/Cardinal-Operations/ORLM/33bc47d0a1d1710d24ab839118bdf4cb89b9e31b/LICENSE",
+      "bytes": 11396,
+      "sha256": "df825c8e037af50d35015f3dc941f6565a7c28c3bbd8d4b85e5da4b494612024",
+      "git_blob": "f723680d9880aa77cdb663dd1f19e0df32148629"
+    },
+    {
+      "path": "orlm_reference/upstream/README.md",
+      "url": "https://raw.githubusercontent.com/Cardinal-Operations/ORLM/33bc47d0a1d1710d24ab839118bdf4cb89b9e31b/README.md",
+      "bytes": 9870,
+      "sha256": "198c3c798fc0c4c87db38b594fdb44116743ee3591451ddda281b24823d70f92",
+      "git_blob": "07966d72dd2deac205b400b7f9aa81e1c30fb60e"
+    },
+    {
+      "path": "orlm_reference/upstream/eval/execute.py",
+      "url": "https://raw.githubusercontent.com/Cardinal-Operations/ORLM/33bc47d0a1d1710d24ab839118bdf4cb89b9e31b/eval/execute.py",
+      "bytes": 12596,
+      "sha256": "296e41d0d1a55578219a76f13375e46931b7651e5fc6e9391f7e5c03e0376c4e",
+      "git_blob": "d9b42dcb1a18155e488f4b2b87cd4e30c442eb30"
+    },
+    {
+      "path": "orlm_reference/upstream/eval/generate.py",
+      "url": "https://raw.githubusercontent.com/Cardinal-Operations/ORLM/33bc47d0a1d1710d24ab839118bdf4cb89b9e31b/eval/generate.py",
+      "bytes": 4524,
+      "sha256": "e80c382292142984c42d313ee28b7347f7dca8ed82e5940f37dae4f50b3e0005",
+      "git_blob": "db0f3dae9b2908b596a05832a17134ce61af6e9a"
+    },
+    {
+      "path": "orlm_reference/upstream/requirements.txt",
+      "url": "https://raw.githubusercontent.com/Cardinal-Operations/ORLM/33bc47d0a1d1710d24ab839118bdf4cb89b9e31b/requirements.txt",
+      "bytes": 270,
+      "sha256": "97f2512625fda94cd4ad2f8844e618387038c97c71f695ce063b8d45c8102185",
+      "git_blob": "db20ebe5ada831d2bdc2167b2561098531d8eae9"
+    },
+    {
+      "path": "orlm_reference/upstream/scripts/eval.all.sh",
+      "url": "https://raw.githubusercontent.com/Cardinal-Operations/ORLM/33bc47d0a1d1710d24ab839118bdf4cb89b9e31b/scripts/eval.all.sh",
+      "bytes": 542,
+      "sha256": "16e094d4505658ccf0fdb40a1b5f097bfc38fefec72dd16482f07c71cd4d4cf4",
+      "git_blob": "7e6184ca01d299d5dfd6f8f639dd546c2116a608"
+    },
+    {
+      "path": "industryor/upstream/IndustryOR.json",
+      "url": "https://huggingface.co/datasets/CardinalOperations/IndustryOR/resolve/b00811923f167cdf4ae1677c33cd61d4eea78f48/IndustryOR.json",
+      "bytes": 117616,
+      "sha256": "5b889e49d9aa64ae5b368bc80a05ee71a1daf20d126f54efc6207c98f9095f36",
+      "git_blob": null
+    },
+    {
+      "path": "industryor/upstream/README.md",
+      "url": "https://huggingface.co/datasets/CardinalOperations/IndustryOR/resolve/b00811923f167cdf4ae1677c33cd61d4eea78f48/README.md",
+      "bytes": 759,
+      "sha256": "25e60fe1aea6a853a08627ab3d96e08c90d4bfb33cbf2889e9b922271048c5c5",
+      "git_blob": null
+    }
+  ],
+  "derived_indexes": [
+    {
+      "path": "industryor/evaluation_inputs.jsonl",
+      "sha256": "ab5faaf09007819eb4e2edef2233d14b1c3a87f46e49bf4ac11ab0670f568df1",
+      "bytes": 114155
+    },
+    {
+      "path": "industryor/references_DO_NOT_PROMPT.jsonl",
+      "sha256": "a0e0ce561be680218617359671865b0bf417704d0ce9faf79d854c9700fc7d30",
+      "bytes": 5151
+    },
+    {
+      "path": "optiguide/evaluation_inputs.jsonl",
+      "sha256": "dbbfaa86c359b9c7f9239e9164c1e4aa4f6da8aef8d0dab48d55f909cdedb63b",
+      "bytes": 499699
+    },
+    {
+      "path": "optiguide/references_DO_NOT_PROMPT.jsonl",
+      "sha256": "2f7d8e6d6332f2111138347ae5f1f2f54d441817f1dd6da573e0534f9ce5dd01",
+      "bytes": 295803
+    }
+  ],
+  "optiguide": {
+    "applications": {
+      "coffee": {
+        "questions": 273,
+        "macro_families": 7,
+        "missing_type_labels": 0
+      },
+      "diet": {
+        "questions": 238,
+        "macro_families": 4,
+        "missing_type_labels": 0
+      },
+      "facility": {
+        "questions": 165,
+        "macro_families": 4,
+        "missing_type_labels": 0
+      },
+      "netflow": {
+        "questions": 202,
+        "macro_families": 5,
+        "missing_type_labels": 0
+      },
+      "tsp": {
+        "questions": 292,
+        "macro_families": 6,
+        "missing_type_labels": 292
+      },
+      "workforce1": {
+        "questions": 249,
+        "macro_families": 7,
+        "missing_type_labels": 0
+      }
+    },
+    "questions": 1419,
+    "families": 33,
+    "answer_results_missing": 0
+  },
+  "industryor": {
+    "questions": 100,
+    "difficulty": {
+      "Medium": 41,
+      "Hard": 20,
+      "Easy": 39
+    }
+  },
+  "evaluation_executed": false,
+  "terms": {
+    "optiguide": "MIT plus upstream evaluation-only/no-training prohibition; preserve README.",
+    "industryor": "CC-BY-NC-4.0 (dataset), ORLM reference code Apache-2.0."
+  }
+}

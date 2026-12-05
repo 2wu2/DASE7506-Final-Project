@@ -1,0 +1,43 @@
+{
+  "kind": "archived_output_verification_not_fresh_inference",
+  "source_hashes": {
+    "experiment/coffee_run_v3.py": "71d476b13fa822d41db6fe845d3bf94a8a7915995f9991381fdce123a9213211",
+    "experiment/coffee_interface_v3.py": "36b13d0198e733d3a41a886721e573e130f2acbe3a539513e57ffd2d45a83a18",
+    "experiment/coffee_report_v3.py": "9ca0e2a7ce1211e7895e5302f9d1c0f025b4e24082b39b0b2042626d8101949c",
+    "experiment/coffee_protocol_v3.py": "57dad26c3f8f2124bd61baa714580185ddfc5b42737b6fc960c9166f8bd545c2",
+    "experiment/batch_inference.py": "692658ff4f8112206269705bb36d03f93d0686b24e8a1bc0c720eaaa411c32ec"
+  },
+  "runs": {
+    "structured_base": {
+      "n": 273,
+      "first_correct": 219,
+      "final_correct": 229,
+      "raw_sha256": "6299f92bc593e820ea88f35709e14f49fb9ebe0df1cbf61caa732a52fdaa3c4d"
+    },
+    "structured_round3": {
+      "n": 273,
+      "first_correct": 229,
+      "final_correct": 231,
+      "raw_sha256": "f088769c946d402329fd7728c33b5a7f6bc035330c82d9b30d6e47782ff2815f"
+    },
+    "ported_optiguide_restricted_base": {
+      "n": 273,
+      "first_correct": 109,
+      "final_correct": 168,
+      "raw_sha256": "9f2d59fc237d6d6a7308713ef33be9219b314a813d5c3034cc2395b68d15ff9f"
+    },
+    "ported_optiguide_restricted_round3": {
+      "n": 273,
+      "first_correct": 140,
+      "final_correct": 173,
+      "raw_sha256": "0da385b3b94c3d9222a0e09f216feb036f2f2bacc3763a7cd349fb847bc6fec1"
+    }
+  },
+  "new_llm_calls": 0,
+  "new_training": false,
+  "independent_resolving": true,
+  "created_utc": "2026-12-04T17:50:32.309939+00:00",
+  "independent_unique_outputs": 787,
+  "mismatches": [],
+  "verified": true
+}

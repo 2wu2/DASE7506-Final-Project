@@ -1,0 +1,287 @@
+Independent coffee execution 100/643
+Independent coffee execution 200/643
+Independent coffee execution 300/643
+Independent coffee execution 400/643
+Independent coffee execution 500/643
+Independent coffee execution 600/643
+Hash seed 1: 227 normalized Python snippets
+Hash seed 2: 227 normalized Python snippets
+Hash seed 3: 227 normalized Python snippets
+Hash seed 0: 227 normalized Python snippets
+Hash seed 4: 227 normalized Python snippets
+Hash seed 5: 227 normalized Python snippets
+Hash seed 6: 227 normalized Python snippets
+Hash seed 7: 227 normalized Python snippets
+{
+  "summary": [
+    {
+      "model": "base",
+      "archived_final_correct": 168,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fixed_output_final_correct_by_seed": [
+        168,
+        168,
+        168,
+        168,
+        168,
+        168,
+        168,
+        168
+      ],
+      "fixed_output_executable_by_seed": [
+        240,
+        240,
+        240,
+        240,
+        240,
+        240,
+        240,
+        240
+      ],
+      "observed_accuracy_count_range": [
+        168,
+        168
+      ]
+    },
+    {
+      "model": "round3",
+      "archived_final_correct": 173,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fixed_output_final_correct_by_seed": [
+        173,
+        173,
+        173,
+        173,
+        173,
+        173,
+        173,
+        173
+      ],
+      "fixed_output_executable_by_seed": [
+        235,
+        235,
+        235,
+        235,
+        235,
+        235,
+        235,
+        235
+      ],
+      "observed_accuracy_count_range": [
+        173,
+        173
+      ]
+    },
+    {
+      "model": "ordinary",
+      "archived_final_correct": 167,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fixed_output_final_correct_by_seed": [
+        167,
+        167,
+        167,
+        167,
+        167,
+        167,
+        167,
+        167
+      ],
+      "fixed_output_executable_by_seed": [
+        237,
+        237,
+        237,
+        237,
+        237,
+        237,
+        237,
+        237
+      ],
+      "observed_accuracy_count_range": [
+        167,
+        167
+      ]
+    },
+    {
+      "model": "paired",
+      "archived_final_correct": 162,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fixed_output_final_correct_by_seed": [
+        162,
+        162,
+        162,
+        162,
+        162,
+        162,
+        162,
+        162
+      ],
+      "fixed_output_executable_by_seed": [
+        234,
+        234,
+        234,
+        234,
+        234,
+        234,
+        234,
+        234
+      ],
+      "observed_accuracy_count_range": [
+        162,
+        162
+      ]
+    }
+  ],
+  "variable_attempts": 14,
+  "numeric_only_strict_mismatches": 4,
+  "blocking": 0
+}
+{
+  "wording": [
+    {
+      "model": "base",
+      "style": "canonical",
+      "final_correct": 96,
+      "pairs_correct": 46
+    },
+    {
+      "model": "round3",
+      "style": "canonical",
+      "final_correct": 105,
+      "pairs_correct": 45
+    },
+    {
+      "model": "ordinary",
+      "style": "canonical",
+      "final_correct": 110,
+      "pairs_correct": 50
+    },
+    {
+      "model": "paired",
+      "style": "canonical",
+      "final_correct": 110,
+      "pairs_correct": 50
+    },
+    {
+      "model": "base",
+      "style": "paraphrase",
+      "final_correct": 101,
+      "pairs_correct": 42
+    },
+    {
+      "model": "round3",
+      "style": "paraphrase",
+      "final_correct": 95,
+      "pairs_correct": 37
+    },
+    {
+      "model": "ordinary",
+      "style": "paraphrase",
+      "final_correct": 106,
+      "pairs_correct": 48
+    },
+    {
+      "model": "paired",
+      "style": "paraphrase",
+      "final_correct": 108,
+      "pairs_correct": 50
+    }
+  ],
+  "coffee": [
+    {
+      "model": "base",
+      "method": "structured",
+      "final_correct": 229,
+      "final_executable": 273
+    },
+    {
+      "model": "base",
+      "method": "ported_optiguide_restricted",
+      "final_correct": 168,
+      "final_executable": 240
+    },
+    {
+      "model": "round3",
+      "method": "structured",
+      "final_correct": 231,
+      "final_executable": 272
+    },
+    {
+      "model": "round3",
+      "method": "ported_optiguide_restricted",
+      "final_correct": 173,
+      "final_executable": 235
+    },
+    {
+      "model": "ordinary",
+      "method": "structured",
+      "final_correct": 222,
+      "final_executable": 271
+    },
+    {
+      "model": "ordinary",
+      "method": "ported_optiguide_restricted",
+      "final_correct": 167,
+      "final_executable": 237
+    },
+    {
+      "model": "paired",
+      "method": "structured",
+      "final_correct": 226,
+      "final_executable": 272
+    },
+    {
+      "model": "paired",
+      "method": "ported_optiguide_restricted",
+      "final_correct": 162,
+      "final_executable": 234
+    }
+  ],
+  "verification": {
+    "verified": true,
+    "wording_attempts_rescored": 1083,
+    "cached_coffee_answers_rescored": 2184,
+    "fresh_coffee_independently_reexecuted": true,
+    "new_llm_calls": 0,
+    "source_data_and_weight_hashes_verified": true,
+    "unique_coffee_outputs": 643,
+    "exact_numeric_replay": false,
+    "numeric_variations_reviewed": 4,
+    "hash_seed_final_scores_stable_for_tested_seeds": true
+  }
+}

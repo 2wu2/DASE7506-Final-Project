@@ -1,0 +1,61 @@
+{
+  "completed": 6,
+  "expected": 6,
+  "complete": true,
+  "first_pass": {
+    "n": 6,
+    "update_accuracy": 1.0,
+    "format_valid_rate": 1.0,
+    "status_accuracy": 1.0,
+    "reference_plan_feasible_rate": 1.0,
+    "plan_metric_n": 4,
+    "conditional_mean_relative_cost_gap": 0.0,
+    "cost_gap_n": 4,
+    "by_kind": {
+      "ambiguous": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "capacity": {
+        "n": 2,
+        "accuracy": 1.0
+      },
+      "delay": {
+        "n": 2,
+        "accuracy": 1.0
+      },
+      "irrelevant": {
+        "n": 1,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "final": {
+    "n": 6,
+    "update_accuracy": 1.0,
+    "format_valid_rate": 1.0,
+    "status_accuracy": 1.0,
+    "reference_plan_feasible_rate": 1.0,
+    "plan_metric_n": 4,
+    "conditional_mean_relative_cost_gap": 0.0,
+    "cost_gap_n": 4,
+    "by_kind": {
+      "ambiguous": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "capacity": {
+        "n": 2,
+        "accuracy": 1.0
+      },
+      "delay": {
+        "n": 2,
+        "accuracy": 1.0
+      },
+      "irrelevant": {
+        "n": 1,
+        "accuracy": 1.0
+      }
+    }
+  }
+}

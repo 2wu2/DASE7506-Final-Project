@@ -1,0 +1,25 @@
+{
+  "created_utc": "2026-12-04T15:51:13.368093+00:00",
+  "kind": "post_hoc_raw_output_rescoring_sensitivity_analysis",
+  "raw_source_sha256": {
+    "results\\external_coffee_v1\\structured_base\\predictions.jsonl": "80b3b4c020b21c80e8a8f1d30f0ce70f34bed16be914402c6d91b2beb7652f6d",
+    "results\\external_coffee_v1\\structured_round3\\predictions.jsonl": "b3c39f867f3af3f73ec1c4862d1bdac23f3ff5462adf1e6f33873f89ed90752d",
+    "results\\external_coffee_v1\\ported_optiguide_restricted_base\\predictions.jsonl": "e9d607e7ae87f47d390afc6ab666e1a3badc65c9a9d0064db99cb48e2b464346",
+    "results\\external_coffee_v1\\ported_optiguide_restricted_round3\\predictions.jsonl": "732d161ebd34a6139218b1daeebf8787752ec21e4c54a63ce402f0d441e9a8bf"
+  },
+  "n_questions_per_run": 273,
+  "n_runs": 4,
+  "unique_approved_raw_outputs": 799,
+  "executor_source_sha256": "6202e4abd01c91efe604a51a91c9b74c2080f1cb9fe7a6e6f3d487403389ff6e",
+  "rules": [
+    "Accept canonical wrapper, bare operation, singleton list or singleton operations object.",
+    "Expand += -= *= /= on known data dictionary entries; preserve operands and values.",
+    "Extract exactly one complete Python block from Markdown; reject multiple/incomplete blocks.",
+    "Do not repair invalid syntax, delete solve/print statements, or relax v1 execution allowlist.",
+    "Retain original safeguard approvals and original repair texts.",
+    "Earliest-executable policy stops on executable output, never chooses using reference correctness."
+  ],
+  "new_llm_calls": 0,
+  "new_training": false,
+  "limitation": "Post-hoc rules motivated by observed format failures. Old repair trajectories do not represent a new end-to-end evaluation."
+}

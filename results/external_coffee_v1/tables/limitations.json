@@ -1,0 +1,7 @@
+{
+  "original_optiguide_reproduction": false,
+  "ported_baseline": "Official writer/safeguard/debug prompts, local model driver, restricted Python expressions and HiGHS; no AutoGen and no interpretation stage.",
+  "metric": "Published numerical objective/status match, not full semantic model equivalence.",
+  "sample_dependence": "273 question variants from seven macro families, not 273 independent applications.",
+  "training": "External material used only for evaluation."
+}

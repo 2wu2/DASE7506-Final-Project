@@ -1,0 +1,8 @@
+{
+  "verified": true,
+  "event_attempts_reexecuted": 607,
+  "official_answers_rescored": 3026,
+  "new_llm_calls": 0,
+  "source_hashes_verified": true,
+  "original_reference_labels_preserved": true
+}

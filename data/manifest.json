@@ -1,0 +1,26 @@
+{
+  "seed": 7506,
+  "design": "synthetic_v1",
+  "files": {
+    "pilot": {
+      "tasks": 30,
+      "sha256": "5b5b1e4edc9df1051f433623ef20f15b1dfe46fc9178f7f3713620dffc2cf4cb"
+    },
+    "train": {
+      "tasks": 600,
+      "sha256": "014faf99391f3e9cd2eaf587f62253ef4b7aed3f25f15a19eb31c90c5ee46096"
+    },
+    "validation": {
+      "tasks": 60,
+      "sha256": "b66a4e108d4bff0d9d3c96c8cd64a5ba9a730f662435f5923c249d45b49b4b11"
+    },
+    "test": {
+      "tasks": 120,
+      "sha256": "4979d785cf6606c214b67c6f5f2141c5a808513f79f0ca9d33c3c0f2427ca8eb"
+    },
+    "ood": {
+      "tasks": 60,
+      "sha256": "f2a69747e0eaa9816e33828ff37005fe5ab266e8241fc42c1648e0ac32c112d8"
+    }
+  }
+}

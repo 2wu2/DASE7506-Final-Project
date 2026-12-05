@@ -1,0 +1,8 @@
+{
+  "n": 14,
+  "sha256": "4be1caee51111406877e5ac24346de9a464e176cd242554ff08369f24ddeafec",
+  "purpose": "post-audit authored protocol calibration, not external test",
+  "source": "authored notices on the published coffee model; expected values from reference solver",
+  "training_used": false,
+  "external_question_text_copied": false
+}

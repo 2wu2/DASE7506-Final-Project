@@ -1,0 +1,84 @@
+{
+  "created_utc": "2026-12-04T18:49:20.539538+00:00",
+  "kind": "same_event_study_ORQA_validation_parser_fix",
+  "models": [
+    "base",
+    "round3"
+  ],
+  "no_training": true,
+  "adapter_sha256": "c6962eb07db5f00bf5777a54db048a1168c128fbff0e3fe00914eb9ef9572ee9",
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+    "packages": {
+      "torch": "2.8.0+cu128",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "bitsandbytes": "0.48.2",
+      "accelerate": "1.10.1",
+      "scipy": "1.16.3",
+      "numpy": "2.3.4"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "memory_bytes": 33670758400
+  },
+  "event_dataset_sha256": {
+    "dev": "c6c9a6bca78aa4967e8f5dff22b90cb2a47492e6f6d502788b294cd1be0730bf",
+    "test": "39702ce49c93dc1ebc37dad32d7093ba859de735f2de060c656e1992a053f068"
+  },
+  "orqa_dataset_sha256": {
+    "validation": "2544982e15d5ff51f465bd54bc86bb33921face82d7d11ebe70d1de10f664147",
+    "test": "33f14c2325c2ce3cd2c87625931720c01ad598ec0d7a52f4f3fbc867c00291bf"
+  },
+  "orqa_revision": "793beee5d9bd8083a1c5eb6fc567ed088801e5fe",
+  "event_methods": [
+    "direct",
+    "calculator"
+  ],
+  "batch_size": 8,
+  "event_max_new_tokens": 384,
+  "event_max_repairs": 1,
+  "orqa_max_new_tokens": 16,
+  "orqa_retries": 0,
+  "gate": {
+    "event_final_format_valid_min": 0.9,
+    "orqa_validation_parse_valid_min": 0.9
+  },
+  "rules": [
+    "No test-score-based changes",
+    "No hidden answers in prompts or tool feedback",
+    "All failures retained"
+  ],
+  "source_sha256": {
+    "experiment/event_tool.py": "cddae9df6c9609bf0aa02adbc974f3d62f79838659bd170b919c28ff6c7d9b3d",
+    "experiment/orqa.py": "92da185eae2a684c5c9777f0a89aeec48e81bfbb1a6ba6e5a1f88c3266b88ee2",
+    "experiment/optimization_v2_run.py": "5bd4056e6da4b53a696dffe49e8abb0e6a801da622dabc3cb9384c8292306c78",
+    "OPTIMIZATION_V2_PROTOCOL.md": "d008b53fcfe0c0f9b7bb7fe70dd53033afece12f27a3de17c0cc55bc545f4cfb",
+    "experiment/data.py": "679e12a56910650cf0a5152cca3b4e4f55e1ca53f0e19108ca389ecbf5fbb313",
+    "experiment/evaluation.py": "037cdfa74140d77791d3cdfcf84f5f97c7d88c4d7550efd4eef45ac2e6e483aa",
+    "experiment/prompts.py": "a78e90a1aa6fd3b913a18e200455bedc3cb4c6a7c5a9c351a163972312378a72",
+    "experiment/batch_inference.py": "692658ff4f8112206269705bb36d03f93d0686b24e8a1bc0c720eaaa411c32ec",
+    "experiment/orqa_v2.py": "282155aebdf51a0189971d4591235da87f540766334c9faacd2014cba94ce202",
+    "experiment/optimization_v3_run.py": "891a2491147717da676b07453288055fc604e01de1c54a45905eaa721c8dc5ce",
+    "OPTIMIZATION_V3_PROTOCOL.md": "e083e2527a31228bbac73e5a61d255ada7e155a5af8e2ad0dab9a140b9468e59",
+    "experiment/model.py": "5b2e207d22ffeaba24290eb118b92873e07be1c40468e31d1c5859a7412ae488",
+    "configs/strong_prompt.json": "cf1947fb7259d7cea282deaf52ba729ba3e4be53766420eca87b31fba588288d"
+  },
+  "reused_unchanged_event_files_sha256": {
+    "results/optimization_v2/event_dev_base_direct/first_outputs.jsonl": "99a9b807c696281bf9c78e111414f59f9469651b0af19771d47e042b227937c6",
+    "results/optimization_v2/event_dev_base_direct/predictions.jsonl": "9659907599f5ad7658055060771b84a563fbd30ee104a400c9eeb2edc2282b94",
+    "results/optimization_v2/event_dev_base_direct/summary.json": "28f0d5e39ceea37657424f8bee4b7ef3c28b88dacd1c31c5c65f0762a64e6bac",
+    "results/optimization_v2/event_dev_base_calculator/first_outputs.jsonl": "af41884ca2aa034037afa2a7c6415017a8e2fdf661b1c1ace2db77d018905834",
+    "results/optimization_v2/event_dev_base_calculator/predictions.jsonl": "af41884ca2aa034037afa2a7c6415017a8e2fdf661b1c1ace2db77d018905834",
+    "results/optimization_v2/event_dev_base_calculator/summary.json": "90684acc3eb1cc054d8aa26c44c0764e88e7db6f53128284de14bbb4619e09a2",
+    "results/optimization_v2/event_test_base_direct/first_outputs.jsonl": "ee9b6da156135449a65fc90a544c14ea0ad966d504c8e0f35498fc0d1fd3bdef",
+    "results/optimization_v2/event_test_base_direct/predictions.jsonl": "01c2c5ec140957f5b59f003427f9c041f07504ecb3cd5b5183eda9bd8ecb7839",
+    "results/optimization_v2/event_test_base_direct/summary.json": "75373f04ca69e4ea4743928ba21a0527ff9d5b3bf24059504b2ca3539bf38c4a",
+    "results/optimization_v2/event_test_base_calculator/first_outputs.jsonl": "18f10356b294435b5da25ea6d7002ab618c9bd29be6fd092e47a50a29f7f34dd",
+    "results/optimization_v2/event_test_base_calculator/predictions.jsonl": "18f10356b294435b5da25ea6d7002ab618c9bd29be6fd092e47a50a29f7f34dd",
+    "results/optimization_v2/event_test_base_calculator/summary.json": "643ac9f45e6c8696b63df109d55035408334fecec6f138b31b84586e6be28cf2"
+  },
+  "orqa_parser_change": "Accept explicit leading option letter followed by dot and option text; no target lookup.",
+  "official_test_previously_run": false
+}

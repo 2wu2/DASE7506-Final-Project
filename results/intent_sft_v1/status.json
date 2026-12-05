@@ -1,0 +1,21 @@
+{
+  "state": "completed",
+  "completed_stages": [
+    "training_smoke",
+    "train_ordinary",
+    "train_paired",
+    "dev_base",
+    "dev_round3",
+    "dev_ordinary",
+    "dev_paired",
+    "dev_selection",
+    "test_base",
+    "test_round3",
+    "test_ordinary",
+    "test_paired"
+  ],
+  "total_stages": 12,
+  "stage": "all_results_and_weights_saved",
+  "log": "results/intent_sft_v1/test_paired.log",
+  "updated_utc": "2026-12-04T19:40:29.081311+00:00"
+}

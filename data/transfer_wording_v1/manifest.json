@@ -1,0 +1,15 @@
+{
+  "seed": 75062050,
+  "n_per_wording": 120,
+  "semantic_pairs": 60,
+  "sha256": {
+    "canonical": "589e78c61681bb678da3bbd8a8974cd3ddde2fbe6060c0521563e5294d9bf605",
+    "paraphrase": "67b94afdc957d6eb93015acfb7e111426e8e2ea17a2a054e4a9e91e57c5e5c55"
+  },
+  "variants_per_stratum": 3,
+  "fresh_initial_instances": true,
+  "same_reference_per_wording_pair": true,
+  "kind": "authored paired wording-transfer audit, not official or industrial benchmark",
+  "designed_after_historical_error_analysis": true,
+  "no_tuning_or_training_on_this_data": true
+}

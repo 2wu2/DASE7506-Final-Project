@@ -1,0 +1,15 @@
+{
+  "n": {
+    "ordinary": 600,
+    "paired": 600,
+    "dev": 60,
+    "test": 120
+  },
+  "prior_unique_inputs": 1746,
+  "exact_input_overlap": 0,
+  "split_family_overlap": 0,
+  "train_contexts": {
+    "ordinary": 600,
+    "paired": 300
+  }
+}

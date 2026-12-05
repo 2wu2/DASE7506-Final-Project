@@ -1,0 +1,394 @@
+{
+  "verification": {
+    "verified": true,
+    "new_llm_calls": 0,
+    "raw_attempts_rescored": 1372,
+    "shared_first_outputs_verified": true
+  },
+  "test_results": [
+    {
+      "run": "test_base_direct_no_feedback",
+      "split": "test",
+      "model": "base",
+      "style": "direct",
+      "feedback_enabled": false,
+      "n": 120,
+      "correct": 87,
+      "accuracy": 0.725,
+      "patch_correct_but_record_invalid": 0,
+      "record_check_valid_rate": 0.925,
+      "llm_calls": 120,
+      "output_tokens": 9438,
+      "generation_seconds": 59.05378001299687,
+      "max_token_outputs": 0,
+      "repaired_wrong_to_correct": 0,
+      "damaged_correct_to_wrong": 0,
+      "reference_plan_feasible_rate": 0.77,
+      "plan_metric_n": 100,
+      "cost_gap_n": 77,
+      "conditional_mean_relative_cost_gap": 0.0018475206036130697,
+      "by_stratum": {
+        "combined": {
+          "n": 20,
+          "correct": 15
+        },
+        "delay": {
+          "n": 20,
+          "correct": 17
+        },
+        "reduce": {
+          "n": 20,
+          "correct": 14
+        },
+        "retain": {
+          "n": 20,
+          "correct": 15
+        },
+        "status": {
+          "n": 20,
+          "correct": 20
+        },
+        "varying": {
+          "n": 20,
+          "correct": 6
+        }
+      }
+    },
+    {
+      "run": "test_base_direct_feedback",
+      "split": "test",
+      "model": "base",
+      "style": "direct",
+      "feedback_enabled": true,
+      "n": 120,
+      "correct": 87,
+      "accuracy": 0.725,
+      "patch_correct_but_record_invalid": 0,
+      "record_check_valid_rate": 0.9916666666666667,
+      "llm_calls": 129,
+      "output_tokens": 9778,
+      "generation_seconds": 63.91753506998066,
+      "max_token_outputs": 0,
+      "repaired_wrong_to_correct": 0,
+      "damaged_correct_to_wrong": 0,
+      "reference_plan_feasible_rate": 0.77,
+      "plan_metric_n": 100,
+      "cost_gap_n": 77,
+      "conditional_mean_relative_cost_gap": 0.0018475206036130697,
+      "by_stratum": {
+        "combined": {
+          "n": 20,
+          "correct": 15
+        },
+        "delay": {
+          "n": 20,
+          "correct": 17
+        },
+        "reduce": {
+          "n": 20,
+          "correct": 14
+        },
+        "retain": {
+          "n": 20,
+          "correct": 15
+        },
+        "status": {
+          "n": 20,
+          "correct": 20
+        },
+        "varying": {
+          "n": 20,
+          "correct": 6
+        }
+      }
+    },
+    {
+      "run": "test_base_records_no_feedback",
+      "split": "test",
+      "model": "base",
+      "style": "records",
+      "feedback_enabled": false,
+      "n": 120,
+      "correct": 50,
+      "accuracy": 0.4166666666666667,
+      "patch_correct_but_record_invalid": 27,
+      "record_check_valid_rate": 0.2,
+      "llm_calls": 120,
+      "output_tokens": 34672,
+      "generation_seconds": 194.36530521302484,
+      "max_token_outputs": 0,
+      "repaired_wrong_to_correct": 0,
+      "damaged_correct_to_wrong": 0,
+      "reference_plan_feasible_rate": 0.4,
+      "plan_metric_n": 100,
+      "cost_gap_n": 40,
+      "conditional_mean_relative_cost_gap": 0.00014188422247446084,
+      "by_stratum": {
+        "combined": {
+          "n": 20,
+          "correct": 1
+        },
+        "delay": {
+          "n": 20,
+          "correct": 0
+        },
+        "reduce": {
+          "n": 20,
+          "correct": 12
+        },
+        "retain": {
+          "n": 20,
+          "correct": 12
+        },
+        "status": {
+          "n": 20,
+          "correct": 20
+        },
+        "varying": {
+          "n": 20,
+          "correct": 5
+        }
+      }
+    },
+    {
+      "run": "test_base_records_feedback",
+      "split": "test",
+      "model": "base",
+      "style": "records",
+      "feedback_enabled": true,
+      "n": 120,
+      "correct": 51,
+      "accuracy": 0.425,
+      "patch_correct_but_record_invalid": 27,
+      "record_check_valid_rate": 0.20833333333333334,
+      "llm_calls": 216,
+      "output_tokens": 55763,
+      "generation_seconds": 349.77890863013454,
+      "max_token_outputs": 0,
+      "repaired_wrong_to_correct": 1,
+      "damaged_correct_to_wrong": 0,
+      "reference_plan_feasible_rate": 0.41,
+      "plan_metric_n": 100,
+      "cost_gap_n": 41,
+      "conditional_mean_relative_cost_gap": 0.00013842363168240082,
+      "by_stratum": {
+        "combined": {
+          "n": 20,
+          "correct": 1
+        },
+        "delay": {
+          "n": 20,
+          "correct": 0
+        },
+        "reduce": {
+          "n": 20,
+          "correct": 12
+        },
+        "retain": {
+          "n": 20,
+          "correct": 12
+        },
+        "status": {
+          "n": 20,
+          "correct": 20
+        },
+        "varying": {
+          "n": 20,
+          "correct": 6
+        }
+      }
+    },
+    {
+      "run": "test_round3_direct_no_feedback",
+      "split": "test",
+      "model": "round3",
+      "style": "direct",
+      "feedback_enabled": false,
+      "n": 120,
+      "correct": 94,
+      "accuracy": 0.7833333333333333,
+      "patch_correct_but_record_invalid": 0,
+      "record_check_valid_rate": 0.975,
+      "llm_calls": 120,
+      "output_tokens": 4732,
+      "generation_seconds": 36.41061890416313,
+      "max_token_outputs": 0,
+      "repaired_wrong_to_correct": 0,
+      "damaged_correct_to_wrong": 0,
+      "reference_plan_feasible_rate": 0.85,
+      "plan_metric_n": 100,
+      "cost_gap_n": 85,
+      "conditional_mean_relative_cost_gap": 0.00018510900863842042,
+      "by_stratum": {
+        "combined": {
+          "n": 20,
+          "correct": 16
+        },
+        "delay": {
+          "n": 20,
+          "correct": 17
+        },
+        "reduce": {
+          "n": 20,
+          "correct": 17
+        },
+        "retain": {
+          "n": 20,
+          "correct": 18
+        },
+        "status": {
+          "n": 20,
+          "correct": 20
+        },
+        "varying": {
+          "n": 20,
+          "correct": 6
+        }
+      }
+    },
+    {
+      "run": "test_round3_direct_feedback",
+      "split": "test",
+      "model": "round3",
+      "style": "direct",
+      "feedback_enabled": true,
+      "n": 120,
+      "correct": 94,
+      "accuracy": 0.7833333333333333,
+      "patch_correct_but_record_invalid": 0,
+      "record_check_valid_rate": 1.0,
+      "llm_calls": 123,
+      "output_tokens": 4858,
+      "generation_seconds": 38.36749870912172,
+      "max_token_outputs": 0,
+      "repaired_wrong_to_correct": 0,
+      "damaged_correct_to_wrong": 0,
+      "reference_plan_feasible_rate": 0.85,
+      "plan_metric_n": 100,
+      "cost_gap_n": 85,
+      "conditional_mean_relative_cost_gap": 0.00018510900863842042,
+      "by_stratum": {
+        "combined": {
+          "n": 20,
+          "correct": 16
+        },
+        "delay": {
+          "n": 20,
+          "correct": 17
+        },
+        "reduce": {
+          "n": 20,
+          "correct": 17
+        },
+        "retain": {
+          "n": 20,
+          "correct": 18
+        },
+        "status": {
+          "n": 20,
+          "correct": 20
+        },
+        "varying": {
+          "n": 20,
+          "correct": 6
+        }
+      }
+    },
+    {
+      "run": "test_round3_records_no_feedback",
+      "split": "test",
+      "model": "round3",
+      "style": "records",
+      "feedback_enabled": false,
+      "n": 120,
+      "correct": 40,
+      "accuracy": 0.3333333333333333,
+      "patch_correct_but_record_invalid": 1,
+      "record_check_valid_rate": 0.35,
+      "llm_calls": 120,
+      "output_tokens": 12191,
+      "generation_seconds": 127.42393052834086,
+      "max_token_outputs": 0,
+      "repaired_wrong_to_correct": 0,
+      "damaged_correct_to_wrong": 0,
+      "reference_plan_feasible_rate": 0.32,
+      "plan_metric_n": 100,
+      "cost_gap_n": 32,
+      "conditional_mean_relative_cost_gap": 0.0,
+      "by_stratum": {
+        "combined": {
+          "n": 20,
+          "correct": 0
+        },
+        "delay": {
+          "n": 20,
+          "correct": 0
+        },
+        "reduce": {
+          "n": 20,
+          "correct": 7
+        },
+        "retain": {
+          "n": 20,
+          "correct": 7
+        },
+        "status": {
+          "n": 20,
+          "correct": 20
+        },
+        "varying": {
+          "n": 20,
+          "correct": 6
+        }
+      }
+    },
+    {
+      "run": "test_round3_records_feedback",
+      "split": "test",
+      "model": "round3",
+      "style": "records",
+      "feedback_enabled": true,
+      "n": 120,
+      "correct": 73,
+      "accuracy": 0.6083333333333333,
+      "patch_correct_but_record_invalid": 30,
+      "record_check_valid_rate": 0.38333333333333336,
+      "llm_calls": 198,
+      "output_tokens": 23182,
+      "generation_seconds": 233.08098753041122,
+      "max_token_outputs": 0,
+      "repaired_wrong_to_correct": 33,
+      "damaged_correct_to_wrong": 0,
+      "reference_plan_feasible_rate": 0.61,
+      "plan_metric_n": 100,
+      "cost_gap_n": 61,
+      "conditional_mean_relative_cost_gap": 0.0003067635221360558,
+      "by_stratum": {
+        "combined": {
+          "n": 20,
+          "correct": 15
+        },
+        "delay": {
+          "n": 20,
+          "correct": 18
+        },
+        "reduce": {
+          "n": 20,
+          "correct": 7
+        },
+        "retain": {
+          "n": 20,
+          "correct": 7
+        },
+        "status": {
+          "n": 20,
+          "correct": 20
+        },
+        "varying": {
+          "n": 20,
+          "correct": 6
+        }
+      }
+    }
+  ]
+}

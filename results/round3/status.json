@@ -1,0 +1,17 @@
+{
+  "state": "completed",
+  "completed_stages": [
+    "train",
+    "evaluate_hard_validation",
+    "report_hard_validation",
+    "evaluate_easy_validation",
+    "report_easy_validation",
+    "evaluate_challenge",
+    "report_challenge"
+  ],
+  "total_stages": 7,
+  "stage": "report_challenge",
+  "updated_utc": "2026-12-04T07:10:49.973778+00:00",
+  "log": "results\\round3\\report_challenge.log",
+  "final_test_used": false
+}

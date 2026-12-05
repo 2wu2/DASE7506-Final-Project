@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-12-04T17:54:04.368052+00:00",
+  "command": "python -m pytest -q",
+  "passed": 53,
+  "failed": 0,
+  "elapsed_seconds": 7.66,
+  "scope": "CPU tests after cloud result import; not fresh LLM inference"
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "baseline": "event_test_base_direct",
+    "run": "event_test_base_calculator",
+    "stage": "final",
+    "n": 120,
+    "improved": 36,
+    "regressed": 0,
+    "accuracy_difference": 0.3,
+    "stratified_instance_bootstrap_ci95": [
+      0.24166666666666667,
+      0.36666666666666664
+    ],
+    "mcnemar_exact_two_sided_p": 2.9103830456733704e-11,
+    "limitation": "Synthetic within-generator instances, not unseen tasks; multiple exploratory comparisons, no multiplicity adjustment."
+  },
+  {
+    "baseline": "event_test_base_direct",
+    "run": "event_test_base_calculator",
+    "stage": "first",
+    "n": 120,
+    "improved": 39,
+    "regressed": 0,
+    "accuracy_difference": 0.325,
+    "stratified_instance_bootstrap_ci95": [
+      0.25833333333333336,
+      0.39166666666666666
+    ],
+    "mcnemar_exact_two_sided_p": 3.637978807091713e-12,
+    "limitation": "Synthetic within-generator instances, not unseen tasks; multiple exploratory comparisons, no multiplicity adjustment."
+  },
+  {
+    "baseline": "event_test_round3_direct",
+    "run": "event_test_round3_calculator",
+    "stage": "final",
+    "n": 120,
+    "improved": 28,
+    "regressed": 1,
+    "accuracy_difference": 0.225,
+    "stratified_instance_bootstrap_ci95": [
+      0.16666666666666666,
+      0.28354166666666364
+    ],
+    "mcnemar_exact_two_sided_p": 1.1175870895385742e-07,
+    "limitation": "Synthetic within-generator instances, not unseen tasks; multiple exploratory comparisons, no multiplicity adjustment."
+  },
+  {
+    "baseline": "event_test_round3_direct",
+    "run": "event_test_round3_calculator",
+    "stage": "first",
+    "n": 120,
+    "improved": 25,
+    "regressed": 5,
+    "accuracy_difference": 0.16666666666666666,
+    "stratified_instance_bootstrap_ci95": [
+      0.09166666666666666,
+      0.24166666666666667
+    ],
+    "mcnemar_exact_two_sided_p": 0.00032491423189640045,
+    "limitation": "Synthetic within-generator instances, not unseen tasks; multiple exploratory comparisons, no multiplicity adjustment."
+  }
+]

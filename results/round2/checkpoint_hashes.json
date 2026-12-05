@@ -1,0 +1,14 @@
+{
+  "unfiltered_synthetic": {
+    "path": "checkpoints\\round2_unfiltered_synthetic_seed7506\\adapter_model.safetensors",
+    "sha256": "3cba5600b455f1ca2189328696b4e38ed61dece5fdeea6c60cc8ac3a32de1322"
+  },
+  "verified_synthetic": {
+    "path": "checkpoints\\round2_verified_synthetic_seed7506\\adapter_model.safetensors",
+    "sha256": "5cc33fd981fe73e9de6dcdc638788d271ef420bb1796d634e2a116eb2ed03a52"
+  },
+  "gold_sft": {
+    "path": "checkpoints\\round2_gold_sft_seed7506\\adapter_model.safetensors",
+    "sha256": "919ff368f6c1bbfb2b18430a98eb621712123095e32a5eb99acfb7b3c5705baa"
+  }
+}

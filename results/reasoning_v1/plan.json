@@ -1,0 +1,49 @@
+{
+  "kind": "frozen_exploratory_structured_reasoning_2x2",
+  "models": [
+    "base",
+    "round3"
+  ],
+  "styles": [
+    "direct",
+    "records"
+  ],
+  "feedback": [
+    false,
+    true
+  ],
+  "batch_size": 8,
+  "max_new_tokens": 768,
+  "max_repairs": 1,
+  "dataset_sha256": {
+    "dev": "9844d9a7a185997d9424771e073212d27ed6cc5cd937717c489a7557ef0c1f99",
+    "test": "7c858a53f7bd404bfd1becdf9a4bff6780ac43d7fb18b2cd0009e8bc0a9f672d"
+  },
+  "adapter_sha256": "c6962eb07db5f00bf5777a54db048a1168c128fbff0e3fe00914eb9ef9572ee9",
+  "shared_first_outputs": true,
+  "no_training": true,
+  "no_dev_score_based_selection": true,
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+    "packages": {
+      "torch": "2.8.0+cu128",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "bitsandbytes": "0.48.2",
+      "accelerate": "1.10.1",
+      "scipy": "1.16.3",
+      "numpy": "2.3.4"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "memory_bytes": 33670758400
+  },
+  "source_sha256": {
+    "experiment/reasoning.py": "7ce13d03c95dcb282edf8ac294d1a93836b6531bd7fbed1224342793bf2fb280",
+    "experiment/reasoning_run.py": "dd6f8d7a234bddd7bba61d774b1751225605474b0f6efb633313d4a69d711702",
+    "experiment/data.py": "679e12a56910650cf0a5152cca3b4e4f55e1ca53f0e19108ca389ecbf5fbb313",
+    "experiment/evaluation.py": "037cdfa74140d77791d3cdfcf84f5f97c7d88c4d7550efd4eef45ac2e6e483aa",
+    "REASONING_PROTOCOL.md": "5077e99da30c088304d0e2f9b484f19240811d20d2ee79717ef6323d6af0fa9b"
+  }
+}

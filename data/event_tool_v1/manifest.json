@@ -1,0 +1,21 @@
+{
+  "seed": 75062028,
+  "n": {
+    "dev": 24,
+    "test": 120
+  },
+  "sha256": {
+    "dev": "c6c9a6bca78aa4967e8f5dff22b90cb2a47492e6f6d502788b294cd1be0730bf",
+    "test": "39702ce49c93dc1ebc37dad32d7093ba859de735f2de060c656e1992a053f068"
+  },
+  "strata": [
+    "retain",
+    "reduce",
+    "varying",
+    "delay",
+    "combined",
+    "status"
+  ],
+  "historical_errors_informed_design": true,
+  "no_training": true
+}

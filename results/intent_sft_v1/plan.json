@@ -1,0 +1,79 @@
+{
+  "kind": "matched_budget_event_SFT_sampling_comparison",
+  "created_utc": "2026-12-04T19:29:32.588845+00:00",
+  "data": {
+    "seed": 75062040,
+    "n": {
+      "ordinary": 600,
+      "paired": 600,
+      "dev": 60,
+      "test": 120
+    },
+    "sha256": {
+      "ordinary": "f3fd41e6598685c9c2d8ee5cd75c48886028ee7b6769b53ac80e96499984585b",
+      "paired": "31bf4dba0a1e52adf3db32c3fc9b98297ac0ecc248c01aa7e8f12299131035ad",
+      "dev": "402ab509326981d387bf266d57afecb132545c98e67f17f921819fdda27b164f",
+      "test": "53da44c7ec8285af7dcea4cfd48023ff30dab339838fe0f12171588e718444ea"
+    },
+    "strata": [
+      "percentage",
+      "revision",
+      "withdrawal",
+      "appointment",
+      "combined",
+      "clarification"
+    ],
+    "train_arms": "same n and semantic strata; ordinary contexts independent, paired context shared across variants",
+    "not_contrastive_loss": true,
+    "test_and_dev_have_new_wording": true,
+    "historical_errors_informed_design": true,
+    "no_public_evaluation_data_in_training": true
+  },
+  "source_sha256": {
+    "experiment/train.py": "1ccfabb28b945d0464929fa8199cc5460cbe4d0a8620365277a62482f2324313",
+    "experiment/intent_sft_data.py": "c3d8bb094be290efcc03ba713c14966e3bc226b9565f11950dd47b66b95cb11e",
+    "experiment/intent_sft_eval.py": "ea6bc9bf7084dd25d715db436b68b35e9b99403f17a6600fe99a0f85e1c1bc5e",
+    "experiment/intent_sft_pipeline.py": "acd4d0858b0215ab9c6be1473db44f5da02cad3a3b44824504860b3d88b464cc",
+    "experiment/event_tool.py": "cddae9df6c9609bf0aa02adbc974f3d62f79838659bd170b919c28ff6c7d9b3d",
+    "experiment/model.py": "5b2e207d22ffeaba24290eb118b92873e07be1c40468e31d1c5859a7412ae488",
+    "experiment/optimization_v2_run.py": "5bd4056e6da4b53a696dffe49e8abb0e6a801da622dabc3cb9384c8292306c78",
+    "experiment/data.py": "679e12a56910650cf0a5152cca3b4e4f55e1ca53f0e19108ca389ecbf5fbb313",
+    "experiment/evaluation.py": "037cdfa74140d77791d3cdfcf84f5f97c7d88c4d7550efd4eef45ac2e6e483aa",
+    "experiment/prompts.py": "a78e90a1aa6fd3b913a18e200455bedc3cb4c6a7c5a9c351a163972312378a72",
+    "experiment/planning.py": "61585dbd4b57803bc9d9ad8f43f305dd14da551d1385252727f98bf9501e6c6d",
+    "experiment/batch_inference.py": "692658ff4f8112206269705bb36d03f93d0686b24e8a1bc0c720eaaa411c32ec",
+    "configs/strong_prompt.json": "cf1947fb7259d7cea282deaf52ba729ba3e4be53766420eca87b31fba588288d",
+    "INTENT_SFT_PROTOCOL.md": "af9505b42e8a7020841ce98ec0affc606d634ad49c301a1aa2f160d5c12a6657"
+  },
+  "models": {
+    "base": null,
+    "round3": "checkpoints/round3_hard_replay_seed7506",
+    "ordinary": "checkpoints/intent_ordinary_seed7506",
+    "paired": "checkpoints/intent_paired_seed7506"
+  },
+  "train_common_args": [
+    "--config",
+    "configs/strong_prompt.json",
+    "--interface",
+    "event",
+    "--epochs",
+    "1",
+    "--seed",
+    "7506",
+    "--learning-rate",
+    "0.00005",
+    "--warmup-ratio",
+    "0.05",
+    "--frozen-io-bf16",
+    "--micro-batch-size",
+    "4",
+    "--gradient-accumulation",
+    "2"
+  ],
+  "expected_steps_per_arm": 75,
+  "same_base_initialization": true,
+  "selection_rule": "new arms only: first correct, first pair both correct, fewer dev output tokens, ordinary wins exact tie",
+  "test_all_models": true,
+  "no_test_based_tuning": true,
+  "not_contrastive_loss": true
+}

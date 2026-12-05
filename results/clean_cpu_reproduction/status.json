@@ -1,0 +1,67 @@
+{
+  "state": "completed",
+  "fresh_venv": true,
+  "independent_project_directory": true,
+  "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+  "tests_passed": 79,
+  "tests_seconds": 8.09,
+  "error_analysis_summary_sha256": "887c6cb3f6e52b79f0de3117b02b18621d46f634fd12679272e013a15432ad7a",
+  "error_analysis_identical": true,
+  "fresh_llm_generation": false,
+  "note": "CPU scoring and hash-seed audit verified; no fresh GPU full reproduction.",
+  "reasoning_tables_identical": true,
+  "reasoning_raw_output_rescoring": true,
+  "verified_table_sha256": {
+    "all_results.json": "edba1a0d668b2e2c7d07405876bde7e9fc00a7eb43b11ac58e7135feb1273305",
+    "paired_comparisons.json": "45cb5cb4b7e919cbdd146534916620c8a92f67d7247002fd706d201560fbbf40",
+    "verification.json": "057d2f478b47ea090631c6603c1ede22e13d5d4f97d2679b30eab2f5e2d424e0",
+    "record_contract_diagnostics.json": "9c2cc288caa816c78e6d2e639daf9132a0394a275d4a9ce58179328e2a3b62bf",
+    "results.csv": "bc278b5f3e41620a4d5b2be2ed74d6e8c1271896bdbf41dcb44c350764ce69e7"
+  },
+  "optimized_study_tables_identical": true,
+  "optimized_study_report_identical": true,
+  "optimized_study_table_sha256": {
+    "event_results.json": "0c96d259e2156be86d3c5890c5151b0373231ed34845284a316713b266cf2469",
+    "orqa_results.json": "35c3d05ab4d44a01b1de37fa5909c2065febc2fbe29391ff838184d0b629b2e6",
+    "event_comparisons.json": "15f89a00bf2efce5d6b4c36dbf8039d8ddd07dd37c6fbd15f1ad15af81c1028f",
+    "orqa_grouped_comparison.json": "4975b2abdefb9fe0626621d6f19b70a81f1a73a5d792d31a8fa79cba1904d44b",
+    "event_errors.jsonl": "f6157432eb695087047c2a4709f8c95c076cb6b644739c1206f93f14c0950b59",
+    "verification.json": "e9be67ed46d11e768e9c774120364d112aeb2e7482d89a22b6b85d7236b2e3a4",
+    "event_results.csv": "075ce570c2e5dfd5155aa42aaaebeb6d127288512e25363c73db5041c86fd89c"
+  },
+  "optimized_event_attempts_reexecuted": 607,
+  "official_answers_rescored": 3026,
+  "fresh_gpu_full_reproduction_performed": false,
+  "recovery_stress_tables_identical": true,
+  "recovery_stress_report_identical": true,
+  "recovery_stress_table_sha256": {
+    "results.json": "51f727d21fc7ed1f4887ddeb56cac5cc401a294af9f6c25e84467568f19b8e45",
+    "paired_comparisons.json": "df4de79f4b7fb24d6e6014f1fb7cb159fc62075bc0348ee658551de34a3a7d3e",
+    "errors.jsonl": "559e983731f3b3747450939f4a4d7de0682a6941aa54e7375c382d1a1fd3204b",
+    "verification.json": "805db55248f4aae9783eb473cd2f527e5a9f2fccdf8a2f70d31e06006d85f546"
+  },
+  "recovery_attempts_rescored": 606,
+  "recovery_decisions_replayed": 576,
+  "intent_sft_tables_identical": true,
+  "intent_sft_report_identical": true,
+  "intent_sft_table_sha256": {
+    "results.json": "9842a0ff7493b6ad81a573af2a8158560cbb9b1a5e74365236281cf12e646fb2",
+    "training_and_weights.json": "8f4f0445b71ac7b9e09dc3a33ab07804ceb7bf2d0dfb55553bbe421fc5ff76a2",
+    "comparisons.json": "fc6305653e6fbb18bfed127a842fe321800e2a0d4f0247303f4c03dd8aead666",
+    "errors.jsonl": "e9419c9aec92f3f0ac8aa087c71bd372bd838c445556db57ad5ae04a9abf1108",
+    "verification.json": "bac496e0882c3cee14416678da3834336d7f8368c08f1806dd084a5fc83ce2dc"
+  },
+  "intent_raw_attempts_rescored": 836,
+  "nonzero_intent_weights_verified": true,
+  "historical_diagnostic_verified": true,
+  "transfer_metric_tables_identical": true,
+  "transfer_verified_tables": [
+    "wording_results.json",
+    "wording_comparisons.json",
+    "wording_model_comparisons.json",
+    "coffee_results.json",
+    "coffee_comparisons.json"
+  ],
+  "transfer_hash_seed_audit_independently_repeated": true,
+  "transfer_exact_numeric_replay": false
+}
